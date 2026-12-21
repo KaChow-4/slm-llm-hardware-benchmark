@@ -40,9 +40,9 @@ scancel <jobid>                                    # stop it
 The first job installs Ollama and a Python environment into your `/work` folder and downloads
 models there (70B = 43 GB, 235B = 142 GB), so it takes longer than later jobs.
 
-Results land in `v3/results/unity-<GPU name>_<date>_max/`. Commit and push that folder from the
-Unity shell like any other machine's results (see step 5 of [../README.md](../README.md)); pushing
-needs a GitHub SSH key or personal access token set up on Unity.
+Results land in `v3/results/unity-<GPU name>_<date>_max/`. Download that folder in OnDemand
+(**Files**, select it, **Download**) and keep a copy: Unity's storage has no backups. To grade it
+and compare with other machines, see section C of the main [README](../../README.md).
 
 ## Trying different GPUs
 Each job gets one GPU type. To compare, submit the same job with different constraints, e.g.

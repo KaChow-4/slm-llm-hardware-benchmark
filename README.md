@@ -7,7 +7,8 @@ biggest model each machine can run well?**
 The same 15 graded prompts run through [Ollama](https://ollama.com) on every model and every
 machine. For each answer we record speed, memory and GPU use, power, whether the computer stays
 usable, and the full answer. Claude grades every answer for correctness and wasted effort, and a
-rule-based checker (no AI) cross-checks those grades.
+rule-based checker (no AI) cross-checks those grades. You can grade your own runs with any AI
+you like, or by hand; we used Claude Code.
 
 **What we tested:** 15 models (0.6B to 235B parameters) on 8 machines, from an 8 GB MacBook to
 an 80 GB NVIDIA H100, for 2,897 graded answers.
@@ -84,10 +85,21 @@ python v3/llm_bench.py
 > (Mac/Linux) in the folder. It does Steps 5 to 7 for you.
 
 **Step 8. Find your results.** They are in a new folder,
-`v3/results/<gpu name>_<date>_<preset>/` (named after your GPU, for example `rtx-5070-ti`, never your
-computer's name; set `BENCH_MACHINE_NAME` to choose your own label). `responses.csv` holds every answer and its speed,
-and `models.csv` holds each model's verdict (usable, sluggish or unusable). To add it to this
-project, commit and push it (see [v3/README.md](v3/README.md), step 5) or send it to the team.
+`v3/results/<gpu name>_<date>_<preset>/`, named after your GPU (for example `rtx-5070-ti`), never
+your computer's name. Set `BENCH_MACHINE_NAME` before running to choose your own label. Nothing is
+uploaded anywhere; the results stay on your computer.
+
+| File | What's in it |
+|---|---|
+| `run.log` | The whole run as it appeared on screen, ending with the biggest usable model |
+| `models.csv` | One row per model: verdict (usable, sluggish or unusable) and why, speed, % on the GPU, RAM, swap |
+| `responses.csv` | One row per answer: the full answer, tokens, speed, time to first token, memory, power |
+| `thinking.jsonl` | The hidden "thinking" text of models that reason before answering |
+| `prefill.csv`, `sweeps.csv` | Long-prompt speed, and speed as more layers are forced onto the GPU |
+| `meta.json` | Your hardware, software versions and the settings used |
+
+`models.csv` answers the main question (how big and how fast). To check whether the answers were
+right, grade them (section C below).
 
 More options (presets, time budget, single models): [v3/README.md](v3/README.md).
 
@@ -149,6 +161,51 @@ keeps no backups, so save a copy on your own computer.
 
 More detail: [v3/unity/README_unity.md](v3/unity/README_unity.md).
 
+### C. Grade the answers and build a report (optional)
+
+Grading is up to you: use any AI you like, or do it by hand. We used **Claude Code**. The steps
+below put your run next to ours, so you only grade answers that are new; answers identical to ones
+we already graded reuse our grades.
+
+**Step 1. Merge every run in `v3/results/` (yours and ours) and list the answers to grade.**
+```bash
+python v3/analyze.py merge
+python v3/analyze.py to-grade
+```
+It prints how many unique answers still need a grade.
+
+**Step 2. Grade them.** Open `v3/combined/to_grade.csv` and fill in the `grade` column for rows
+where it is empty: `correct` (the final answer matches `expected` in any equivalent form), `wrong`,
+or `no_answer` (empty, or cut off before an answer). Optionally fill in `verbosity` (`concise`,
+`ok`, `verbose`, `runaway`) and a short `grade_notes`. With an AI coding tool, open the folder and
+ask, for example: *"Grade the empty rows of v3/combined/to_grade.csv against the expected answers,
+filling in grade, verbosity and grade_notes."* That is what we did with Claude Code.
+
+**Step 3. Apply the grades and build the report.**
+```bash
+python v3/analyze.py apply
+python v3/analyze.py report
+```
+Open `v3/combined/report.md`: accuracy per machine and model, the biggest functional model per
+machine, tokens, seconds and energy per correct answer, and any anomalies. Answers you leave
+ungraded fall back to a simple text match, which is less accurate (see [v3/RESULTS.md](v3/RESULTS.md)).
+
+**Optional: double-check the grades without AI.** For the 15 built-in prompts,
+`python v3/check_grades.py` re-grades every graded answer with fixed rules and writes the
+disagreements to `v3/combined/grade_check.csv` for you to read. It does not know custom prompts.
+
+### Troubleshooting
+
+| Problem | Fix |
+|---|---|
+| `Can't reach Ollama` | Open the Ollama app (or run `ollama serve`) and try again. It must stay open during the test. |
+| `python` or `pip` is not recognized | Reinstall Python with **Add python.exe to PATH** ticked, then reopen the terminal. On a Mac, use `python3` and `pip3`. |
+| The run stops at a model, or skips the bigger ones | That's expected: the first unusable model marks your computer's limit, so larger ones are skipped. `run.log` says why. |
+| It will take too long | Add `--runs 1` or `--time-budget 45` (minutes), or test fewer models with `--models qwen3:4b,gemma3:4b`. |
+| Running out of disk space | Use `--preset lite`, or delete models you no longer need with `ollama rm <model>` (`ollama list` shows them). |
+| Mac asks for a password | That's `powermetrics`, which reads power use. To skip power readings, add `--no-mac-power`. |
+| The computer lags during the test | Normal for models near your limit; the test records it as "stutter". Press Ctrl + C to stop; finished results are kept. |
+
 ---
 
 ## Layout
@@ -157,8 +214,8 @@ More detail: [v3/unity/README_unity.md](v3/unity/README_unity.md).
 | `run_v3.bat`, `run_v3.sh` | One-click launchers: install packages → estimate → full run (extra args pass through) |
 | `v3/llm_bench.py` | The benchmark (presets lite / standard / max, usability verdicts, time estimate) |
 | `v3/prompts.json` | The 15 graded prompts and answer keys |
-| `v3/analyze.py` | Merges every machine's results, prepares Claude grading, builds the report |
-| `v3/check_grades.py` | Rule-based grade checker (no AI) that cross-checks Claude's grades |
+| `v3/analyze.py` | Merges every machine's results, lists the answers to grade, builds the report |
+| `v3/check_grades.py` | Rule-based grade checker (no AI) that cross-checks the grades |
 | `v3/results/` | One folder of raw results per machine and run |
 | `v3/combined/` | Merged and graded data: `to_grade.csv`, `grade_check.csv`, `summary_by_machine_model.csv`, `report.md` |
 | `v3/RESULTS.md` | Results write-up for all 8 machines |

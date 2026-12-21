@@ -1,12 +1,12 @@
 """
-ELE548 v3 - merge results from many machines, grade them with Claude, and report.
+ELE548 v3 - merge results from many machines, grade them (any AI or by hand), and report.
 
 Workflow
   1. merge     python analyze.py merge results/          -> combined/responses_all.csv (+ models, prefill, sweeps)
   2. to-grade  python analyze.py to-grade                -> combined/to_grade.csv
                Each UNIQUE (task, answer) appears once, so identical answers across runs,
-               models and machines are graded only once. Give this file to Claude Code:
-               "grade combined/to_grade.csv" - Claude fills grade / verbosity / grade_notes.
+               models and machines are graded only once. Fill in grade / verbosity / grade_notes
+               by hand or with any AI tool (we used Claude Code: "grade combined/to_grade.csv").
   3. apply     python analyze.py apply                   -> grades copied back into responses_all.csv
   4. report    python analyze.py report                  -> combined/report.md + summary CSVs
 
@@ -147,7 +147,7 @@ def cmd_to_grade(args):
     write_csv(old, out)
     todo = sum(1 for x in out if not x["grade"])
     print(f"{len(rows)} answers -> {len(out)} unique (task, answer) pairs; {todo} still need a grade")
-    print(f"Wrote {old}\nNext: ask Claude Code to grade it, then run `python analyze.py apply`.")
+    print(f"Wrote {old}\nNext: fill in the empty grades (by hand or with any AI tool), then run `python analyze.py apply`.")
 
 
 def cmd_apply(args):

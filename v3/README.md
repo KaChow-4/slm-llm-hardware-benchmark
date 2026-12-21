@@ -2,7 +2,8 @@
 
 Finds out **how different hardware runs small and large language models**: speed, memory,
 power, whether the computer stays usable, and the **biggest model each machine can run well**.
-Raw answers are graded for correctness and wasted effort by Claude afterwards.
+Raw answers are graded for correctness and wasted effort afterwards, with any AI you like or by
+hand (we used Claude Code).
 
 ## Run it on your machine (Windows, Mac, Linux)
 **Shortcut:** open Ollama, then double-click `run_v3.bat` (Windows) or run `./run_v3.sh`
@@ -24,14 +25,10 @@ full run. Options below can be added, e.g. `run_v3.bat --runs 1`.
    ```
    Leave the computer alone while it runs: the stutter/RAM checks measure the benchmark, not your browser.
    On a Mac you'll be asked for your password once (power readings need `sudo powermetrics`).
-5. Commit the new folder `v3/results/<COMPUTER>_<date>_<preset>/` and push it to this repo:
-   ```bash
-   git pull
-   git add v3/results/<COMPUTER>_<date>_<preset>
-   git commit -m "Add <COMPUTER> <preset> results"
-   git push
-   ```
-   Each run has its own folder, so teammates' pushes don't conflict.
+5. Your results are in the new folder `v3/results/<gpu name>_<date>_<preset>/` (named after your
+   GPU, or `BENCH_MACHINE_NAME` if you set it). They stay on your computer. To grade them and
+   compare with our machines, see [Grading and reports](#grading-and-reports) below.
+   Each run gets its own folder, so repeated runs never overwrite each other.
 
 Useful options:
 | Option | What it does |
@@ -70,8 +67,7 @@ Reference times from the built-in estimator (`--estimate` gives the number for *
 | RTX 4090 24 GB + 64 GB RAM | max | ~3.5 h | gpt-oss:120b (MoE) |
 | Unity A100 80 GB node | max | ~2.5 h | qwen3:235b (MoE) |
 
-Except the first row these are **estimates** from memory bandwidth; replace them with measured
-times as teammates' runs come in. Models that don't fit the time budget get a 5-prompt
+Except the first row these are **estimates** from memory bandwidth. Models that don't fit the time budget get a 5-prompt
 "limit check" so the machine's limit is still found.
 
 ## What gets measured
@@ -102,20 +98,24 @@ thinking overrides on the graded prompts.
 `v3/prompts.json`: 15 prompts with answer keys, easy → hard (arithmetic, word problems,
 equations, logic, known LLM traps). The first 5 are the v1/v2 prompts, unchanged.
 
-## Combining results and grading (one person does this)
-1. `git pull` to get everyone's result folders in `v3/results/`.
+## Grading and reports
+Grading is up to you: any AI, or by hand. We used Claude Code.
+
+1. Put any result folders you want to compare in `v3/results/` (ours are already there).
 2. ```bash
    python v3/analyze.py merge
    python v3/analyze.py to-grade
    ```
-3. In Claude Code: *"grade v3/combined/to_grade.csv"*. Each unique answer is graded once:
-   `grade` = correct / partial / wrong / no_answer, `verbosity` = concise / ok / verbose / runaway.
+3. Fill in the empty `grade` cells of `v3/combined/to_grade.csv`, by hand or with an AI tool
+   (we asked Claude Code: *"grade v3/combined/to_grade.csv"*). Each unique answer is graded once,
+   and answers we already graded keep our grades. `grade` = correct / partial / wrong / no_answer,
+   `verbosity` = concise / ok / verbose / runaway (optional).
 4. ```bash
    python v3/check_grades.py
    python v3/analyze.py apply
    python v3/analyze.py report
    ```
-   `check_grades.py` re-grades every answer with fixed rules (no AI) and writes the disagreements to
+   `check_grades.py` (optional, built-in prompts only) re-grades every graded answer with fixed rules (no AI) and writes the disagreements to
    `v3/combined/grade_check.csv`. Read each one and fill in `resolution`; if a grade was wrong, fix it in
    `to_grade.csv` and start its `review` note with "regraded" (or "judgment call" for a borderline grade
    you keep). Answers cut off at the token cap are `no_answer` unless a final answer is stated.
