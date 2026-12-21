@@ -1,0 +1,3 @@
+computer,run_id,preset,model,approx_weight_gb,status,mode,verdict,reason,runs_done,digest,weight_gb,family,parameter_size,quantization,num_layers,max_context,capabilities,cold_load_s,mem_gb,vram_gb,gpu_pct,ctx_loaded,load_ram_pct_peak,load_swap_growth_gb,median_gen_tok_s,auto_match_rate,avg_tokens_out,stutter_p99_excess_ms,ram_pct_peak,swap_growth_gb,minutes
+unity-NVIDIA-L40S,d429afe4,max,gpt-oss:120b,65.0,ran,full,unusable,1.4 tok/s,1,714d86958b6e,65.37,gpt-oss,116.8B,MXFP4,36,131072,"completion,tools,thinking",221.6,46.85,45.66,97,4096,10.3,0.0,1.43,1.0,51.7,2.8,10.3,0,5.7
+unity-NVIDIA-L40S,d429afe4,max,qwen3:235b,142.0,skipped,,,at/above this machine's limit (65.0 GB model failed or was unusable),0,,,,,,,,,,,,,,,,,,,,,,

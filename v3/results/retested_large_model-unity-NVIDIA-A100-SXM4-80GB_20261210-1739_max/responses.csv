@@ -1,0 +1,479 @@
+row_id,computer,run_id,preset,model,family,parameter_size,quantization,weight_gb,task_id,difficulty,category,run,prompt,expected,answer,answer_chars,thinking_chars,tokens_out,think_tokens_est,answer_tokens_est,hit_token_cap,done_reason,prompt_tokens,gen_tok_s,prefill_tok_s,ttft_s,total_s,mem_gb,vram_gb,gpu_pct,cpu_pct_avg,ram_pct_peak,ram_used_gb_peak,swap_growth_gb,ollama_rss_gb_peak,stutter_p99_ms,stutter_max_ms,stutter_p99_excess_ms,gpu_power_w_avg,gpu_energy_j,gpu_mem_mib_peak,gpu_util_avg,cpu_power_w_avg,soc_power_w_avg,soc_energy_j,energy_j,auto_match,grade,verbosity,grade_notes
+33d2987f-0-0,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,math-01,easy,arithmetic,0,What is 17 * 23? Reply with only the number.,391,391,3,166,72,71,1,False,stop,81,96.15,556.1,0.149,0.932,64.33,64.33,100,7.8,5.6,30.51,0.0,0.05,0.1,0.1,0.0,196.7,183.7,61997.0,44.3,,,,183.7,True,,,
+33d2987f-0-1,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,fact-01,easy,factual recall,0,What is the capital of Australia? Reply with one word.,Canberra,Canberra,8,100,38,35,3,False,stop,79,118.63,518.3,0.155,0.513,64.33,64.33,100,8.3,5.6,30.52,0.0,0.05,0.1,0.1,0.0,197.5,101.9,61997.0,63.7,,,,101.9,True,,,
+33d2987f-0-2,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,reason-01,medium,time word problem,0,"If a train leaves at 3:15 PM and the trip takes 2 h 50 min, what time does it arrive? Reply like '6:05 PM'.",6:05 PM,6:05 PM,7,83,63,58,5,False,stop,102,118.67,1162.4,0.09,0.649,64.33,64.33,100,8.4,5.6,30.52,0.0,0.05,0.1,0.1,0.0,247.1,161.0,61997.0,91.5,,,,161.0,True,,,
+33d2987f-0-3,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,cs-01,easy,number systems,0,What is the binary representation of 13? Reply with only the bits.,1101,1101,4,121,44,43,1,False,stop,82,119.46,462.7,0.181,0.599,64.33,64.33,100,8.0,5.7,30.54,0.0,0.05,0.1,0.1,0.0,241.0,145.0,61997.0,61.0,,,,145.0,True,,,
+33d2987f-0-4,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,trap-01,medium,numeric comparison (known LLM failure case),0,"Which is larger, 9.11 or 9.9? Reply with only the number.",9.9,9.9,3,152,62,61,1,False,stop,87,119.16,1123.6,0.08,0.633,64.33,64.33,100,8.6,5.7,30.54,0.0,0.05,0.1,0.1,0.0,235.2,149.6,61997.0,73.5,,,,149.6,True,,,
+33d2987f-0-5,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,math-02,easy,order of operations,0,What is 144 / 12 + 7 * 3? Reply with only the number.,33,33,2,95,55,54,1,False,stop,87,119.34,1125.6,0.08,0.585,64.33,64.33,100,8.5,5.7,30.55,0.0,0.05,0.1,0.1,0.0,244.4,143.5,61997.0,92.0,,,,143.5,True,,,
+33d2987f-0-6,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,word-01,medium,word problem (rates),0,Pencils cost $0.75 for a pack of 3. How much do 14 pencils cost? Give the final answer in dollars.,$3.50,"Each pencil costs  
+
+\[
+\frac{\$0.75}{3}= \$0.25 .
+\]
+
+For 14 pencils:
+
+\[
+14 \times \$0.25 = \$3.50.
+\]
+
+**Answer:** \$3.50.",125,121,110,54,56,False,stop,96,117.8,1098.7,0.09,1.067,64.33,64.33,100,8.7,5.7,30.58,0.0,0.05,0.1,0.1,0.0,212.5,227.4,61997.0,81.0,,,,227.4,True,,,
+33d2987f-0-7,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,word-02,medium,word problem (algebra),0,Tom has twice as many apples as Sara. Together they have 27 apples. How many apples does Tom have?,18,"Let  
+
+- \(S\) = number of apples Sara has  
+- \(T\) = number of apples Tom has  
+
+We’re told:
+
+1. Tom has twice as many apples as Sara: \(T = 2S\)  
+2. Together they have 27 apples: \(T + S = 27\)
+
+Substitute the first equation into the second:
+
+\[
+2S + S = 27 \\
+3S = 27 \\
+S = \frac{27}{3} = 9
+\]
+
+Now find Tom’s apples:
+
+\[
+T = 2S = 2 \times 9 = 18
+\]
+
+**Tom has 18 apples.**",379,123,216,53,163,False,stop,90,117.76,1088.6,0.086,1.966,64.33,64.33,100,8.5,5.7,30.59,0.0,0.05,0.1,0.1,0.0,246.9,486.3,61997.0,85.7,,,,486.3,True,,,
+33d2987f-0-8,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,word-03,hard,word problem (intuition trap),0,A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?,$0.05,"Let the ball cost **\(x\) dollars**.  
+Then the bat costs **\(x + 1.00\) dollars** (since it is \$1.00 more than the ball).
+
+The total cost is given as \$1.10, so
+
+\[
+x \;+\; (x + 1.00) \;=\; 1.10.
+\]
+
+Combine like terms:
+
+\[
+2x + 1.00 = 1.10 \;\Longrightarrow\; 2x = 0.10 \;\Longrightarrow\; x = 0.05.
+\]
+
+\[
+\boxed{\text{The ball costs } \$0.05}
+\]
+
+(Consequently, the bat costs \$1.05, and together they total \$1.10.)",421,288,285,116,169,False,stop,99,117.42,1089.5,0.097,2.573,64.33,64.33,100,8.6,5.7,30.62,0.0,0.05,0.1,0.1,0.0,247.8,638.5,61997.0,87.7,,,,638.5,True,,,
+33d2987f-0-9,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,word-04,hard,word problem (intuition trap),0,"If 5 machines take 5 minutes to make 5 widgets, how many minutes would 100 machines take to make 100 widgets?",5,"**Answer: 5 minutes**
+
+**Why?**
+
+1. From the statement “5 machines take 5 minutes to make 5 widgets” we can infer the production rate of a *single* machine.  
+   - 5 machines → 5 widgets in 5 min → each machine makes **1 widget** in 5 minutes.
+
+2. The rate per machine is therefore  
+
+\[
+\text{Rate per machine} = \frac{1\ \text{widget}}{5\ \text{minutes}} = 0.2\ \text{widgets per minute}.
+\]
+
+3. If we have 100 machines working in parallel, the total rate is  
+
+\[
+100 \times 0.2 = 20\ \text{widgets per minute}.
+\]
+
+4. To produce 100 widgets at that combined rate:
+
+\[
+\text{Time} = \frac{100\ \text{widgets}}{20\ \text{widgets/min}} = 5\ \text{minutes}.
+\]
+
+All 100 machines finish their own widget simultaneously after the same 5‑minute interval.
+
+So, **100 machines would take 5 minutes to make 100 widgets**.",815,536,389,154,235,False,stop,95,116.56,1218.3,0.08,3.473,64.33,64.33,100,8.7,5.7,30.64,0.0,0.05,0.1,0.2,0.0,244.6,850.4,61997.0,88.6,,,,850.4,True,,,
+33d2987f-0-10,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,eq-01,easy,linear equation,0,Solve for x: 3x - 7 = 2x + 5.,x = 12,"**Step‑by‑step solution**
+
+\[
+3x - 7 = 2x + 5
+\]
+
+1. **Get all the \(x\)-terms on one side.**  
+   Subtract \(2x\) from both sides:
+
+   \[
+   3x - 2x - 7 = 5
+   \]
+   \[
+   x - 7 = 5
+   \]
+
+2. **Isolate \(x\).**  
+   Add \(7\) to both sides:
+
+   \[
+   x - 7 + 7 = 5 + 7
+   \]
+   \[
+   x = 12
+   \]
+
+---
+
+\[
+\boxed{x = 12}
+\]",324,81,202,40,162,False,stop,85,117.1,1196.4,0.075,1.854,64.33,64.33,100,8.6,5.7,30.66,0.0,0.05,0.1,0.2,0.0,228.0,423.3,61997.0,85.6,,,,423.3,True,,,
+33d2987f-0-11,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,eq-02,medium,system of equations,0,Solve the system of equations: x + y = 10 and x - y = 4. What are x and y?,"x = 7, y = 3","To find \(x\) and \(y\) we can add and subtract the two equations.
+
+**1. Add the equations**
+
+\[
+\begin{aligned}
+(x+y) + (x-y) &= 10 + 4 \\
+2x &= 14 \\
+x &= \frac{14}{2}=7
+\end{aligned}
+\]
+
+**2. Solve for \(y\)** using either original equation, e.g. \(x + y = 10\):
+
+\[
+\begin{aligned}
+7 + y &= 10 \\
+y &= 10 - 7 = 3
+\end{aligned}
+\]
+
+\[
+\boxed{x = 7,\; y = 3}
+\]",363,96,204,43,161,False,stop,93,117.44,1146.0,0.083,1.867,64.33,64.33,100,8.6,5.7,30.68,0.0,0.05,0.1,0.1,0.0,248.9,465.3,61997.0,87.3,,,,465.3,False,,,
+33d2987f-0-12,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,eq-03,medium,quadratic equation,0,What are the solutions of x^2 - 5x + 6 = 0?,x = 2 and x = 3,"The quadratic can be factored:
+
+\[
+x^2 - 5x + 6 = (x-2)(x-3)=0.
+\]
+
+Setting each factor to zero gives the solutions:
+
+\[
+\boxed{x = 2 \quad \text{or} \quad x = 3}.
+\]",166,117,118,49,69,False,stop,86,117.8,1140.2,0.078,1.132,64.33,64.33,100,8.6,5.7,30.7,0.0,0.05,0.1,0.1,0.0,249.6,283.2,61997.0,83.2,,,,283.2,False,,,
+33d2987f-0-13,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,logic-01,medium,logic (syllogism),0,"All bloops are razzies, and all razzies are lazzies. Are all bloops definitely lazzies? Answer yes or no.",yes,Yes.,4,119,47,45,2,False,stop,99,118.93,1194.6,0.086,0.526,64.33,64.33,100,8.5,5.7,30.71,0.0,0.05,0.1,0.1,0.0,203.1,107.3,61997.0,71.5,,,,107.3,True,,,
+33d2987f-0-14,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,logic-02,hard,"logic (letter counting, known LLM failure case)",0,How many times does the letter 'r' appear in the word 'strawberry'?,3,The letter **‘r’ appears 3 times** in the word “strawberry.”,60,273,128,105,23,False,stop,85,118.21,1058.6,0.082,1.209,64.33,64.33,100,8.6,5.7,30.73,0.0,0.05,0.1,0.8,0.0,221.3,268.3,61997.0,83.4,,,,268.3,True,,,
+33d2987f-0-15,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,math-01,easy,arithmetic,1,What is 17 * 23? Reply with only the number.,391,391,3,152,68,67,1,False,stop,81,118.33,1116.7,0.076,0.702,64.33,64.33,100,8.4,5.7,30.74,0.0,0.05,0.1,1.0,0.0,252.1,177.6,61997.0,76.3,,,,177.6,True,,,
+33d2987f-0-16,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,fact-01,easy,factual recall,1,What is the capital of Australia? Reply with one word.,Canberra,Canberra,8,137,45,43,2,False,stop,79,118.36,1079.7,0.075,0.499,64.33,64.33,100,8.5,5.7,30.75,0.0,0.05,0.1,0.1,0.0,173.3,87.0,61997.0,70.5,,,,87.0,True,,,
+33d2987f-0-17,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,reason-01,medium,time word problem,1,"If a train leaves at 3:15 PM and the trip takes 2 h 50 min, what time does it arrive? Reply like '6:05 PM'.",6:05 PM,6:05 PM,7,87,63,58,5,False,stop,102,118.83,1105.0,0.094,0.658,64.33,64.33,100,8.7,5.7,30.75,0.0,0.05,0.1,0.1,0.0,209.4,138.3,61997.0,80.0,,,,138.3,True,,,
+33d2987f-0-18,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,cs-01,easy,number systems,1,What is the binary representation of 13? Reply with only the bits.,1101,1101,4,127,44,43,1,False,stop,82,118.88,1086.0,0.078,0.496,64.33,64.33,100,8.5,5.7,30.77,0.0,0.05,0.1,0.1,0.0,180.8,90.1,61997.0,71.0,,,,90.1,True,,,
+33d2987f-0-19,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,trap-01,medium,numeric comparison (known LLM failure case),1,"Which is larger, 9.11 or 9.9? Reply with only the number.",9.9,9.9,3,161,68,67,1,False,stop,87,117.67,2276.5,0.04,0.673,64.33,64.33,100,8.5,5.7,30.79,0.0,0.05,0.1,0.1,0.0,249.8,169.0,61997.0,81.3,,,,169.0,True,,,
+33d2987f-0-20,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,math-02,easy,order of operations,1,What is 144 / 12 + 7 * 3? Reply with only the number.,33,33,2,91,49,48,1,False,stop,87,118.27,1068.6,0.084,0.534,64.33,64.33,100,8.6,5.7,30.79,0.0,0.05,0.1,0.1,0.0,168.3,90.4,61997.0,73.0,,,,90.4,True,,,
+33d2987f-0-21,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,word-01,medium,word problem (rates),1,Pencils cost $0.75 for a pack of 3. How much do 14 pencils cost? Give the final answer in dollars.,$3.50,"Each pencil costs  
+
+\[
+\frac{\$0.75}{3}= \$0.25
+\]
+
+So for 14 pencils:
+
+\[
+14 \times \$0.25 = \$3.50
+\]
+
+**Answer:** \$3.50.",125,126,117,59,58,False,stop,96,117.86,1062.8,0.093,1.123,64.33,64.33,100,8.6,5.7,30.79,0.0,0.05,0.1,0.1,0.0,248.1,279.4,61997.0,84.2,,,,279.4,True,,,
+33d2987f-0-22,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,word-02,medium,word problem (algebra),1,Tom has twice as many apples as Sara. Together they have 27 apples. How many apples does Tom have?,18,"Let’s set up the relationship with variables.
+
+- Let **S** be the number of apples Sara has.  
+- Tom has twice as many, so Tom has **2 S** apples.
+
+Together they have 27 apples:
+
+\[
+S + 2S = 27
+\]
+
+Combine like terms:
+
+\[
+3S = 27 \quad\Longrightarrow\quad S = \frac{27}{3} = 9
+\]
+
+So Sara has 9 apples. Tom, having twice as many, has:
+
+\[
+2S = 2 \times 9 = 18
+\]
+
+**Tom has 18 apples.**",386,110,193,43,150,False,stop,90,117.3,1042.6,0.089,1.781,64.33,64.33,100,8.8,5.7,30.81,0.0,0.05,0.1,0.1,0.0,228.1,406.9,61997.0,86.0,,,,406.9,True,,,
+33d2987f-0-23,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,word-03,hard,word problem (intuition trap),1,A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?,$0.05,"**Answer:** The ball costs **5 ¢** ( $0.05 ).
+
+**Why?**  
+Let  
+
+- \(B\) = price of the ball (in dollars)  
+- \(T\) = price of the bat (in dollars)
+
+We are given two facts:
+
+1. Together they cost $1.10:  
+   \[
+   B + T = 1.10
+   \]
+
+2. The bat costs $1.00 more than the ball:  
+   \[
+   T = B + 1.00
+   \]
+
+Substitute the second equation into the first:
+
+\[
+B + (B + 1.00) = 1.10 \\
+2B + 1.00 = 1.10 \\
+2B = 0.10 \\
+B = 0.05
+\]
+
+So the ball is $0.05, and the bat is \(0.05 + 1.00 = 1.05\), which indeed adds up to $1.10.",521,87,252,36,216,False,stop,99,117.15,2834.2,0.037,2.243,64.33,64.33,100,8.8,5.7,30.83,0.0,0.05,0.1,0.1,0.0,234.7,527.3,61997.0,86.9,,,,527.3,True,,,
+33d2987f-0-24,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,word-04,hard,word problem (intuition trap),1,"If 5 machines take 5 minutes to make 5 widgets, how many minutes would 100 machines take to make 100 widgets?",5,"**Answer: 5 minutes**
+
+---
+
+### Why?
+
+1. **Interpret the given information**  
+   - 5 machines → 5 widgets in 5 minutes.  
+   - This tells us that **each machine produces exactly one widget in 5 minutes** (the machines work in parallel, not one after another).
+
+2. **Find the production rate per machine**  
+   \[
+   \text{Rate per machine} = \frac{1\ \text{widget}}{5\ \text{minutes}} = 0.2\ \text{widgets per minute}
+   \]
+
+3. **Scale up to 100 machines**  
+   - 100 machines each work at the same rate, so together they produce:
+   \[
+   100 \times 0.2 = 20\ \text{widgets per minute}
+   \]
+
+4. **Determine the time to make 100 widgets**  
+   \[
+   \text{Time} = \frac{100\ \text{widgets}}{20\ \text{widgets/min}} = 5\ \text{minutes}
+   \]
+
+All machines are operating simultaneously, so the total time does **not** increase with the number of machines; it stays the same as the time each individual machine needs to finish its one widget.
+
+---
+
+**Result:** 100 machines would also need **5 minutes** to make 100 widgets.",1023,561,432,153,279,False,stop,95,116.7,1131.9,0.086,3.842,64.33,64.33,100,9.0,5.7,30.85,0.0,0.05,0.1,0.1,0.0,247.8,952.6,61997.0,88.9,,,,952.6,True,,,
+33d2987f-0-25,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,eq-01,easy,linear equation,1,Solve for x: 3x - 7 = 2x + 5.,x = 12,"To isolate \(x\), follow the usual steps for a linear equation:
+
+\[
+3x - 7 = 2x + 5
+\]
+
+1. **Move the \(x\)-terms to one side**  
+   Subtract \(2x\) from both sides:
+
+   \[
+   (3x-2x) - 7 = 5 \quad\Longrightarrow\quad x - 7 = 5
+   \]
+
+2. **Move the constant term to the other side**  
+   Add \(7\) to both sides:
+
+   \[
+   x - 7 + 7 = 5 + 7 \quad\Longrightarrow\quad x = 12
+   \]
+
+\[
+\boxed{x = 12}
+\]",401,103,212,43,169,False,stop,85,117.03,2352.0,0.038,1.907,64.33,64.33,100,8.6,5.7,30.86,0.0,0.05,0.1,0.2,0.0,250.3,477.9,61997.0,87.0,,,,477.9,True,,,
+33d2987f-0-26,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,eq-02,medium,system of equations,1,Solve the system of equations: x + y = 10 and x - y = 4. What are x and y?,"x = 7, y = 3","To find \(x\) and \(y\), add the two equations so the \(y\) terms cancel:
+
+\[
+\begin{aligned}
+(x+y) + (x-y) &= 10 + 4 \\
+2x &= 14 \\
+x &= \frac{14}{2}=7.
+\end{aligned}
+\]
+
+Now substitute \(x=7\) into either original equation; using \(x+y=10\):
+
+\[
+7 + y = 10 \;\Longrightarrow\; y = 10-7 = 3.
+\]
+
+\[
+\boxed{x = 7,\; y = 3}
+\]",325,98,183,42,141,False,stop,93,116.81,2448.3,0.04,1.664,64.33,64.33,100,8.6,5.7,30.86,0.0,0.05,0.1,0.2,0.0,224.6,374.4,62003.0,83.5,,,,374.4,False,,,
+33d2987f-0-27,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,eq-03,medium,quadratic equation,1,What are the solutions of x^2 - 5x + 6 = 0?,x = 2 and x = 3,"The quadratic can be factored:
+
+\[
+x^2 - 5x + 6 = (x-2)(x-3)
+\]
+
+Setting each factor to zero gives the roots:
+
+\[
+\begin{cases}
+x-2 = 0 \;\Rightarrow\; x = 2,\\[4pt]
+x-3 = 0 \;\Rightarrow\; x = 3.
+\end{cases}
+\]
+
+**Solutions:** \(\displaystyle x = 2 \text{ or } x = 3.\)",270,82,154,36,118,False,stop,86,116.42,1085.3,0.081,1.448,64.33,64.33,100,8.6,5.7,30.88,0.0,0.05,0.1,0.2,0.0,249.7,362.2,62003.0,84.4,,,,362.2,False,,,
+33d2987f-0-28,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,logic-01,medium,logic (syllogism),1,"All bloops are razzies, and all razzies are lazzies. Are all bloops definitely lazzies? Answer yes or no.",yes,Yes.,4,148,57,56,1,False,stop,99,118.43,2692.7,0.039,0.562,64.33,64.33,100,8.5,5.7,30.87,0.0,0.05,0.1,0.1,0.0,252.4,142.7,62003.0,68.0,,,,142.7,True,,,
+33d2987f-0-29,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,logic-02,hard,"logic (letter counting, known LLM failure case)",1,How many times does the letter 'r' appear in the word 'strawberry'?,3,The word **strawberry** contains the letter **‘r’ three times**.,64,224,121,94,27,False,stop,85,118.14,1128.5,0.08,1.149,64.33,64.33,100,8.6,5.7,30.88,0.0,0.05,0.1,0.1,0.0,218.6,251.7,62003.0,83.6,,,,251.7,True,,,
+33d2987f-0-30,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,math-01,easy,arithmetic,2,What is 17 * 23? Reply with only the number.,391,391,3,116,55,54,1,False,stop,81,119.03,1024.4,0.081,0.589,64.33,64.33,100,8.8,5.7,30.89,0.0,0.05,0.1,0.1,0.0,236.4,139.7,62003.0,70.5,,,,139.7,True,,,
+33d2987f-0-31,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,fact-01,easy,factual recall,2,What is the capital of Australia? Reply with one word.,Canberra,Canberra,8,97,37,34,3,False,stop,79,119.34,1037.8,0.078,0.429,64.33,64.33,100,9.2,5.7,30.89,0.0,0.05,0.1,0.1,0.0,253.3,109.4,62003.0,75.0,,,,109.4,True,,,
+33d2987f-0-32,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,reason-01,medium,time word problem,2,"If a train leaves at 3:15 PM and the trip takes 2 h 50 min, what time does it arrive? Reply like '6:05 PM'.",6:05 PM,6:05 PM,7,83,63,58,5,False,stop,102,119.43,1069.2,0.098,0.658,64.33,64.33,100,8.4,5.7,30.91,0.0,0.05,0.1,0.1,0.0,200.8,132.7,62003.0,79.7,,,,132.7,True,,,
+33d2987f-0-33,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,cs-01,easy,number systems,2,What is the binary representation of 13? Reply with only the bits.,1101,1101,4,183,60,59,1,False,stop,82,118.34,1064.7,0.082,0.637,64.33,64.33,100,8.7,5.7,30.92,0.0,0.05,0.1,0.1,0.0,247.3,158.1,62003.0,70.0,,,,158.1,True,,,
+33d2987f-0-34,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,trap-01,medium,numeric comparison (known LLM failure case),2,"Which is larger, 9.11 or 9.9? Reply with only the number.",9.9,9.9,3,133,55,54,1,False,stop,87,118.79,2246.1,0.041,0.552,64.33,64.33,100,8.5,5.7,30.93,0.0,0.05,0.1,0.8,0.0,249.7,138.5,62003.0,92.5,,,,138.5,True,,,
+33d2987f-0-35,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,math-02,easy,order of operations,2,What is 144 / 12 + 7 * 3? Reply with only the number.,33,33,2,85,53,52,1,False,stop,87,118.93,1050.1,0.085,0.564,64.33,64.33,100,8.6,5.7,30.93,0.0,0.05,0.1,0.2,0.0,169.5,96.1,62003.0,73.5,,,,96.1,True,,,
+33d2987f-0-36,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,word-01,medium,word problem (rates),2,Pencils cost $0.75 for a pack of 3. How much do 14 pencils cost? Give the final answer in dollars.,$3.50,"The cost per pencil is  
+
+\[
+\frac{0.75\text{ dollars}}{3\text{ pencils}} = 0.25\text{ dollars per pencil}.
+\]
+
+For 14 pencils:
+
+\[
+14 \times 0.25 = 3.50\text{ dollars}.
+\]
+
+**Answer: \$3.50**.",193,183,164,80,84,False,stop,96,117.29,2349.5,0.043,1.483,64.33,64.33,100,8.6,5.7,30.93,0.0,0.05,0.1,0.1,0.0,251.4,373.3,62003.0,83.8,,,,373.3,True,,,
+33d2987f-0-37,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,word-02,medium,word problem (algebra),2,Tom has twice as many apples as Sara. Together they have 27 apples. How many apples does Tom have?,18,"Let Sara have \(S\) apples.  
+Tom has twice as many, so Tom has \(2S\) apples.
+
+Together they have 27 apples:
+
+\[
+S + 2S = 27 \quad\Longrightarrow\quad 3S = 27.
+\]
+
+Solve for \(S\):
+
+\[
+S = \frac{27}{3} = 9.
+\]
+
+Therefore Tom has
+
+\[
+2S = 2 \times 9 = 18.
+\]
+
+**Tom has 18 apples.**",282,100,158,41,117,False,stop,90,118.01,2752.3,0.038,1.427,64.33,64.33,100,8.7,5.7,30.94,0.0,0.05,0.1,0.1,0.0,255.4,365.1,62003.0,86.0,,,,365.1,True,,,
+33d2987f-0-38,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,word-03,hard,word problem (intuition trap),2,A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?,$0.05,"Let  
+
+* \(x\) = cost of the ball (in dollars)  
+* Bat costs \(x + 1.00\) dollars.
+
+The total cost is $1.10, so  
+
+\[
+x + (x + 1.00) = 1.10.
+\]
+
+Combine like terms:
+
+\[
+2x + 1.00 = 1.10 \;\Longrightarrow\; 2x = 0.10 \;\Longrightarrow\; x = 0.05.
+\]
+
+**The ball costs 5 ¢ ( $0.05 ).**",283,176,216,83,133,False,stop,99,117.11,2695.6,0.039,1.936,64.33,64.33,100,8.6,5.7,30.96,0.0,0.05,0.1,0.1,0.0,241.5,468.3,62003.0,85.9,,,,468.3,True,,,
+33d2987f-0-39,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,word-04,hard,word problem (intuition trap),2,"If 5 machines take 5 minutes to make 5 widgets, how many minutes would 100 machines take to make 100 widgets?",5,"**Answer: 5 minutes**
+
+---
+
+### Why?
+
+1. **Find the production rate per machine**  
+   - 5 machines make 5 widgets in 5 minutes.  
+   - That’s \(5 \text{ widgets} / (5 \text{ machines} \times 5 \text{ min}) = \frac{1}{5}\) widget per **machine‑minute**.  
+   - In other words, **one machine needs 5 minutes to make one widget**.
+
+2. **Determine the total “machine‑minutes” needed for 100 widgets**  
+   - Each widget requires 5 machine‑minutes.  
+   - For 100 widgets: \(100 \times 5 = 500\) machine‑minutes.
+
+3. **Divide by the number of machines available**  
+   - With 100 machines working simultaneously:  
+     \[
+     \text{Time} = \frac{500 \text{ machine‑minutes}}{100 \text{ machines}} = 5 \text{ minutes}.
+     \]
+
+So even though there are many more machines, each still needs the same 5 minutes to finish its own widget, and they all work in parallel. The total time stays **5 minutes**.",898,1176,564,320,244,False,stop,95,117.09,1099.8,0.089,4.95,64.33,64.33,100,8.6,5.7,30.96,0.0,0.05,0.1,0.1,0.0,254.9,1262.6,62003.0,90.4,,,,1262.6,True,,,
+33d2987f-0-40,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,eq-01,easy,linear equation,2,Solve for x: 3x - 7 = 2x + 5.,x = 12,"To isolate \(x\), move all terms containing \(x\) to one side and the constant terms to the other side.
+
+\[
+\begin{aligned}
+3x - 7 &= 2x + 5 \\
+3x - 2x &= 5 + 7 \quad (\text{subtract }2x \text{ from both sides and add }7)\\
+x &= 12.
+\end{aligned}
+\]
+
+\[
+\boxed{x = 12}
+\]",271,108,154,44,110,False,stop,85,118.21,2321.7,0.038,1.403,64.33,64.33,100,8.6,5.7,30.97,0.0,0.05,0.1,0.1,0.0,255.4,358.9,62003.0,87.3,,,,358.9,True,,,
+33d2987f-0-41,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,eq-02,medium,system of equations,2,Solve the system of equations: x + y = 10 and x - y = 4. What are x and y?,"x = 7, y = 3","To find \(x\) and \(y\) we can add and subtract the two equations.
+
+\[
+\begin{cases}
+x + y = 10 \\
+x - y = 4
+\end{cases}
+\]
+
+**1. Add the equations**
+
+\[
+(x+y) + (x-y) = 10 + 4 \quad\Longrightarrow\quad 2x = 14 \quad\Longrightarrow\quad x = \frac{14}{2}=7.
+\]
+
+**2. Substitute \(x = 7\) into one of the original equations** (use \(x + y = 10\)):
+
+\[
+7 + y = 10 \quad\Longrightarrow\quad y = 10 - 7 = 3.
+\]
+
+---
+
+\[
+\boxed{x = 7,\; y = 3}
+\]",440,127,244,55,189,False,stop,93,117.75,2359.1,0.042,2.158,64.33,64.33,100,8.8,5.7,30.97,0.0,0.05,0.1,0.6,0.0,235.7,509.2,62003.0,87.0,,,,509.2,False,,,
+33d2987f-0-42,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,eq-03,medium,quadratic equation,2,What are the solutions of x^2 - 5x + 6 = 0?,x = 2 and x = 3,"To solve the quadratic equation  
+
+\[
+x^{2}-5x+6=0,
+\]
+
+look for two numbers that multiply to the constant term \(6\) and add to the coefficient of the linear term \(-5\).
+
+- The pair \( -2\) and \(-3\) satisfies this because  
+  \((-2)\times(-3)=6\) and \((-2)+(-3)=-5\).
+
+Thus the quadratic factors as  
+
+\[
+x^{2}-5x+6=(x-2)(x-3)=0.
+\]
+
+Set each factor equal to zero:
+
+\[
+\begin{cases}
+x-2 = 0 \;\Rightarrow\; x = 2,\\[4pt]
+x-3 = 0 \;\Rightarrow\; x = 3.
+\end{cases}
+\]
+
+\[
+\boxed{x = 2 \text{ or } x = 3}
+\]",510,130,259,53,206,False,stop,86,117.13,2487.5,0.037,2.293,64.33,64.33,100,8.6,5.7,30.97,0.0,0.05,0.1,0.1,0.0,253.5,582.1,62003.0,87.2,,,,582.1,False,,,
+33d2987f-0-43,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,logic-01,medium,logic (syllogism),2,"All bloops are razzies, and all razzies are lazzies. Are all bloops definitely lazzies? Answer yes or no.",yes,Yes.,4,212,77,76,1,False,stop,99,118.42,3111.2,0.034,0.738,64.33,64.33,100,8.6,5.7,30.99,0.0,0.05,0.1,0.1,0.0,244.3,181.1,62003.0,91.0,,,,181.1,True,,,
+33d2987f-0-44,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,gpt-oss:120b,gpt-oss,116.8B,MXFP4,65.37,logic-02,hard,"logic (letter counting, known LLM failure case)",2,How many times does the letter 'r' appear in the word 'strawberry'?,3,The letter **‘r’** appears **3 times** in the word **“strawberry.”**,68,277,140,112,28,False,stop,85,117.85,2205.8,0.041,1.272,64.33,64.33,100,8.7,5.7,30.99,0.0,0.05,0.1,0.1,0.0,220.4,280.9,62003.0,83.6,,,,280.9,True,,,
+33d2987f-1-0,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,qwen3:235b,qwen3moe,235.1B,Q4_K_M,142.15,math-01,easy,arithmetic,0,What is 17 * 23? Reply with only the number.,391,391,3,784,358,357,1,False,stop,26,0.25,5.7,4.588,1411.531,83.69,83.3,100,32.2,6.1,33.21,0.0,0.05,2.9,9.0,2.8,83.0,117172.1,79955.0,0.3,,,,117172.1,True,,,
+33d2987f-1-1,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,qwen3:235b,qwen3moe,235.1B,Q4_K_M,142.15,fact-01,easy,factual recall,0,What is the capital of Australia? Reply with one word.,Canberra,Canberra,8,594,138,136,2,False,stop,22,0.26,5.5,4.004,540.216,83.69,83.3,100,30.9,5.4,29.13,0.0,0.05,2.9,9.3,2.8,83.0,44842.8,79955.0,0.3,,,,44842.8,True,,,
+33d2987f-1-2,unity-NVIDIA-A100-SXM4-80GB,33d2987f,max,qwen3:235b,qwen3moe,235.1B,Q4_K_M,142.15,reason-01,medium,time word problem,0,"If a train leaves at 3:15 PM and the trip takes 2 h 50 min, what time does it arrive? Reply like '6:05 PM'.",6:05 PM,6:05 PM,7,2190,883,880,3,False,stop,48,0.26,11.8,4.06,3440.101,83.69,83.3,100,31.5,6.2,33.6,0.0,0.05,2.9,11.6,2.8,83.0,285625.8,79959.0,0.3,,,,285625.8,True,,,

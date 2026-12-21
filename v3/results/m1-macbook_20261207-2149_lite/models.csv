@@ -1,0 +1,7 @@
+computer,run_id,preset,model,approx_weight_gb,status,mode,verdict,reason,runs_done,digest,weight_gb,family,parameter_size,quantization,num_layers,max_context,capabilities,cold_load_s,mem_gb,vram_gb,gpu_pct,ctx_loaded,load_ram_pct_peak,load_swap_growth_gb,median_gen_tok_s,auto_match_rate,avg_tokens_out,stutter_p99_excess_ms,ram_pct_peak,swap_growth_gb,minutes
+m1-macbook,92337fc3,lite,qwen3:0.6b,0.52,ran,full,sluggish,RAM 89%,2,7df6b6e09427,0.52,qwen3,751.63M,Q4_K_M,28,40960,"completion,tools,thinking",0.83,0.83,0.83,100,4096,84.7,0.0,101.315,0.667,848.1,0.0,89.2,0.24,4.5
+m1-macbook,92337fc3,lite,qwen3:1.7b,1.36,ran,full,sluggish,RAM 91%; swap +0.47 GB,2,8f68893c685c,1.36,qwen3,2.0B,Q4_K_M,28,40960,"completion,tools,thinking",1.35,1.45,1.45,100,4096,67.4,0.0,43.32,0.767,1073.3,0.0,91.0,0.466,13.0
+m1-macbook,92337fc3,lite,llama3.2:3b,2.0,ran,full,sluggish,RAM 93%,2,a80c4f17acd5,2.02,llama,3.2B,Q4_K_M,28,131072,"completion,tools",2.37,2.56,2.56,100,4096,90.9,0.0,28.115000000000002,0.7,72.4,4.2,92.9,0.071,1.7
+m1-macbook,92337fc3,lite,qwen3:4b,2.5,ran,full,unusable,RAM 98%; swap +1.35 GB,1,359d7dd4bcda,2.5,qwen3,4.0B,Q4_K_M,36,262144,"completion,tools,thinking",2.35,3.18,3.18,100,4096,93.7,0.127,16.39,1.0,661.3,15.3,98.0,1.347,2.1
+m1-macbook,92337fc3,lite,gemma3:4b,3.3,skipped,,,at/above this machine's limit (2.5 GB model failed or was unusable),0,,,,,,,,,,,,,,,,,,,,,,
+m1-macbook,92337fc3,lite,qwen3:8b,5.23,skipped,,,at/above this machine's limit (2.5 GB model failed or was unusable),0,,,,,,,,,,,,,,,,,,,,,,

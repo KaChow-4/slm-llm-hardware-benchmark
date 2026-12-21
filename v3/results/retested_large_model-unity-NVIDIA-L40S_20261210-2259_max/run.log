@@ -1,0 +1,32 @@
+Output folder: v3/results/unity-NVIDIA-L40S_20261210-2259_max
+
+Measuring idle baseline (10 s, don't use the computer)...
+  idle: CPU 6.8%, RAM 9.7%, stutter p99 0.1 ms, GPU 35.0 W
+
+Calibrating time estimate...
+  probe qwen3:0.6b: 248.63 tok/s, 100% on GPU
+  probe qwen3:1.7b: 255.69 tok/s, 100% on GPU
+
+Estimated time, preset 'max' (15 prompts x 3 runs, budget 420 min):
+  model             weights  on GPU   tok/s  minutes  note
+  gpt-oss:120b       65.0GB      0%    65.9     12.8  
+  qwen3:235b        142.0GB      0%    15.7     46.2  
+  sweeps                                        16.0
+  TOTAL ~ 75 min. Rough: real runs usually land within ~0.5-2x.
+
+=== gpt-oss:120b === 116.8B params, MXFP4, 65.37 GB, est. 13 min
+  loaded in 221.6 s: 46.85 GB in memory, 97% on GPU
+  r0 math-01   ok    49 tok    1.43 tok/s | '391'
+  r0 fact-01   ok    41 tok    1.43 tok/s | 'Canberra'
+  r0 reason-01 ok    65 tok    1.34 tok/s | '6:05\u202fPM'
+  clearly unusable after 3 answers (1.4 tok/s) - stopping this model
+  verdict: UNUSABLE (1.4 tok/s)
+
+=== qwen3:235b: skipped - at/above this machine's limit (65.0 GB model failed or was unusable)
+
+================ SUMMARY ================
+  gpt-oss:120b     unusable  1.4 tok/s
+  qwen3:235b       skipped   at/above this machine's limit (65.0 GB model failed or was unusable)
+  Biggest usable model on unity-NVIDIA-L40S: None
+  Total time 5.7 min. Results in v3/results/unity-NVIDIA-L40S_20261210-2259_max
+  Next: commit and push that folder to the repo (v3/README.md step 5); Claude grades responses.csv.

@@ -1,0 +1,56 @@
+Ollama 0.40.16 on rtx3050ti-laptop; nvidia-smi: yes; psutil: yes
+
+=== qwen3:0.6b ===
+  751.63M params, Q4_K_M, 0.52 GB weights, 28 layers
+  cold load 7.912s; in memory 0.93 GB (100% on GPU)
+  ~  512-token prompt: prefill   3780.6 tok/s, TTFT 0.196s
+  ~ 1024-token prompt: prefill   3318.0 tok/s, TTFT 0.335s
+  ~ 2048-token prompt: prefill   4462.2 tok/s, TTFT 0.494s
+  ~ 4096-token prompt: prefill   4867.3 tok/s, TTFT 0.893s
+  gen 64.8 tok/s = 34 GB/s of weights; 3.85 tok/J; accuracy 4/5
+  saved to results_rtx3050ti-laptop.csv
+
+=== qwen3:1.7b ===
+  2.0B params, Q4_K_M, 1.36 GB weights, 28 layers
+  cold load 4.871s; in memory 1.71 GB (100% on GPU)
+  ~  512-token prompt: prefill   1884.2 tok/s, TTFT 0.339s
+  ~ 1024-token prompt: prefill   2000.2 tok/s, TTFT 0.548s
+  ~ 2048-token prompt: prefill   2410.1 tok/s, TTFT 0.888s
+  ~ 4096-token prompt: prefill   2564.1 tok/s, TTFT 1.628s
+  gen 33.2 tok/s = 45 GB/s of weights; 1.68 tok/J; accuracy 4/5
+  saved to results_rtx3050ti-laptop.csv
+
+=== qwen3:4b ===
+  4.0B params, Q4_K_M, 2.5 GB weights, 36 layers
+  cold load 26.254s; in memory 3.53 GB (66% on GPU)
+  ~  512-token prompt: prefill    446.1 tok/s, TTFT 1.249s
+  ~ 1024-token prompt: prefill    693.3 tok/s, TTFT 1.560s
+  ~ 2048-token prompt: prefill    648.9 tok/s, TTFT 3.521s
+  ~ 4096-token prompt: prefill    769.5 tok/s, TTFT 5.452s
+  gen 19.8 tok/s = 50 GB/s of weights; 0.99 tok/J; accuracy 1/5
+  saved to results_rtx3050ti-laptop.csv
+
+=== qwen3:8b ===
+  8.2B params, Q4_K_M, 5.23 GB weights, 36 layers
+  cold load 13.581s; in memory 5.99 GB (39% on GPU)
+  ~  512-token prompt: prefill    276.5 tok/s, TTFT 1.956s
+  ~ 1024-token prompt: prefill    352.2 tok/s, TTFT 3.079s
+  ~ 2048-token prompt: prefill    388.8 tok/s, TTFT 5.439s
+  ~ 4096-token prompt: prefill    272.5 tok/s, TTFT 10.223s
+  gen 5.1 tok/s = 26 GB/s of weights; 0.25 tok/J; accuracy 5/5
+  saved to results_rtx3050ti-laptop.csv
+
+=== GPU offload sweep on qwen3:8b (36 layers) ===
+  num_gpu=  0 (  0% in VRAM): 6.1 tok/s, 8.0 W
+  num_gpu=  9 ( 29% in VRAM): 5.5 tok/s, 11.6 W
+  num_gpu= 18 ( 50% in VRAM): 8.2 tok/s, 14.7 W
+  num_gpu= 27 ( 70% in VRAM): 12.4 tok/s, 20.7 W
+  num_gpu= 36 ( 91% in VRAM): 5.0 tok/s, 23.4 W
+
+=== Context-length sweep on qwen3:8b ===
+  num_ctx=  2048: 5.68 GB in memory (2.34 GB VRAM, 41%), 7.2 tok/s
+  num_ctx=  8192: 6.6 GB in memory (2.36 GB VRAM, 36%), 6.5 tok/s
+  num_ctx= 32768: 10.33 GB in memory (2.29 GB VRAM, 22%), 4.6 tok/s
+
+Rows appended to results_rtx3050ti-laptop.csv and sweeps_rtx3050ti-laptop.csv; summary in results_rtx3050ti-laptop_bac74375.README.md
+EXIT 0

@@ -1,0 +1,84 @@
+Output folder: v3/results/unity-NVIDIA-H100-80GB-HBM3_20261215-1641_max
+
+Measuring idle baseline (10 s, don't use the computer)...
+  idle: CPU 1.2%, RAM 1.1%, stutter p99 0.2 ms, GPU 69.8 W
+
+Calibrating time estimate...
+  probe qwen3:0.6b: 235.57 tok/s, 100% on GPU
+  probe qwen3:1.7b: 404.19 tok/s, 100% on GPU
+
+Estimated time, preset 'max' (15 prompts x 3 runs, budget 420 min):
+  model             weights  on GPU   tok/s  minutes  note
+  gpt-oss:120b       65.0GB      0%    62.4     13.3  
+  qwen3:235b        142.0GB      0%    14.9     48.3  
+  sweeps                                        16.0
+  TOTAL ~ 78 min. Rough: real runs usually land within ~0.5-2x.
+
+=== gpt-oss:120b === 116.8B params, MXFP4, 65.37 GB, est. 13 min
+  loaded in 172.34 s: 64.33 GB in memory, 100% on GPU
+  r0 math-01   ok    43 tok   162.7 tok/s | '391'
+  r0 fact-01   ok    46 tok  180.55 tok/s | 'Canberra'
+  r0 reason-01 ok    64 tok   192.8 tok/s | '6:05\u202fPM'
+  r0 cs-01     ok    43 tok  193.49 tok/s | '1101'
+  r0 trap-01   ok    46 tok  194.28 tok/s | '9.9'
+  r0 math-02   ok    42 tok  194.31 tok/s | '33'
+  r0 word-01   ok   119 tok  192.18 tok/s | 'Each pencil costs  \n\n\\[\n\\frac{\\$0.75}{3}= \\$0.25\n\\'
+  r0 word-02   ok   201 tok  190.93 tok/s | 'Let’s set up the equations.\n\n* Let\u202f\\(S\\) be the nu'
+  r0 word-03   ok   311 tok  190.76 tok/s | 'Let  \n\n- \\(b\\) = cost of the ball (in dollars)  \n-'
+  r0 word-04   ok   265 tok  190.77 tok/s | 'Each machine works independently and at the same s'
+  r0 eq-01     ok   197 tok  191.98 tok/s | '**Step‑by‑step solution**\n\n\\[\n3x - 7 = 2x + 5\n\\]\n\n'
+  r0 eq-02     ??   241 tok  191.02 tok/s | 'To find \\(x\\) and \\(y\\), solve the two linear equa'
+  r0 eq-03     ??   213 tok  191.04 tok/s | 'To solve the quadratic\n\n\\[\nx^{2}-5x+6=0,\n\\]\n\nlook '
+  r0 logic-01  ok    43 tok  195.72 tok/s | 'Yes.'
+  r0 logic-02  ok   159 tok  191.83 tok/s | 'The letter **‘r’** appears **3 times** in the word'
+  r1 math-01   ok    50 tok  194.13 tok/s | '391'
+  r1 fact-01   ok    37 tok  195.65 tok/s | 'Canberra'
+  r1 reason-01 ok    47 tok  193.52 tok/s | '6:05\u202fPM'
+  r1 cs-01     ok    52 tok  191.86 tok/s | '1101'
+  r1 trap-01   ok    34 tok  194.14 tok/s | '9.9'
+  r1 math-02   ok    58 tok  194.17 tok/s | '33'
+  r1 word-01   ok   115 tok  192.32 tok/s | 'Each pencil costs  \n\n\\[\n\\frac{\\$0.75}{3}= \\$0.25\n\\'
+  r1 word-02   ok   181 tok  191.49 tok/s | 'Let\u202fSara have \\(x\\) apples.  \nThen Tom has twice a'
+  r1 word-03   ok   292 tok  190.14 tok/s | 'Let  \n\n* \\(b\\) = price of the **ball** (in dollars'
+  r1 word-04   ok   274 tok   190.2 tok/s | '**Answer: 5\u202fminutes**\n\n**Why?**  \n\n- The statement'
+  r1 eq-01     ok   202 tok  190.28 tok/s | '**Step‑by‑step solution**\n\n\\[\n3x - 7 = 2x + 5\n\\]\n\n'
+  r1 eq-02     ??   199 tok  191.59 tok/s | 'To solve the system  \n\n\\[\n\\begin{cases}\nx + y = 10'
+  r1 eq-03     ??   226 tok  191.61 tok/s | 'To find the roots of  \n\n\\[\nx^{2}-5x+6=0,\n\\]\n\nfacto'
+  r1 logic-01  ok    58 tok  192.21 tok/s | 'Yes.'
+  r1 logic-02  ok   160 tok  191.23 tok/s | 'The word **“strawberry”** contains the letter **‘r'
+  r2 math-01   ok    51 tok  194.77 tok/s | '391'
+  r2 fact-01   ok    39 tok  193.57 tok/s | 'Canberra'
+  r2 reason-01 ok    64 tok  193.05 tok/s | '6:05\u202fPM'
+  r2 cs-01     ok    47 tok  194.54 tok/s | '1101'
+  r2 trap-01   ok    51 tok   195.7 tok/s | '9.9'
+  r2 math-02   ok    46 tok  192.32 tok/s | '33'
+  r2 word-01   ok   107 tok  190.44 tok/s | 'Each pencil costs  \n\n\\[\n\\frac{\\$0.75}{3}= \\$0.25.\n'
+  r2 word-02   ok   178 tok  189.75 tok/s | 'Let Sara have \\(x\\) apples.  \nThen Tom has twice a'
+  r2 word-03   ok   240 tok  189.37 tok/s | '**Answer:\u202f\\$0.05 (five cents).**\n\n**Why?**  \nLet\u202f\\'
+  r2 word-04   ok   367 tok  189.16 tok/s | '**Answer: 5\u202fminutes**\n\n**Why?**\n\n1. **Interpret th'
+  r2 eq-01     ok   208 tok  190.54 tok/s | '**Step‑by‑step solution**\n\n\\[\n3x - 7 = 2x + 5\n\\]\n\n'
+  r2 eq-02     ??   225 tok  190.13 tok/s | 'To find \\(x\\) and \\(y\\) we can use the two equatio'
+  r2 eq-03     ??   249 tok  191.13 tok/s | 'To solve the quadratic equation  \n\n\\[\nx^{2}-5x+6=0'
+  r2 logic-01  ok    79 tok   192.5 tok/s | 'Yes.'
+  r2 logic-02  ok   133 tok  192.48 tok/s | 'The word **“strawberry”** contains **3** occurrenc'
+  verdict: USABLE (191.9 tok/s, RAM 2%, stutter +0 ms)
+  ~512-token prompt: prefill 2467.2 tok/s, TTFT 0.243 s
+  ~1024-token prompt: prefill 2964.6 tok/s, TTFT 0.377 s
+  ~2048-token prompt: prefill 3567.5 tok/s, TTFT 0.599 s
+  ~4096-token prompt: prefill 4087.7 tok/s, TTFT 1.029 s
+  ~8192-token prompt: prefill 4364.4 tok/s, TTFT 1.911 s
+
+=== qwen3:235b === 235.1B params, Q4_K_M, 142.15 GB, est. 14 min
+  loaded in 489.8 s: 83.69 GB in memory, 100% on GPU
+  r0 math-01   ok   312 tok    0.26 tok/s | '391'
+  r0 fact-01   ok   179 tok    0.26 tok/s | 'Canberra'
+  r0 reason-01 ok   741 tok    0.26 tok/s | '6:05 PM'
+  clearly unusable after 3 answers (0.3 tok/s) - stopping this model
+  verdict: UNUSABLE (0.3 tok/s)
+
+================ SUMMARY ================
+  gpt-oss:120b     usable    191.9 tok/s, RAM 2%, stutter +0 ms
+  qwen3:235b       unusable  0.3 tok/s
+  Biggest usable model on unity-NVIDIA-H100-80GB-HBM3: gpt-oss:120b
+  Total time 90.9 min. Results in v3/results/unity-NVIDIA-H100-80GB-HBM3_20261215-1641_max
+  Next: commit and push that folder to the repo (v3/README.md step 5); Claude grades responses.csv.

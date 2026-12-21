@@ -1,0 +1,4 @@
+computer,run_id,model,sweep,value,layers_total,mem_gb,vram_gb,gpu_pct,ctx_loaded,prompt_tokens,tokens_out,gen_tok_s,prefill_tok_s,ttft_s,load_s,total_s,done_reason,cpu_pct_avg,ram_pct_peak,ram_used_gb_peak,swap_growth_gb,ollama_rss_gb_peak,stutter_p99_ms,stutter_max_ms,stutter_p99_excess_ms,cpu_power_w_avg,gpu_power_w_avg,soc_power_w_avg,soc_energy_j,energy_j
+m1-macbook,92337fc3,qwen3:4b,num_gpu,0,36,3.51,0.0,0,4096,21,128,3.26,3.3,6.461,0.023,45.871,length,52.3,90.2,5.15,0.307,0.02,11.1,230.0,3.2,6.21,0.04,7.41,340.9,340.9
+m1-macbook,92337fc3,qwen3:4b,num_gpu,18,36,3.59,1.71,48,4096,21,127,17.67,52.5,0.402,0.003,7.593,stop,49.6,89.8,5.2,0.0,0.02,8.1,22.7,0.2,8.54,3.65,12.19,92.8,92.8
+m1-macbook,92337fc3,qwen3:4b,num_gpu,36,36,3.59,3.09,86,4096,21,128,21.73,98.4,0.216,0.002,6.111,length,28.0,93.6,6.09,0.02,0.03,7.4,8.8,0.0,1.41,8.55,9.96,61.1,61.1

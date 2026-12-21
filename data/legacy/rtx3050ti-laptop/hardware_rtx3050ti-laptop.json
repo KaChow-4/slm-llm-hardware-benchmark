@@ -1,0 +1,15 @@
+{
+    "computer":  "rtx3050ti-laptop",
+    "collected_at":  "2026-10-27T13:47:13",
+    "os":  "Microsoft Windows 11 Pro",
+    "cpu":  "AMD Ryzen 7 5800H with Radeon Graphics",
+    "cpu_cores":  8,
+    "cpu_threads":  16,
+    "ram_gb":  15.4,
+    "gpus":  [
+                 "AMD Radeon(TM) Graphics",
+                 "NVIDIA GeForce RTX 3050 Ti Laptop GPU"
+             ],
+    "nvidia_smi":  "NVIDIA GeForce RTX 3050 Ti Laptop GPU, 4096 MiB, 581.57, 8.6",
+    "ollama":  "Warning: could not connect to a running Ollama instance\r\nWarning: client version is 0.40.11"
+}

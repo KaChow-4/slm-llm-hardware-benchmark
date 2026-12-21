@@ -1,0 +1,564 @@
+Output folder: v3/results/unity-NVIDIA-H100-80GB-HBM3_20261203-2054_max
+
+Measuring idle baseline (10 s, don't use the computer)...
+  idle: CPU 5.1%, RAM 2.3%, stutter p99 0.1 ms, GPU 71.9 W
+
+Calibrating time estimate...
+  probe qwen3:0.6b: 15.63 tok/s, 100% on GPU
+  probe qwen3:1.7b: 321.97 tok/s, 100% on GPU
+
+Estimated time, preset 'max' (15 prompts x 3 runs, budget 420 min):
+  model             weights  on GPU   tok/s  minutes  note
+  qwen3:0.6b          0.5GB      0%    15.6     40.5  
+  qwen3:1.7b          1.4GB      0%     7.9     79.2  
+  llama3.2:3b         2.0GB      0%     5.8     24.2  
+  qwen3:4b            2.5GB      0%     4.8    131.7  likely sluggish (<5 tok/s)
+  gemma3:4b           3.3GB      0%     3.7     37.2  likely sluggish (<5 tok/s)
+  qwen3:8b            5.2GB      0%     2.4     92.4  likely sluggish (<5 tok/s); 1 run
+  gemma3:12b          8.1GB      0%     1.6     22.8  likely unusable (<2 tok/s); limit check (5 prompts)
+  qwen3:14b           9.3GB      0%     1.4      0.0  likely unusable (<2 tok/s); skipped: time budget
+  gpt-oss:20b        14.0GB      0%     5.0     18.9  likely sluggish (<5 tok/s); limit check (5 prompts)
+  gemma3:27b         17.0GB      0%     0.8      0.0  likely unusable (<2 tok/s); skipped: time budget
+  qwen3:30b          19.0GB      0%     5.6     17.2  limit check (5 prompts)
+  qwen3:32b          20.0GB      0%     0.7      0.0  likely unusable (<2 tok/s); skipped: time budget
+  llama3.3:70b       43.0GB      0%     0.3      0.0  likely unusable (<2 tok/s); skipped: time budget
+  gpt-oss:120b       65.0GB      0%     4.1      0.0  likely sluggish (<5 tok/s); skipped: time budget
+  qwen3:235b        142.0GB      0%     1.0      0.0  likely unusable (<2 tok/s); skipped: time budget
+  sweeps                                        16.0
+  TOTAL ~ 480 min. Rough: real runs usually land within ~0.5-2x.
+
+=== qwen3:0.6b === 751.63M params, Q4_K_M, 0.52 GB, est. 41 min
+  loaded in 4.64 s: 0.93 GB in memory, 100% on GPU
+  r0 math-01   ok   480 tok  536.34 tok/s | '17 * 23 = 391\n\nThe final answer is 391.'
+  r0 fact-01   ok    96 tok  575.04 tok/s | 'Canberra'
+  r0 reason-01 ok   947 tok  574.89 tok/s | '6:05 PM'
+  r0 cs-01     ok   386 tok  579.69 tok/s | '1101'
+  r0 trap-01   ok   330 tok  585.21 tok/s | '9.9'
+  r0 math-02   ok   343 tok  579.82 tok/s | '33'
+  r0 word-01   ok  1596 tok  572.94 tok/s | 'To determine the cost of 14 pencils when a pack co'
+  r0 word-02   ok   634 tok  586.95 tok/s | "To solve the problem, let's break it down step by "
+  r0 word-03   ok  1151 tok  572.87 tok/s | "To solve the problem, let's break it down step by "
+  r0 word-04   ok  2660 tok  557.38 tok/s | 'To determine how long it would take 100 machines t'
+  r0 eq-01     ok   914 tok  578.74 tok/s | 'To solve the equation $ 3x - 7 = 2x + 5 $, we aim '
+  r0 eq-02     ??   989 tok  574.83 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r0 eq-03     ok  1138 tok  578.26 tok/s | 'To solve the quadratic equation $ x^2 - 5x + 6 = 0'
+  r0 logic-01  ok   395 tok  580.28 tok/s | 'Yes. Since all bloops are razzies and all razzies '
+  r0 logic-02  ok   272 tok  581.83 tok/s | 'The word "strawberry" contains the letter \'r\' in t'
+  r1 math-01   ok  1035 tok  576.27 tok/s | '391'
+  r1 fact-01   ok   100 tok  585.52 tok/s | 'Canberra'
+  r1 reason-01 ok  2734 tok  558.25 tok/s | 'To determine the arrival time of the train, we sta'
+  r1 cs-01     ok  1125 tok  576.66 tok/s | '1101'
+  r1 trap-01   ok   210 tok  581.42 tok/s | '9.9'
+  r1 math-02   ok   277 tok  586.04 tok/s | '33'
+  r1 word-01   ok  1531 tok  570.65 tok/s | 'To determine the cost of 14 pencils when a pack of'
+  r1 word-02   ok   576 tok  580.08 tok/s | 'Tom has twice as many apples as Sara, and together'
+  r1 word-03   ok  1239 tok  570.45 tok/s | 'To determine how much the ball costs, we begin by '
+  r1 word-04   ok  4044 tok  539.49 tok/s | 'To determine how long it would take 100 machines t'
+  r1 eq-01     ok   838 tok  573.24 tok/s | 'To solve the equation $3x - 7 = 2x + 5$, follow th'
+  r1 eq-02     ok  1059 tok  583.11 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r1 eq-03     ??  1545 tok   566.0 tok/s | 'To solve the quadratic equation $ x^2 - 5x + 6 = 0'
+  r1 logic-01  ok   475 tok  581.12 tok/s | 'Yes. All bloops are definitely lazzies because:\n\n1'
+  r1 logic-02  ok   337 tok  586.32 tok/s | 'The word "strawberry" contains two instances of th'
+  r2 math-01   ok   416 tok  571.94 tok/s | '391'
+  r2 fact-01   ok    93 tok  589.99 tok/s | 'Canberra'
+  r2 reason-01 ok   707 tok  577.73 tok/s | 'The train leaves at 3:15 PM and takes 2 hours and '
+  r2 cs-01     ok  1567 tok  570.77 tok/s | '1101'
+  r2 trap-01   ??   315 tok  586.76 tok/s | '9.11'
+  r2 math-02   ok   735 tok  578.49 tok/s | '33'
+  r2 word-01   ok  1497 tok  570.17 tok/s | 'To determine the cost of 14 pencils when a pack of'
+  r2 word-02   ok   847 tok  581.11 tok/s | "To solve the problem, let's break it down step by "
+  r2 word-03   ok  1920 tok  562.94 tok/s | "To determine how much the ball costs, let's break "
+  r2 word-04   ok  4220 tok  537.66 tok/s | 'To determine how long it would take 100 machines t'
+  r2 eq-01     ok   693 tok  577.39 tok/s | 'To solve the equation $3x - 7 = 2x + 5$, follow th'
+  r2 eq-02     ??   911 tok   572.9 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r2 eq-03     ok   945 tok  575.56 tok/s | 'To solve the quadratic equation $ x^2 - 5x + 6 = 0'
+  r2 logic-01  ok   398 tok  579.83 tok/s | 'Yes, all bloops are definitely lazzies. This is de'
+  r2 logic-02  ??   386 tok   576.8 tok/s | "The letter 'r' appears **four times** in the word "
+  verdict: USABLE (576.8 tok/s, RAM 3%, stutter +0 ms)
+  ~512-token prompt: prefill 9913.0 tok/s, TTFT 0.058 s
+  ~1024-token prompt: prefill 19054.2 tok/s, TTFT 0.057 s
+  ~2048-token prompt: prefill 22023.1 tok/s, TTFT 0.096 s
+  ~4096-token prompt: prefill 22715.6 tok/s, TTFT 0.184 s
+  ~8192-token prompt: prefill 24732.3 tok/s, TTFT 0.336 s
+
+=== qwen3:1.7b === 2.0B params, Q4_K_M, 1.36 GB, est. 4 min
+  loaded in 4.91 s: 1.71 GB in memory, 100% on GPU
+  r0 math-01   ok  1946 tok  459.61 tok/s | '17 × 23 = 391\n\nThe final answer is $\\boxed{391}$.'
+  r0 fact-01   ok   158 tok  489.19 tok/s | 'Canberra'
+  r0 reason-01 ??  1362 tok  472.11 tok/s | 'To determine the arrival time of the train, we sta'
+  r0 cs-01     ok   876 tok  480.01 tok/s | '1101'
+  r0 trap-01   ok   349 tok  487.15 tok/s | '9.9'
+  r0 math-02   ok   714 tok  478.79 tok/s | '33'
+  r0 word-01   ok  2943 tok  459.98 tok/s | 'To determine the cost of 14 pencils when a pack of'
+  r0 word-02   ok  1113 tok  474.28 tok/s | 'To solve the problem, we start by defining the var'
+  r0 word-03   ok  1217 tok  473.92 tok/s | 'To solve this problem, we begin by defining the va'
+  r0 word-04   ok  2895 tok  459.47 tok/s | 'To determine how long it would take 100 machines t'
+  r0 eq-01     ok  1107 tok  475.24 tok/s | 'To solve the equation:\n\n$$\n3x - 7 = 2x + 5\n$$\n\n---'
+  r0 eq-02     ??   934 tok  479.33 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r0 eq-03     ??  1773 tok  468.33 tok/s | 'To solve the quadratic equation:\n\n$$\nx^2 - 5x + 6 '
+  r0 logic-01  ok   501 tok  479.91 tok/s | 'Yes.\n\n**Explanation:**  \nThe statements "All bloop'
+  r0 logic-02  ok   787 tok  477.79 tok/s | "To determine how many times the letter **'r'** app"
+  r1 math-01   ok   801 tok  483.75 tok/s | '391'
+  r1 fact-01   ok   115 tok  494.16 tok/s | 'Canberra'
+  r1 reason-01 ok   653 tok  480.01 tok/s | 'To determine the arrival time, we start with the d'
+  r1 cs-01     ok   711 tok  482.39 tok/s | '1101'
+  r1 trap-01   ok   386 tok  485.32 tok/s | '9.9'
+  r1 math-02   ok   600 tok  479.11 tok/s | '144 divided by 12 is 12, and 7 multiplied by 3 is '
+  r1 word-01   ok  4826 tok  446.99 tok/s | 'To determine how much 14 pencils cost, we start by'
+  r1 word-02   ok   972 tok   474.6 tok/s | "To solve the problem, let's break it down step by "
+  r1 word-03   ok  1411 tok   472.6 tok/s | 'To solve the problem, we are given two key pieces '
+  r1 word-04   ok  2785 tok   458.5 tok/s | 'To solve the problem, we need to determine how lon'
+  r1 eq-01     ok  1351 tok  472.28 tok/s | 'To solve the equation:\n\n$$\n3x - 7 = 2x + 5\n$$\n\n---'
+  r1 eq-02     ok  1137 tok  473.53 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r1 eq-03     ??  1822 tok  465.88 tok/s | 'To solve the quadratic equation:\n\n$$\nx^2 - 5x + 6 '
+  r1 logic-01  ok   506 tok  482.85 tok/s | 'Yes.\n\n**Explanation:**  \nThe premises state:  \n1. '
+  r1 logic-02  ok   999 tok  476.78 tok/s | "To determine how many times the letter **'r'** app"
+  r2 math-01   ok   993 tok  461.97 tok/s | '391'
+  r2 fact-01   ok   123 tok  489.83 tok/s | 'Canberra'
+  r2 reason-01 ok   879 tok  479.32 tok/s | 'To determine the arrival time, we start with the d'
+  r2 cs-01     ok   974 tok  478.85 tok/s | 'The binary representation of 13 is obtained by con'
+  r2 trap-01   ok   358 tok  483.58 tok/s | '9.9'
+  r2 math-02   ok   969 tok  475.12 tok/s | 'The expression to evaluate is:\n\n$$\n\\frac{144}{12} '
+  r2 word-01   ok  2269 tok  465.06 tok/s | 'To determine how much 14 pencils cost when a pack '
+  r2 word-02   ok   909 tok   476.8 tok/s | 'To solve the problem, we start by defining the num'
+  r2 word-03   ok  1695 tok  470.67 tok/s | "To solve the problem, let's carefully analyze the "
+  r2 word-04   ok  3546 tok  453.13 tok/s | 'To determine how long it would take 100 machines t'
+  r2 eq-01     ok  1045 tok  464.33 tok/s | 'To solve the equation:\n\n$$\n3x - 7 = 2x + 5\n$$\n\n---'
+  r2 eq-02     ??  1108 tok  474.13 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r2 eq-03     ??  1710 tok  471.95 tok/s | 'To solve the quadratic equation:\n\n$$\nx^2 - 5x + 6 '
+  r2 logic-01  ok   509 tok  484.31 tok/s | 'Yes.\n\n**Explanation:**  \nThe premises state:  \n1. '
+  r2 logic-02  ok   758 tok  478.66 tok/s | "To determine how many times the letter **'r'** app"
+  verdict: USABLE (475.2 tok/s, RAM 3%, stutter +0 ms)
+  ~512-token prompt: prefill 9821.8 tok/s, TTFT 0.057 s
+  ~1024-token prompt: prefill 14558.9 tok/s, TTFT 0.075 s
+  ~2048-token prompt: prefill 15239.6 tok/s, TTFT 0.138 s
+  ~4096-token prompt: prefill 21327.6 tok/s, TTFT 0.196 s
+  ~8192-token prompt: prefill 23311.3 tok/s, TTFT 0.356 s
+
+=== llama3.2:3b === 3.2B params, Q4_K_M, 2.02 GB, est. 1 min
+  loaded in 17.53 s: 2.56 GB in memory, 100% on GPU
+  r0 math-01   ok     2 tok  112.63 tok/s | '391'
+  r0 fact-01   ok     3 tok  310.46 tok/s | 'Canberra'
+  r0 reason-01 ok    61 tok   348.1 tok/s | 'To find the arrival time, add 2 hours and 50 minut'
+  r0 cs-01     ok     3 tok  444.58 tok/s | '1101'
+  r0 trap-01   ??     4 tok  400.48 tok/s | '9.11'
+  r0 math-02   ??     2 tok   510.2 tok/s | '120'
+  r0 word-01   ok   110 tok  367.22 tok/s | 'To find the cost of 14 pencils, we need to first f'
+  r0 word-02   ok   169 tok   380.3 tok/s | "To solve this problem, let's use algebra. Let T be"
+  r0 word-03   ok   137 tok  381.57 tok/s | 'Let\'s call the cost of the ball "x". Since the bat'
+  r0 word-04   ok    70 tok  381.57 tok/s | 'If 5 machines take 5 minutes to make 5 widgets, it'
+  r0 eq-01     ok   127 tok  380.18 tok/s | 'To solve for x, we need to isolate the variable x '
+  r0 eq-02     ??   197 tok   381.7 tok/s | 'To solve the system of equations, we can use the m'
+  r0 eq-03     ??   224 tok  378.41 tok/s | 'To solve the equation x^2 - 5x + 6 = 0, we can use'
+  r0 logic-01  ok     3 tok  446.76 tok/s | 'Yes.'
+  r0 logic-02  ??    16 tok  388.15 tok/s | "The letter 'r' appears twice in the word 'strawber"
+  r1 math-01   ok     2 tok   581.4 tok/s | '391'
+  r1 fact-01   ok     4 tok  403.27 tok/s | 'Canberra.'
+  r1 reason-01 ??    64 tok  372.17 tok/s | 'To find the arrival time, we need to add 2 hours a'
+  r1 cs-01     ok     3 tok  452.01 tok/s | '1101'
+  r1 trap-01   ??     4 tok  499.31 tok/s | '9.11'
+  r1 math-02   ??     2 tok  533.19 tok/s | '116'
+  r1 word-01   ok   110 tok  373.99 tok/s | 'To find the cost of 14 pencils, we need to first f'
+  r1 word-02   ok   131 tok  383.75 tok/s | "Let's start by using a variable to represent the n"
+  r1 word-03   ok   138 tok  381.31 tok/s | "Let's say the cost of the ball is x.\n\nSince the ba"
+  r1 word-04   ok    67 tok  379.82 tok/s | 'If 5 machines take 5 minutes to make 5 widgets, it'
+  r1 eq-01     ok   123 tok  380.73 tok/s | 'To solve for x, we need to isolate x on one side o'
+  r1 eq-02     ??   140 tok   378.1 tok/s | 'To solve the system of equations, we can add the t'
+  r1 eq-03     ok   262 tok  377.59 tok/s | 'To solve the quadratic equation x^2 - 5x + 6 = 0, '
+  r1 logic-01  ??     3 tok  524.29 tok/s | 'No.'
+  r1 logic-02  ok    17 tok  388.03 tok/s | "The letter 'r' appears three times in the word 'st"
+  r2 math-01   ok     2 tok  617.28 tok/s | '391'
+  r2 fact-01   ok     4 tok  392.39 tok/s | 'Canberra.'
+  r2 reason-01 ??   116 tok  370.97 tok/s | 'To find the arrival time, we need to add the trave'
+  r2 cs-01     ok     3 tok  479.92 tok/s | '1101'
+  r2 trap-01   ??     4 tok  463.93 tok/s | '9.11'
+  r2 math-02   ??     2 tok  560.22 tok/s | '120'
+  r2 word-01   ok   111 tok   375.3 tok/s | 'To find the cost of 14 pencils, we need to first f'
+  r2 word-02   ok   106 tok  385.07 tok/s | "Let's say Sara has x apples. Since Tom has twice a"
+  r2 word-03   ok   137 tok   384.8 tok/s | 'Let\'s call the cost of the ball "x".\n\nSince the ba'
+  r2 word-04   ok    84 tok  382.33 tok/s | 'If 5 machines take 5 minutes to make 5 widgets, it'
+  r2 eq-01     ok   111 tok  381.94 tok/s | 'To solve for x, we need to isolate the variable x '
+  r2 eq-02     ??   215 tok  381.27 tok/s | 'To solve the system of equations, we can use the m'
+  r2 eq-03     ok   156 tok  378.17 tok/s | 'To solve the equation x^2 - 5x + 6 = 0, we can use'
+  r2 logic-01  ok     3 tok  551.98 tok/s | 'Yes.'
+  r2 logic-02  ??    16 tok  389.11 tok/s | 'The letter "r" appears twice in the word "strawber'
+  verdict: USABLE (382.3 tok/s, RAM 2%, stutter +1 ms)
+  ~512-token prompt: prefill 8185.6 tok/s, TTFT 0.068 s
+  ~1024-token prompt: prefill 11239.1 tok/s, TTFT 0.097 s
+  ~2048-token prompt: prefill 15560.1 tok/s, TTFT 0.136 s
+  ~4096-token prompt: prefill 17543.6 tok/s, TTFT 0.239 s
+  ~8192-token prompt: prefill 17051.1 tok/s, TTFT 0.487 s
+
+=== qwen3:4b === 4.0B params, Q4_K_M, 2.5 GB, est. 5 min
+  loaded in 11.71 s: 3.18 GB in memory, 100% on GPU
+  r0 math-01   ok  1339 tok   285.0 tok/s | '17 * 23 = 391\n\n$$\n\\boxed{391}\n$$'
+  r0 fact-01   ok   173 tok  293.64 tok/s | 'Canberra'
+  r0 reason-01 ok   534 tok  290.31 tok/s | '6:05 PM'
+  r0 cs-01     ok   829 tok  288.44 tok/s | '1101'
+  r0 trap-01   ok  1705 tok  283.99 tok/s | '9.9'
+  r0 math-02   ok  1541 tok  285.71 tok/s | '33'
+  r0 word-01   ok  1548 tok   285.5 tok/s | 'To determine how much 14 pencils cost, we begin by'
+  r0 word-02   ok   458 tok  291.02 tok/s | 'To solve the problem, we start by defining variabl'
+  r0 word-03   ok   831 tok  289.21 tok/s | 'The problem states that a bat and a ball together '
+  r0 word-04   ok  1762 tok   282.6 tok/s | 'To determine how long it takes for **100 machines*'
+  r0 eq-01     ok   704 tok  288.88 tok/s | 'To solve the equation:\n\n$$\n3x - 7 = 2x + 5\n$$\n\n---'
+  r0 eq-02     ok   719 tok  288.49 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r0 eq-03     ok  1079 tok   287.5 tok/s | 'To solve the quadratic equation:\n\n$$\nx^2 - 5x + 6 '
+  r0 logic-01  ok  1482 tok  286.18 tok/s | 'Yes\n\n**Explanation:**  \nThe statement "All bloops '
+  r0 logic-02  ok  1443 tok  286.59 tok/s | 'The word "strawberry" is spelled as follows: S-T-R'
+  r1 math-01   ok   736 tok  290.05 tok/s | '391'
+  r1 fact-01   ok   174 tok  294.07 tok/s | 'Canberra'
+  r1 reason-01 ok  1255 tok  286.51 tok/s | 'To determine the arrival time of the train, we sta'
+  r1 cs-01     ok  1052 tok  287.04 tok/s | 'The binary representation of 13 is $\\boxed{1101}$.'
+  r1 trap-01   ok  1827 tok  284.01 tok/s | '9.9'
+  r1 math-02   ok  2260 tok  282.03 tok/s | '33'
+  r1 word-01   ok  1830 tok  284.33 tok/s | 'To determine how much 14 pencils cost, we start by'
+  r1 word-02   ok   681 tok  290.35 tok/s | 'To solve the problem, we begin by defining variabl'
+  r1 word-03   ok   991 tok  288.26 tok/s | 'The problem states that a bat and a ball cost $1.1'
+  r1 word-04   ok  1940 tok  284.35 tok/s | 'To solve the problem, we begin by analyzing the ra'
+  r1 eq-01     ok   645 tok   289.4 tok/s | 'To solve the equation:\n\n$$\n3x - 7 = 2x + 5\n$$\n\n---'
+  r1 eq-02     ok   844 tok  287.89 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r1 eq-03     ok  1951 tok  284.25 tok/s | 'The solutions to the quadratic equation $ x^2 - 5x'
+  r1 logic-01  ok  2064 tok  283.72 tok/s | 'The statements "all bloops are razzies" and "all r'
+  r1 logic-02  ok  1641 tok  286.25 tok/s | 'The word "strawberry" is spelled as follows:  \n- s'
+  r2 math-01   ok  1007 tok  287.58 tok/s | '391'
+  r2 fact-01   ok   171 tok  293.66 tok/s | 'Canberra'
+  r2 reason-01 ok   797 tok  289.95 tok/s | '6:05 PM'
+  r2 cs-01     ok   935 tok  289.24 tok/s | 'The binary representation of 13 is $\\boxed{1101}$.'
+  r2 trap-01   ok  2062 tok  283.02 tok/s | '9.9'
+  r2 math-02   ok  1473 tok  286.98 tok/s | '33'
+  r2 word-01   ok  1594 tok  285.78 tok/s | 'To determine how much 14 pencils cost, we start by'
+  r2 word-02   ok   580 tok  289.33 tok/s | 'To solve the problem, we begin by defining variabl'
+  r2 word-03   ok   989 tok  288.05 tok/s | 'To solve the problem, we begin by defining variabl'
+  r2 word-04   ok  1927 tok  282.07 tok/s | 'To solve the problem, we begin by analyzing the ra'
+  r2 eq-01     ok   774 tok  286.26 tok/s | 'To solve the equation:\n\n$$\n3x - 7 = 2x + 5\n$$\n\n---'
+  r2 eq-02     ok   691 tok  287.53 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r2 eq-03     ??   900 tok  285.75 tok/s | 'The quadratic equation $ x^2 - 5x + 6 = 0 $ can be'
+  r2 logic-01  ok  1575 tok  284.51 tok/s | 'The statement "All bloops are razzies" means that '
+  r2 logic-02  ok  1591 tok  284.16 tok/s | 'The word "strawberry" is spelled as follows:  \n- s'
+  verdict: USABLE (287.0 tok/s, RAM 4%, stutter +0 ms)
+  ~512-token prompt: prefill 6445.0 tok/s, TTFT 0.086 s
+  ~1024-token prompt: prefill 10413.9 tok/s, TTFT 0.105 s
+  ~2048-token prompt: prefill 12482.6 tok/s, TTFT 0.169 s
+  ~4096-token prompt: prefill 13140.9 tok/s, TTFT 0.318 s
+  ~8192-token prompt: prefill 13145.8 tok/s, TTFT 0.63 s
+
+=== gemma3:4b === 3.9B params, Q4_K_M, 3.35 GB, est. 1 min
+  loaded in 26.61 s: 2.88 GB in memory, 100% on GPU
+  r0 math-01   ok     5 tok   99.43 tok/s | '391'
+  r0 fact-01   ok     3 tok  264.46 tok/s | 'Canberra'
+  r0 reason-01 ok     6 tok  276.55 tok/s | '6:05 PM'
+  r0 cs-01     ok     6 tok  275.61 tok/s | '1101'
+  r0 trap-01   ok     5 tok  275.83 tok/s | '9.9'
+  r0 math-02   ??     4 tok  279.97 tok/s | '21'
+  r0 word-01   ok   887 tok  267.14 tok/s | 'Let the cost of a pack of 3 pencils be $0.75.\nWe w'
+  r0 word-02   ok   236 tok   272.1 tok/s | 'Let $t$ be the number of apples Tom has and $s$ be'
+  r0 word-03   ok   371 tok   269.7 tok/s | 'Let the cost of the ball be $b$ and the cost of th'
+  r0 word-04   ok  1106 tok   265.5 tok/s | 'Let the rate of making widgets be $r$ widgets per '
+  r0 eq-01     ok   229 tok  273.22 tok/s | 'To solve for x in the equation 3x - 7 = 2x + 5, we'
+  r0 eq-02     ok   233 tok   269.2 tok/s | 'We have the system of equations:\n1) x + y = 10\n2) '
+  r0 eq-03     ok   451 tok  270.47 tok/s | 'We are asked to find the solutions of the quadrati'
+  r0 logic-01  ok    54 tok  275.71 tok/s | "Yes. \n\nHere's the logic:\n\n* If all bloops are razz"
+  r0 logic-02  ok    18 tok  277.84 tok/s | "The letter 'r' appears 3 times in the word 'strawb"
+  r1 math-01   ok     5 tok  305.25 tok/s | '391'
+  r1 fact-01   ok     3 tok   327.9 tok/s | 'Canberra'
+  r1 reason-01 ok     6 tok  288.17 tok/s | '6:05 PM'
+  r1 cs-01     ok     6 tok  278.34 tok/s | '1101'
+  r1 trap-01   ok     5 tok  286.06 tok/s | '9.9'
+  r1 math-02   ??     3 tok   299.4 tok/s | '19'
+  r1 word-01   ok   819 tok  267.74 tok/s | 'Let the cost of a pack of 3 pencils be $0.75. We w'
+  r1 word-02   ok   224 tok  269.46 tok/s | 'Let $t$ be the number of apples Tom has, and $s$ b'
+  r1 word-03   ok   551 tok   269.1 tok/s | 'Let the cost of the ball be $x$.\nThe bat costs $1.'
+  r1 word-04   ok   914 tok  267.87 tok/s | 'Let $m$ be the number of machines, $t$ be the time'
+  r1 eq-01     ok   204 tok  274.11 tok/s | 'To solve the equation 3x - 7 = 2x + 5, we want to '
+  r1 eq-02     ok   285 tok  271.67 tok/s | 'We have the following system of equations:\n$$x + y'
+  r1 eq-03     ok   375 tok   271.6 tok/s | 'We are asked to find the solutions of the quadrati'
+  r1 logic-01  ok    60 tok  269.88 tok/s | "Yes. \n\nHere's the logic:\n\n*   If all bloops are ra"
+  r1 logic-02  ok    18 tok  279.27 tok/s | 'The letter \'r\' appears 3 times in the word "strawb'
+  r2 math-01   ok     5 tok   302.7 tok/s | '391'
+  r2 fact-01   ok     3 tok  322.82 tok/s | 'Canberra'
+  r2 reason-01 ok     6 tok  272.11 tok/s | '6:05 PM'
+  r2 cs-01     ok     6 tok  266.05 tok/s | '1101'
+  r2 trap-01   ok     5 tok  264.02 tok/s | '9.9'
+  r2 math-02   ??     4 tok   266.9 tok/s | '21'
+  r2 word-01   ok   978 tok  265.93 tok/s | 'Let the cost of a pack of 3 pencils be $0.75.\nWe w'
+  r2 word-02   ok   251 tok  271.16 tok/s | 'Let $t$ be the number of apples Tom has and $s$ be'
+  r2 word-03   ok   382 tok  270.16 tok/s | 'Let the cost of the ball be $b$ and the cost of th'
+  r2 word-04   ok  1123 tok  266.94 tok/s | 'Let $m$ be the number of machines, $t$ be the time'
+  r2 eq-01     ok   187 tok  272.82 tok/s | 'To solve the equation 3x - 7 = 2x + 5, we want to '
+  r2 eq-02     ok   247 tok  270.86 tok/s | 'We have the system of equations:\n1. x + y = 10\n2. '
+  r2 eq-03     ok   423 tok  270.98 tok/s | 'To solve the quadratic equation x^2 - 5x + 6 = 0, '
+  r2 logic-01  ok    56 tok  270.45 tok/s | "Yes.\n\nHere's the logic:\n\n*   If all bloops are raz"
+  r2 logic-02  ok    18 tok  276.94 tok/s | 'The letter \'r\' appears 3 times in the word "strawb'
+  verdict: USABLE (271.6 tok/s, RAM 2%, stutter +1 ms)
+  ~512-token prompt: prefill 5828.4 tok/s, TTFT 0.093 s
+  ~1024-token prompt: prefill 7508.9 tok/s, TTFT 0.142 s
+  ~2048-token prompt: prefill 6968.4 tok/s, TTFT 0.292 s
+  ~4096-token prompt: prefill 11079.8 tok/s, TTFT 0.366 s
+  ~8192-token prompt: prefill 13726.5 tok/s, TTFT 0.594 s
+
+=== qwen3:8b === 8.2B params, Q4_K_M, 5.23 GB, est. 9 min
+  loaded in 21.95 s: 5.59 GB in memory, 100% on GPU
+  r0 math-01   ok   967 tok   226.0 tok/s | '391'
+  r0 fact-01   ok   147 tok  235.01 tok/s | 'Canberra'
+  r0 reason-01 ok   344 tok  233.47 tok/s | '6:05 PM'
+  r0 cs-01     ok   604 tok  232.42 tok/s | '1101'
+  r0 trap-01   ok   821 tok  231.45 tok/s | '9.9'
+  r0 math-02   ok   332 tok  233.64 tok/s | '33'
+  r0 word-01   ok  1314 tok  229.74 tok/s | 'To determine the cost of 14 pencils, we start by a'
+  r0 word-02   ok   992 tok   231.0 tok/s | 'To determine how many apples Tom has, we begin by '
+  r0 word-03   ok  1248 tok  227.47 tok/s | 'To solve the problem, we define the cost of the ba'
+  r0 word-04   ok  2989 tok  218.63 tok/s | "To solve the problem, let's analyze the relationsh"
+  r0 eq-01     ok  1333 tok  223.98 tok/s | 'To solve the equation:\n\n$$\n3x - 7 = 2x + 5\n$$\n\nwe '
+  r0 eq-02     ok  1556 tok  228.42 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r0 eq-03     ??  1914 tok  227.63 tok/s | 'To solve the quadratic equation:\n\n$$\nx^2 - 5x + 6 '
+  r0 logic-01  ok   747 tok  232.05 tok/s | 'Yes. \n\n**Step-by-Step Explanation:**\n1. **All bloo'
+  r0 logic-02  ok   810 tok  231.83 tok/s | 'The word **"strawberry"** contains the letter **\'r'
+  r1 math-01   ok   944 tok  231.48 tok/s | '391'
+  r1 fact-01   ok   102 tok  233.61 tok/s | 'Canberra'
+  r1 reason-01 ok   574 tok  232.62 tok/s | '6:05 PM'
+  r1 cs-01     ok   905 tok  229.21 tok/s | '1101'
+  r1 trap-01   ok   688 tok  231.92 tok/s | '9.9'
+  r1 math-02   ok   364 tok  233.76 tok/s | '33'
+  r1 word-01   ok  1815 tok   228.1 tok/s | 'To determine the cost of 14 pencils, we start by a'
+  r1 word-02   ok  1510 tok  228.86 tok/s | 'To determine how many apples Tom has, we start by '
+  r1 word-03   ok  1801 tok  226.68 tok/s | 'To determine the cost of the ball, we start by def'
+  r1 word-04   ok  3173 tok  224.88 tok/s | 'To solve the problem, we begin by analyzing the gi'
+  r1 eq-01     ok  1413 tok  229.52 tok/s | 'To solve the equation:\n\n$$\n3x - 7 = 2x + 5\n$$\n\n---'
+  r1 eq-02     ok  1419 tok  229.28 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r1 eq-03     ??  1981 tok  227.46 tok/s | 'To solve the quadratic equation:\n\n$$\nx^2 - 5x + 6 '
+  r1 logic-01  ok   413 tok  234.16 tok/s | 'Yes. \n\n**Explanation:**  \nIf all bloops are razzie'
+  r1 logic-02  ok   376 tok  231.92 tok/s | 'The letter \'r\' appears **3 times** in the word "st'
+  r2 math-01   ok  1141 tok  230.74 tok/s | '391'
+  r2 fact-01   ok   124 tok  233.77 tok/s | 'Canberra'
+  r2 reason-01 ok   521 tok  233.11 tok/s | '6:05 PM'
+  r2 cs-01     ok   855 tok  232.11 tok/s | '1101'
+  r2 trap-01   ok   601 tok  232.31 tok/s | '9.9'
+  r2 math-02   ok   363 tok  233.85 tok/s | '33'
+  r2 word-01   ok  1780 tok  228.58 tok/s | 'To determine the cost of 14 pencils, we start by a'
+  r2 word-02   ok  1361 tok  229.44 tok/s | 'To determine how many apples Tom has, we begin by '
+  r2 word-03   ok  1706 tok  227.85 tok/s | 'To solve the problem, we start by defining the var'
+  r2 word-04   ok  2387 tok  226.49 tok/s | 'To solve the problem, we begin by analyzing the gi'
+  r2 eq-01     ok  1046 tok  230.22 tok/s | 'To solve the equation:\n\n$$\n3x - 7 = 2x + 5\n$$\n\nwe '
+  r2 eq-02     ok   968 tok  230.72 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r2 eq-03     ??  1885 tok  227.29 tok/s | 'To solve the quadratic equation:\n\n$$\nx^2 - 5x + 6 '
+  r2 logic-01  ok   646 tok  232.16 tok/s | 'Yes. \n\n**Explanation:**  \n- All bloops are razzies'
+  r2 logic-02  ok   564 tok  232.41 tok/s | 'The letter \'r\' appears **3 times** in the word "st'
+  verdict: USABLE (230.7 tok/s, RAM 4%, stutter +0 ms)
+  ~512-token prompt: prefill 5160.7 tok/s, TTFT 0.108 s
+  ~1024-token prompt: prefill 7441.0 tok/s, TTFT 0.147 s
+  ~2048-token prompt: prefill 8425.0 tok/s, TTFT 0.25 s
+  ~4096-token prompt: prefill 8969.8 tok/s, TTFT 0.464 s
+  ~8192-token prompt: prefill 9203.3 tok/s, TTFT 0.902 s
+
+(time budget / speed: gemma3:12b runs as 'limit-check')
+
+=== gemma3:12b === 11.8B params, Q4_K_M, 8.16 GB, est. 1 min
+  loaded in 28.01 s: 8.06 GB in memory, 100% on GPU
+  r0 math-01   ok     4 tok   78.46 tok/s | '391'
+  r0 reason-01 ok     6 tok  167.02 tok/s | '6:05 PM'
+  r0 word-02   ok   221 tok  149.65 tok/s | 'Let $T$ be the number of apples Tom has and $S$ be'
+  r0 eq-02     ok   242 tok  148.34 tok/s | 'We have the system of equations:\n1. x + y = 10\n2. '
+  r0 logic-02  ok    18 tok  153.64 tok/s | "The letter 'r' appears **three** times in the word"
+  verdict: USABLE (149.7 tok/s, RAM 2%, stutter +1 ms)
+  ~512-token prompt: prefill 2971.3 tok/s, TTFT 0.179 s
+  ~1024-token prompt: prefill 3142.2 tok/s, TTFT 0.332 s
+  ~2048-token prompt: prefill 3723.4 tok/s, TTFT 0.545 s
+  ~4096-token prompt: prefill 4772.0 tok/s, TTFT 0.847 s
+  ~8192-token prompt: prefill 5563.1 tok/s, TTFT 1.444 s
+
+(time budget / speed: qwen3:14b runs as 'limit-check')
+
+=== qwen3:14b === 14.8B params, Q4_K_M, 9.28 GB, est. 2 min
+  loaded in 37.04 s: 9.66 GB in memory, 100% on GPU
+  r0 math-01   ok   704 tok  144.61 tok/s | '391'
+  r0 reason-01 ok   609 tok  146.09 tok/s | '6:05 PM'
+  r0 word-02   ok   857 tok  145.91 tok/s | 'To solve the problem, we start by defining variabl'
+  r0 eq-02     ??  1645 tok  144.07 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r0 logic-02  ok   616 tok  146.17 tok/s | "The letter 'r' appears **3 times** in the word 'st"
+  verdict: USABLE (145.9 tok/s, RAM 3%, stutter +0 ms)
+  ~512-token prompt: prefill 3731.7 tok/s, TTFT 0.149 s
+  ~1024-token prompt: prefill 4547.4 tok/s, TTFT 0.238 s
+  ~2048-token prompt: prefill 4880.0 tok/s, TTFT 0.431 s
+  ~4096-token prompt: prefill 5191.6 tok/s, TTFT 0.803 s
+  ~8192-token prompt: prefill 5094.7 tok/s, TTFT 1.623 s
+
+=== gpt-oss:20b === 20.9B params, MXFP4, 13.79 GB, est. 4 min
+  loaded in 48.86 s: 12.74 GB in memory, 100% on GPU
+  r0 math-01   ok    62 tok  249.32 tok/s | '391'
+  r0 fact-01   ok    40 tok  266.21 tok/s | 'Canberra'
+  r0 reason-01 ok   105 tok   268.2 tok/s | '6:05 PM'
+  r0 cs-01     ok    61 tok  267.84 tok/s | '1101'
+  r0 trap-01   ok    72 tok  267.13 tok/s | '9.9'
+  r0 math-02   ok    68 tok  266.84 tok/s | '33'
+  r0 word-01   ok   207 tok   265.4 tok/s | 'Each pencil costs \\(\\frac{0.75}{3}=0.25\\) dollars.'
+  r0 word-02   ok   153 tok  265.15 tok/s | 'Tom has **18 apples**.'
+  r0 word-03   ok   286 tok  263.32 tok/s | 'Let  \n\n- \\(b\\) = price of the ball (in dollars)  \n'
+  r0 word-04   ok   547 tok  262.51 tok/s | '**Answer: 5 minutes**\n\n**Why?**\n\n- In the given st'
+  r0 eq-01     ok   183 tok  264.71 tok/s | 'To solve for \\(x\\):\n\n\\[\n3x - 7 = 2x + 5\n\\]\n\n1. **S'
+  r0 eq-02     ??   168 tok  263.07 tok/s | 'Adding the two equations gives\n\n\\[\n(x+y)+(x-y)=10+'
+  r0 eq-03     ??   400 tok  264.37 tok/s | 'The quadratic\n\n\\[\nx^{2}-5x+6=0\n\\]\n\ncan be factored'
+  r0 logic-01  ok    84 tok  263.86 tok/s | 'yes'
+  r0 logic-02  ok   134 tok  265.98 tok/s | "The letter **'r'** appears **three times** in the "
+  r1 math-01   ok    51 tok   265.2 tok/s | '391'
+  r1 fact-01   ok    59 tok  265.61 tok/s | 'Canberra'
+  r1 reason-01 ok    86 tok  265.95 tok/s | '6:05 PM'
+  r1 cs-01     ok    68 tok  266.48 tok/s | '1101'
+  r1 trap-01   ok    47 tok  221.05 tok/s | '9.9'
+  r1 math-02   ok    71 tok  263.14 tok/s | '33'
+  r1 word-01   ok   122 tok  265.14 tok/s | '$3.50'
+  r1 word-02   ok    89 tok  265.66 tok/s | 'Tom has **18 apples**.'
+  r1 word-03   ok   278 tok  263.15 tok/s | 'The ball costs **$0.05** (five cents).  \n\nExplanat'
+  r1 word-04   ok   624 tok   263.1 tok/s | '**5 minutes**\n\n**Why?**\n\n- 5 machines produce 5 wi'
+  r1 eq-01     ok   229 tok  262.52 tok/s | 'To solve the equation\n\n\\[\n3x - 7 = 2x + 5,\n\\]\n\nfol'
+  r1 eq-02     ??   178 tok  262.51 tok/s | 'Add the two equations:\n\n\\[\n(x+y)+(x-y)=10+4\\quad\\R'
+  r1 eq-03     ??   182 tok  263.95 tok/s | 'The quadratic equation\n\n\\[\nx^{2}-5x+6=0\n\\]\n\ncan be'
+  r1 logic-01  ok   116 tok  264.61 tok/s | 'yes'
+  r1 logic-02  ok    96 tok  267.17 tok/s | "The letter **'r'** appears **3** times in the word"
+  r2 math-01   ok    58 tok   267.6 tok/s | '391'
+  r2 fact-01   ok    38 tok  269.35 tok/s | 'Canberra'
+  r2 reason-01 ok    63 tok  268.89 tok/s | '6:05 PM'
+  r2 cs-01     ok    51 tok  267.77 tok/s | '1101'
+  r2 trap-01   ok    80 tok  265.98 tok/s | '9.9'
+  r2 math-02   ok    73 tok  266.58 tok/s | '33'
+  r2 word-01   ok   123 tok  264.65 tok/s | '$3.50'
+  r2 word-02   ok   221 tok  264.56 tok/s | 'Let\n\n- \\(T\\) = number of apples Tom has  \n- \\(S\\) '
+  r2 word-03   ok   366 tok  264.28 tok/s | 'Let’s set up the equations.\n\n- Let \\(x\\) = price o'
+  r2 word-04   ok   269 tok   264.1 tok/s | '5 minutes.'
+  r2 eq-01     ok   220 tok  264.67 tok/s | 'To solve  \n\n\\[\n3x - 7 = 2x + 5,\n\\]\n\nfollow these s'
+  r2 eq-02     ??   234 tok  263.71 tok/s | 'Adding the two equations gives\n\n\\[\n(x+y)+(x-y)=10+'
+  r2 eq-03     ??   202 tok  263.87 tok/s | 'The equation\n\n\\[\nx^{2}-5x+6=0\n\\]\n\ncan be solved by'
+  r2 logic-01  ok   195 tok  263.03 tok/s | 'Yes.'
+  r2 logic-02  ok   145 tok  263.38 tok/s | "The letter **'r'** appears **3 times** in the word"
+  verdict: USABLE (264.7 tok/s, RAM 3%, stutter +0 ms)
+  ~512-token prompt: prefill 6414.6 tok/s, TTFT 0.095 s
+  ~1024-token prompt: prefill 5810.3 tok/s, TTFT 0.195 s
+  ~2048-token prompt: prefill 8643.4 tok/s, TTFT 0.249 s
+  ~4096-token prompt: prefill 10877.9 tok/s, TTFT 0.389 s
+  ~8192-token prompt: prefill 13056.3 tok/s, TTFT 0.638 s
+
+(time budget / speed: gemma3:27b runs as 'limit-check')
+
+=== gemma3:27b === 27.0B params, Q4_K_M, 17.41 GB, est. 1 min
+  loaded in 57.61 s: 17.5 GB in memory, 100% on GPU
+  r0 math-01   ok     5 tok   69.97 tok/s | '391'
+  r0 reason-01 ok     7 tok   93.96 tok/s | '6:05 PM'
+  r0 word-02   ok   217 tok   83.74 tok/s | 'Let $T$ be the number of apples Tom has, and $S$ b'
+  r0 eq-02     ok   340 tok    83.6 tok/s | 'We have the following system of equations:\n\\begin{'
+  r0 logic-02  ok    17 tok   87.92 tok/s | 'The letter \'r\' appears **3** times in the word "st'
+  verdict: USABLE (83.7 tok/s, RAM 3%, stutter +0 ms)
+  ~512-token prompt: prefill 1770.2 tok/s, TTFT 0.298 s
+  ~1024-token prompt: prefill 2001.1 tok/s, TTFT 0.521 s
+  ~2048-token prompt: prefill 2078.9 tok/s, TTFT 0.975 s
+  ~4096-token prompt: prefill 2457.1 tok/s, TTFT 1.642 s
+  ~8192-token prompt: prefill 2726.6 tok/s, TTFT 2.939 s
+
+=== qwen3:30b === 30.5B params, Q4_K_M, 18.56 GB, est. 4 min
+  loaded in 52.89 s: 18.87 GB in memory, 100% on GPU
+  r0 math-01   ok   572 tok  263.55 tok/s | '391'
+  r0 fact-01   ok   194 tok  270.66 tok/s | 'Canberra'
+  r0 reason-01 ok   647 tok  267.42 tok/s | '6:05 PM'
+  r0 cs-01     ok   305 tok  270.23 tok/s | '1101'
+  r0 trap-01   ok   391 tok   269.1 tok/s | '9.9'
+  r0 math-02   ok   334 tok   268.2 tok/s | '33'
+  r0 word-01   ok   870 tok  265.62 tok/s | 'To determine the cost of 14 pencils, we start by a'
+  r0 word-02   ok   383 tok  269.11 tok/s | "To solve the problem, let's define variables and s"
+  r0 word-03   ok   898 tok  265.78 tok/s | 'The problem states that a bat and a ball together '
+  r0 word-04   ok  1562 tok  261.98 tok/s | 'To solve the problem, we begin by analyzing the gi'
+  r0 eq-01     ok   756 tok  266.36 tok/s | 'To solve the equation:\n\n$$\n3x - 7 = 2x + 5\n$$\n\n---'
+  r0 eq-02     ??   813 tok  266.05 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r0 eq-03     ok  1019 tok  265.61 tok/s | 'To solve the quadratic equation:\n\n$$\nx^2 - 5x + 6 '
+  r0 logic-01  ok  1536 tok  262.48 tok/s | 'Yes, all bloops are definitely lazzies. This follo'
+  r0 logic-02  ok  2155 tok  258.89 tok/s | 'The word "strawberry" contains the letter \'r\' thre'
+  r1 math-01   ok   174 tok  269.34 tok/s | '391'
+  r1 fact-01   ok   171 tok  269.34 tok/s | 'Canberra'
+  r1 reason-01 ok   603 tok  265.78 tok/s | '6:05 PM'
+  r1 cs-01     ok   298 tok   269.4 tok/s | '1101'
+  r1 trap-01   ok   370 tok  268.53 tok/s | '9.9'
+  r1 math-02   ok   353 tok   262.8 tok/s | '33'
+  r1 word-01   ok  1108 tok  265.91 tok/s | 'To determine the cost of 14 pencils, we begin by a'
+  r1 word-02   ok   484 tok  269.67 tok/s | "To solve the problem, let's define the number of a"
+  r1 word-03   ok   790 tok  263.92 tok/s | "To solve the problem, let's define the cost of the"
+  r1 word-04   ok  1178 tok  265.29 tok/s | 'To solve the problem, we begin by analyzing the gi'
+  r1 eq-01     ok   683 tok  267.17 tok/s | 'To solve the equation:\n\n$$\n3x - 7 = 2x + 5\n$$\n\n---'
+  r1 eq-02     ok   749 tok   267.0 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r1 eq-03     ok  1014 tok  266.15 tok/s | 'To solve the quadratic equation:\n\n$$\nx^2 - 5x + 6 '
+  r1 logic-01  ok  1307 tok  265.18 tok/s | 'Yes, all bloops are definitely lazzies. This follo'
+  r1 logic-02  ok  2448 tok  258.54 tok/s | 'The word "strawberry" is spelled S-T-R-A-W-B-E-R-R'
+  r2 math-01   ok   171 tok  271.69 tok/s | '391'
+  r2 fact-01   ok   171 tok  272.87 tok/s | 'Canberra'
+  r2 reason-01 ok  2434 tok  258.29 tok/s | 'To determine the arrival time of the train, we sta'
+  r2 cs-01     ok   346 tok  270.66 tok/s | '1101'
+  r2 trap-01   ok   258 tok  271.51 tok/s | '9.9'
+  r2 math-02   ok   250 tok  270.02 tok/s | '33'
+  r2 word-01   ok   690 tok  268.05 tok/s | 'To determine the cost of 14 pencils, we begin by a'
+  r2 word-02   ok   418 tok  267.94 tok/s | "To solve the problem, let's define the number of a"
+  r2 word-03   ok   827 tok  265.02 tok/s | "To solve the problem, let's define the cost of the"
+  r2 word-04   ok  1245 tok  263.75 tok/s | 'To solve the problem, we begin by analyzing the gi'
+  r2 eq-01     ok   732 tok  265.01 tok/s | 'To solve the equation:\n\n$$\n3x - 7 = 2x + 5\n$$\n\n---'
+  r2 eq-02     ok   905 tok  266.07 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r2 eq-03     ok  1035 tok  264.74 tok/s | 'To solve the quadratic equation:\n\n$$\nx^2 - 5x + 6 '
+  r2 logic-01  ok  2010 tok  259.76 tok/s | 'The statements "All bloops are razzies" and "All r'
+  r2 logic-02  ok  1656 tok  261.06 tok/s | 'The word "strawberry" is spelled S-T-R-A-W-B-E-R-R'
+  verdict: USABLE (266.1 tok/s, RAM 3%, stutter +0 ms)
+  ~512-token prompt: prefill 5199.6 tok/s, TTFT 0.106 s
+  ~1024-token prompt: prefill 7475.9 tok/s, TTFT 0.143 s
+  ~2048-token prompt: prefill 9829.8 tok/s, TTFT 0.214 s
+  ~4096-token prompt: prefill 11389.0 tok/s, TTFT 0.366 s
+  ~8192-token prompt: prefill 10853.0 tok/s, TTFT 0.762 s
+
+(time budget / speed: qwen3:32b runs as 'limit-check')
+
+=== qwen3:32b === 32.8B params, Q4_K_M, 20.2 GB, est. 4 min
+  loaded in 58.28 s: 21.03 GB in memory, 100% on GPU
+  r0 math-01   ok   480 tok   72.16 tok/s | '391'
+  r0 reason-01 ok   817 tok   72.18 tok/s | 'The train departs at 3:15 PM and the journey durat'
+  r0 word-02   ok   893 tok   72.19 tok/s | "To solve the problem, let's define the number of a"
+  r0 eq-02     ok  1735 tok   71.68 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{align'
+  r0 logic-02  ok   488 tok   72.71 tok/s | 'The letter \'r\' appears **3 times** in the word "st'
+  verdict: USABLE (72.2 tok/s, RAM 3%, stutter +0 ms)
+  ~512-token prompt: prefill 2001.7 tok/s, TTFT 0.276 s
+  ~1024-token prompt: prefill 2200.5 tok/s, TTFT 0.487 s
+  ~2048-token prompt: prefill 2300.4 tok/s, TTFT 0.91 s
+  ~4096-token prompt: prefill 2393.3 tok/s, TTFT 1.738 s
+  ~8192-token prompt: prefill 2331.1 tok/s, TTFT 3.541 s
+
+(time budget / speed: llama3.3:70b runs as 'limit-check')
+
+=== llama3.3:70b === 70.6B params, Q4_K_M, 42.52 GB, est. 4 min
+  loaded in 229.88 s: 43.51 GB in memory, 100% on GPU
+  r0 math-01   ok     2 tok   26.87 tok/s | '391'
+  r0 reason-01 ok     5 tok   48.94 tok/s | '6:05 PM'
+  r0 word-02   ok   233 tok   39.93 tok/s | '## Step 1: Define the relationship between Tom and'
+  r0 eq-02     ??   298 tok   40.24 tok/s | 'A classic system of linear equations!\n\nTo solve fo'
+  r0 logic-02  ok    86 tok    41.1 tok/s | 'Let\'s count the \'r\'s in the word "strawberry":\n\n1.'
+  verdict: USABLE (40.2 tok/s, RAM 3%, stutter +0 ms)
+  ~512-token prompt: prefill 1030.7 tok/s, TTFT 0.522 s
+  ~1024-token prompt: prefill 1086.7 tok/s, TTFT 0.989 s
+  ~2048-token prompt: prefill 1125.7 tok/s, TTFT 1.84 s
+  ~4096-token prompt: prefill 1117.9 tok/s, TTFT 3.71 s
+  ~8192-token prompt: prefill 1102.8 tok/s, TTFT 7.467 s
+
+=== gpt-oss:120b: skipped - not installed
+
+=== qwen3:235b: skipped - not installed
+
+================ SUMMARY ================
+  qwen3:0.6b       usable    576.8 tok/s, RAM 3%, stutter +0 ms
+  qwen3:1.7b       usable    475.2 tok/s, RAM 3%, stutter +0 ms
+  llama3.2:3b      usable    382.3 tok/s, RAM 2%, stutter +1 ms
+  qwen3:4b         usable    287.0 tok/s, RAM 4%, stutter +0 ms
+  gemma3:4b        usable    271.6 tok/s, RAM 2%, stutter +1 ms
+  qwen3:8b         usable    230.7 tok/s, RAM 4%, stutter +0 ms
+  gemma3:12b       usable    149.7 tok/s, RAM 2%, stutter +1 ms
+  qwen3:14b        usable    145.9 tok/s, RAM 3%, stutter +0 ms
+  gpt-oss:20b      usable    264.7 tok/s, RAM 3%, stutter +0 ms
+  gemma3:27b       usable    83.7 tok/s, RAM 3%, stutter +0 ms
+  qwen3:30b        usable    266.1 tok/s, RAM 3%, stutter +0 ms
+  qwen3:32b        usable    72.2 tok/s, RAM 3%, stutter +0 ms
+  llama3.3:70b     usable    40.2 tok/s, RAM 3%, stutter +0 ms
+  gpt-oss:120b     skipped   not installed
+  qwen3:235b       skipped   not installed
+  Biggest usable model on unity-NVIDIA-H100-80GB-HBM3: llama3.3:70b
+  Total time 32.9 min. Results in v3/results/unity-NVIDIA-H100-80GB-HBM3_20261203-2054_max
+  Next: commit and push that folder to the repo (v3/README.md step 5); Claude grades responses.csv.

@@ -1,0 +1,16 @@
+# Results in v3/results/ are committed to this repo (it is the main place data is collected).
+# v3/combined/ is rebuilt by analyze.py, so the merged CSVs stay out of git. The grades
+# (to_grade.csv) are hand/Claude work that `analyze.py to-grade` reuses, so they are kept,
+# along with the generated report and summary.
+v3/combined/*
+!v3/combined/to_grade.csv
+!v3/combined/report.md
+!v3/combined/summary_by_machine_model.csv
+!v3/combined/grade_check.csv
+v3/unity/logs/*
+!v3/unity/logs/.gitkeep
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store

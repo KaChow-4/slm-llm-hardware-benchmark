@@ -1,0 +1,389 @@
+{
+  "dataset": "ELE548 LLM/SLM local inference benchmark",
+  "script_version": "v3.0",
+  "run_id": "33d2987f",
+  "preset": "max",
+  "interrupted": false,
+  "collected_at_utc": "2026-12-10T22:15:02+00:00",
+  "minutes": 274.7,
+  "hardware": {
+    "computer": "unity-NVIDIA-A100-SXM4-80GB",
+    "os": "Linux-6.8.0-151-generic-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "cpu": "Intel(R) Xeon(R) Platinum 8352Y CPU @ 2.20GHz",
+    "cpu_cores": 64,
+    "cpu_threads": 64,
+    "ram_gb": 540.4,
+    "gpus": [
+      "ASPEED Technology, Inc. ASPEED Graphics Family (rev 52)",
+      "NVIDIA Corporation GA100 [A100 SXM4 80GB] (rev a1)",
+      "NVIDIA Corporation GA100 [A100 SXM4 80GB] (rev a1)",
+      "NVIDIA Corporation GA100 [A100 SXM4 80GB] (rev a1)",
+      "NVIDIA Corporation GA100 [A100 SXM4 80GB] (rev a1)"
+    ],
+    "dedicated_vram_gb": 0.0,
+    "unified_memory": false,
+    "slurm": {
+      "SLURM_JOB_ID": "2997513",
+      "SLURM_JOB_PARTITION": "uri-gpu",
+      "SLURMD_NODENAME": "uri-gpu004",
+      "SLURM_GPUS_ON_NODE": "1"
+    },
+    "nvidia": [
+      "Field \"memory.bandwidth\" is not a valid field to query."
+    ]
+  },
+  "gpu_used_by_ollama": true,
+  "software": {
+    "ollama": "0.40.19",
+    "python": "3.12.3",
+    "os": "Linux-6.8.0-151-generic-x86_64-with-glibc2.39"
+  },
+  "settings": {
+    "models": [
+      "qwen3:0.6b",
+      "qwen3:1.7b",
+      "qwen3:4b",
+      "qwen3:8b",
+      "llama3.2:3b",
+      "gemma3:4b",
+      "gemma3:12b",
+      "qwen3:14b",
+      "gpt-oss:20b",
+      "gemma3:27b",
+      "qwen3:30b",
+      "qwen3:32b",
+      "llama3.3:70b",
+      "gpt-oss:120b",
+      "qwen3:235b"
+    ],
+    "runs": 3,
+    "num_predict": 8192,
+    "time_budget_min": 420.0,
+    "long_prompts": [
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "long_runs": 2,
+    "long_num_ctx": 16384,
+    "gpu_fractions": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "ctx_sweep": [
+      2048,
+      8192,
+      32768
+    ],
+    "mode": "model defaults (no temperature/seed/think overrides) for graded prompts; think=False for prefill/sweep speed tests"
+  },
+  "usability_thresholds": {
+    "unusable": {
+      "ram_pct": 95,
+      "swap_gb": 1.0,
+      "stutter_ms": 100,
+      "tok_s": 2
+    },
+    "sluggish": {
+      "ram_pct": 85,
+      "swap_gb": 0.25,
+      "stutter_ms": 33,
+      "tok_s": 5
+    }
+  },
+  "idle_baseline": {
+    "cpu_pct_avg": 5.0,
+    "ram_pct_peak": 4.9,
+    "ram_used_gb_peak": 26.42,
+    "swap_growth_gb": 0.0,
+    "ollama_rss_gb_peak": 0.04,
+    "stutter_p99_ms": 0.1,
+    "stutter_max_ms": 0.1,
+    "stutter_p99_excess_ms": 0.1,
+    "gpu_power_w_avg": 61.7,
+    "gpu_energy_j": 617.5,
+    "gpu_mem_mib_peak": 0.0,
+    "gpu_util_avg": 0.0
+  },
+  "estimator": {
+    "c0_s": 0.0018271514708569341,
+    "bw_fast_gbs": 189.73066666666668,
+    "bw_slow_gbs": 189.73066666666668,
+    "gpu_mem_gb": 0.0,
+    "correction": [
+      0.1423585980931823,
+      4.042557137515924
+    ]
+  },
+  "models": [
+    {
+      "model": "gpt-oss:120b",
+      "digest": "714d86958b6e",
+      "weight_gb": 65.37,
+      "family": "gpt-oss",
+      "parameter_size": "116.8B",
+      "quantization": "MXFP4",
+      "num_layers": 36,
+      "max_context": 131072,
+      "capabilities": "completion,tools,thinking"
+    },
+    {
+      "model": "qwen3:235b",
+      "digest": "754a872f1290",
+      "weight_gb": 142.15,
+      "family": "qwen3moe",
+      "parameter_size": "235.1B",
+      "quantization": "Q4_K_M",
+      "num_layers": 94,
+      "max_context": 262144,
+      "capabilities": "completion,tools,thinking"
+    }
+  ],
+  "model_results": [
+    {
+      "computer": "unity-NVIDIA-A100-SXM4-80GB",
+      "run_id": "33d2987f",
+      "preset": "max",
+      "model": "gpt-oss:120b",
+      "approx_weight_gb": 65.0,
+      "status": "ran",
+      "verdict": "usable",
+      "reason": "118.0 tok/s, RAM 6%, stutter +0 ms",
+      "runs_done": 3,
+      "mode": "full",
+      "digest": "714d86958b6e",
+      "weight_gb": 65.37,
+      "family": "gpt-oss",
+      "parameter_size": "116.8B",
+      "quantization": "MXFP4",
+      "num_layers": 36,
+      "max_context": 131072,
+      "capabilities": "completion,tools,thinking",
+      "cold_load_s": 17.06,
+      "mem_gb": 64.33,
+      "vram_gb": 64.33,
+      "gpu_pct": 100,
+      "ctx_loaded": 4096,
+      "load_ram_pct_peak": 5.6,
+      "load_swap_growth_gb": 0.0,
+      "median_gen_tok_s": 118.01,
+      "auto_match_rate": 0.867,
+      "avg_tokens_out": 142,
+      "stutter_p99_excess_ms": 0.0,
+      "ram_pct_peak": 5.7,
+      "swap_growth_gb": 0,
+      "minutes": 2.0
+    },
+    {
+      "computer": "unity-NVIDIA-A100-SXM4-80GB",
+      "run_id": "33d2987f",
+      "preset": "max",
+      "model": "qwen3:235b",
+      "approx_weight_gb": 142.0,
+      "status": "ran",
+      "verdict": "unusable",
+      "reason": "0.3 tok/s",
+      "runs_done": 1,
+      "mode": "full",
+      "digest": "754a872f1290",
+      "weight_gb": 142.15,
+      "family": "qwen3moe",
+      "parameter_size": "235.1B",
+      "quantization": "Q4_K_M",
+      "num_layers": 94,
+      "max_context": 262144,
+      "capabilities": "completion,tools,thinking",
+      "cold_load_s": 34.25,
+      "mem_gb": 83.69,
+      "vram_gb": 83.3,
+      "gpu_pct": 100,
+      "ctx_loaded": 4096,
+      "load_ram_pct_peak": 6.1,
+      "load_swap_growth_gb": 0.0,
+      "median_gen_tok_s": 0.26,
+      "auto_match_rate": 1.0,
+      "avg_tokens_out": 459.7,
+      "stutter_p99_excess_ms": 2.8,
+      "ram_pct_peak": 6.2,
+      "swap_growth_gb": 0,
+      "minutes": 90.6
+    }
+  ],
+  "biggest_usable_model": "gpt-oss:120b",
+  "prompts": {
+    "version": "v3.0",
+    "source": "Hand-written by the ELE548 project team. Items 1-5 are the original v1/v2 smoke-test prompts, kept word-for-word so older results stay comparable.",
+    "grading": "Correct if the final answer matches 'expected' in any equivalent form ('accept' lists examples). Graded by Claude from the raw datasheet; 'auto_match' in the CSV is only a quick hint.",
+    "items": [
+      {
+        "id": "math-01",
+        "difficulty": "easy",
+        "category": "arithmetic",
+        "prompt": "What is 17 * 23? Reply with only the number.",
+        "expected": "391",
+        "accept": [
+          "391"
+        ]
+      },
+      {
+        "id": "fact-01",
+        "difficulty": "easy",
+        "category": "factual recall",
+        "prompt": "What is the capital of Australia? Reply with one word.",
+        "expected": "Canberra",
+        "accept": [
+          "Canberra"
+        ]
+      },
+      {
+        "id": "reason-01",
+        "difficulty": "medium",
+        "category": "time word problem",
+        "prompt": "If a train leaves at 3:15 PM and the trip takes 2 h 50 min, what time does it arrive? Reply like '6:05 PM'.",
+        "expected": "6:05 PM",
+        "accept": [
+          "6:05 PM",
+          "18:05"
+        ]
+      },
+      {
+        "id": "cs-01",
+        "difficulty": "easy",
+        "category": "number systems",
+        "prompt": "What is the binary representation of 13? Reply with only the bits.",
+        "expected": "1101",
+        "accept": [
+          "1101",
+          "0b1101",
+          "00001101"
+        ]
+      },
+      {
+        "id": "trap-01",
+        "difficulty": "medium",
+        "category": "numeric comparison (known LLM failure case)",
+        "prompt": "Which is larger, 9.11 or 9.9? Reply with only the number.",
+        "expected": "9.9",
+        "accept": [
+          "9.9",
+          "9.90"
+        ]
+      },
+      {
+        "id": "math-02",
+        "difficulty": "easy",
+        "category": "order of operations",
+        "prompt": "What is 144 / 12 + 7 * 3? Reply with only the number.",
+        "expected": "33",
+        "accept": [
+          "33"
+        ]
+      },
+      {
+        "id": "word-01",
+        "difficulty": "medium",
+        "category": "word problem (rates)",
+        "prompt": "Pencils cost $0.75 for a pack of 3. How much do 14 pencils cost? Give the final answer in dollars.",
+        "expected": "$3.50",
+        "accept": [
+          "$3.50",
+          "3.5 dollars",
+          "350 cents"
+        ]
+      },
+      {
+        "id": "word-02",
+        "difficulty": "medium",
+        "category": "word problem (algebra)",
+        "prompt": "Tom has twice as many apples as Sara. Together they have 27 apples. How many apples does Tom have?",
+        "expected": "18",
+        "accept": [
+          "18"
+        ]
+      },
+      {
+        "id": "word-03",
+        "difficulty": "hard",
+        "category": "word problem (intuition trap)",
+        "prompt": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?",
+        "expected": "$0.05",
+        "accept": [
+          "$0.05",
+          "5 cents",
+          "five cents"
+        ]
+      },
+      {
+        "id": "word-04",
+        "difficulty": "hard",
+        "category": "word problem (intuition trap)",
+        "prompt": "If 5 machines take 5 minutes to make 5 widgets, how many minutes would 100 machines take to make 100 widgets?",
+        "expected": "5",
+        "accept": [
+          "5 minutes"
+        ]
+      },
+      {
+        "id": "eq-01",
+        "difficulty": "easy",
+        "category": "linear equation",
+        "prompt": "Solve for x: 3x - 7 = 2x + 5.",
+        "expected": "x = 12",
+        "accept": [
+          "12",
+          "x=12"
+        ]
+      },
+      {
+        "id": "eq-02",
+        "difficulty": "medium",
+        "category": "system of equations",
+        "prompt": "Solve the system of equations: x + y = 10 and x - y = 4. What are x and y?",
+        "expected": "x = 7, y = 3",
+        "accept": [
+          "x=7, y=3",
+          "(7, 3)"
+        ]
+      },
+      {
+        "id": "eq-03",
+        "difficulty": "medium",
+        "category": "quadratic equation",
+        "prompt": "What are the solutions of x^2 - 5x + 6 = 0?",
+        "expected": "x = 2 and x = 3",
+        "accept": [
+          "2 and 3",
+          "x=2, x=3",
+          "{2, 3}"
+        ]
+      },
+      {
+        "id": "logic-01",
+        "difficulty": "medium",
+        "category": "logic (syllogism)",
+        "prompt": "All bloops are razzies, and all razzies are lazzies. Are all bloops definitely lazzies? Answer yes or no.",
+        "expected": "yes",
+        "accept": [
+          "yes"
+        ]
+      },
+      {
+        "id": "logic-02",
+        "difficulty": "hard",
+        "category": "logic (letter counting, known LLM failure case)",
+        "prompt": "How many times does the letter 'r' appear in the word 'strawberry'?",
+        "expected": "3",
+        "accept": [
+          "3",
+          "three"
+        ]
+      }
+    ]
+  }
+}

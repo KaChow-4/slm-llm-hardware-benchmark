@@ -1,0 +1,1560 @@
+row_id,computer,run_id,preset,model,family,parameter_size,quantization,weight_gb,task_id,difficulty,category,run,prompt,expected,answer,answer_chars,thinking_chars,tokens_out,think_tokens_est,answer_tokens_est,hit_token_cap,done_reason,prompt_tokens,gen_tok_s,prefill_tok_s,ttft_s,total_s,mem_gb,vram_gb,gpu_pct,cpu_pct_avg,ram_pct_peak,ram_used_gb_peak,swap_growth_gb,ollama_rss_gb_peak,stutter_p99_ms,stutter_max_ms,stutter_p99_excess_ms,gpu_power_w_avg,gpu_energy_j,gpu_mem_mib_peak,gpu_util_avg,cpu_power_w_avg,soc_power_w_avg,soc_energy_j,energy_j,auto_match,grade,verbosity,grade_notes
+92337fc3-0-0,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,math-01,easy,arithmetic,0,What is 17 * 23? Reply with only the number.,391,391,3,1377,506,505,1,False,stop,26,100.87,896.0,0.03,5.048,0.83,0.83,100,46.2,87.4,4.49,0.0,0.03,3.1,8.6,0.0,6.7,,,,8.65,15.35,77.6,77.6,True,,,
+92337fc3-0-1,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,fact-01,easy,factual recall,0,What is the capital of Australia? Reply with one word.,Canberra,Canberra,8,311,74,72,2,False,stop,22,111.01,608.8,0.037,0.715,0.83,0.83,100,36.6,86.7,4.52,0.0,0.02,2.6,2.9,0.0,6.82,,,,7.71,14.52,10.5,10.5,True,,,
+92337fc3-0-2,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,reason-01,medium,time word problem,0,"If a train leaves at 3:15 PM and the trip takes 2 h 50 min, what time does it arrive? Reply like '6:05 PM'.",6:05 PM,6:05 PM.,8,1374,466,463,3,False,stop,48,104.89,1058.9,0.046,4.492,0.83,0.83,100,42.3,86.6,4.53,0.0,0.03,2.8,8.5,0.0,7.34,,,,8.64,15.99,71.9,71.9,True,,,
+92337fc3-0-3,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,cs-01,easy,number systems,0,What is the binary representation of 13? Reply with only the bits.,1101,1101,4,1468,477,476,1,False,stop,26,105.82,920.9,0.029,4.547,0.83,0.83,100,40.7,87.2,4.47,0.0,0.03,2.7,8.8,0.0,7.39,,,,8.73,16.12,73.4,73.4,True,,,
+92337fc3-0-4,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,trap-01,medium,numeric comparison (known LLM failure case),0,"Which is larger, 9.11 or 9.9? Reply with only the number.",9.9,9.9,3,1262,357,356,1,False,stop,31,106.94,1058.6,0.03,3.378,0.83,0.83,100,41.4,87.5,4.45,0.0,0.03,2.6,6.4,0.0,7.46,,,,8.88,16.34,55.3,55.3,True,,,
+92337fc3-0-5,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,math-02,easy,order of operations,0,What is 144 / 12 + 7 * 3? Reply with only the number.,33,33,2,1325,405,404,1,False,stop,33,106.51,1100.6,0.031,3.841,0.83,0.83,100,40.5,88.1,4.39,0.0,0.03,2.6,8.6,0.0,7.51,,,,8.81,16.31,62.8,62.8,True,,,
+92337fc3-0-6,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,word-01,medium,word problem (rates),0,Pencils cost $0.75 for a pack of 3. How much do 14 pencils cost? Give the final answer in dollars.,$3.50,"To determine the total cost of 14 pencils, we start with the information given:
+
+- A pack contains **3 pencils**.
+- Each pack costs **$0.75**.
+
+---
+
+### Step 1: Determine the number of packs
+
+Since we have 14 pencils and each pack contains 3, we divide the number of pencils by the number per pack:
+
+$$
+\frac{14}{3} = 4 \text{ packs with a remainder of } 2 \text{ pencils}
+$$
+
+However, since the question asks for the total cost, we don't need to consider the remaining pencils. We simply calculate the cost based on the number of packs.
+
+---
+
+### Step 2: Calculate the cost of 14 pencils
+
+We know:
+- 1 pack = $0.75
+- 14 pencils = 4 packs (since $14 \div 3 = 4$)
+
+$$
+\text{Total cost} = 4 \times 0.75 = 3.00
+$$
+
+---
+
+### Final Answer:
+
+$$
+\boxed{10.50}
+$$",755,2516,1044,803,241,False,stop,42,98.68,973.1,0.044,10.632,0.83,0.83,100,40.8,88.9,4.34,0.0,0.03,3.1,16.7,0.0,7.29,,,,8.61,15.9,169.1,169.1,False,,,
+92337fc3-0-7,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,word-02,medium,word problem (algebra),0,Tom has twice as many apples as Sara. Together they have 27 apples. How many apples does Tom have?,18,"To determine how many apples Tom has, let's break down the information step by step:
+
+---
+
+### Step 1: Define Variables
+
+Let:
+- $ a $ represent the number of apples Sara has,
+- $ 2a $ represent the number of apples Tom has.
+
+Together, they have:
+$$
+a + 2a = 3a
+$$
+
+According to the problem, the total number of apples is 27. Therefore, we set up the equation:
+$$
+3a = 27
+$$
+
+---
+
+### Step 2: Solve for $ a $
+
+Dividing both sides of the equation by 3:
+$$
+a = \frac{27}{3} = 9
+$$
+
+---
+
+### Step 3: Find Tom's Apples
+
+Since Tom has twice as many apples as Sara, his apples are:
+$$
+2a = 2 \times 9 = 18
+$$
+
+---
+
+### Final Answer
+
+$$
+\boxed{18}
+$$",642,1719,732,533,199,False,stop,34,100.09,1104.7,0.031,7.371,0.83,0.83,100,47.4,88.9,4.32,0.197,0.03,6.9,21.6,0.0,7.34,,,,9.03,16.37,120.8,120.8,True,,,
+92337fc3-0-8,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,word-03,hard,word problem (intuition trap),0,A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?,$0.05,"To solve the problem, let's first define the cost of the ball and the bat. Let:
+
+- $ B $ be the cost of the ball,
+- $ T $ be the cost of the bat.
+
+We are given two key pieces of information:
+
+1. The total cost of the bat and the ball is $1.10, so:
+   $$
+   B + T = 1.10
+   $$
+
+2. The bat costs $1.00 more than the ball, so:
+   $$
+   T = B + 1.00
+   $$
+
+---
+
+Now, we substitute the expression for $ T $ into the first equation:
+
+$$
+B + (B + 1.00) = 1.10
+$$
+
+Simplify:
+
+$$
+2B + 1.00 = 1.10
+$$
+
+Subtract 1.00 from both sides:
+
+$$
+2B = 0.10
+$$
+
+Divide both sides by 2:
+
+$$
+B = 0.05
+$$
+
+---
+
+To verify, if the ball costs $0.05, the bat would cost:
+
+$$
+T = 0.05 + 1.00 = 1.05
+$$
+
+Adding them together:
+
+$$
+0.05 + 1.05 = 1.10
+$$
+
+This confirms the solution.
+
+---
+
+### Final Answer:
+The ball cost \boxed{0.05} dollars.",810,1877,980,685,295,False,stop,44,99.74,935.3,0.048,9.897,0.83,0.83,100,42.7,88.9,4.32,0.082,0.03,2.6,8.8,0.0,7.49,,,,8.97,16.46,163.0,163.0,True,,,
+92337fc3-0-9,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,word-04,hard,word problem (intuition trap),0,"If 5 machines take 5 minutes to make 5 widgets, how many minutes would 100 machines take to make 100 widgets?",5,,0,7332,2048,2048,0,True,length,42,91.02,887.1,0.048,22.58,0.83,0.83,100,37.7,89.0,4.36,0.123,0.03,2.7,8.9,0.0,7.29,,,,8.29,15.58,351.9,351.9,False,,,
+92337fc3-0-10,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,eq-01,easy,linear equation,0,Solve for x: 3x - 7 = 2x + 5.,x = 12,"To solve the equation:
+
+$$
+3x - 7 = 2x + 5
+$$
+
+we start by isolating the variable $ x $.
+
+---
+
+### Step-by-Step Solution:
+
+1. **Move all $ x $ terms to one side**:
+   $$
+   3x - 2x = 5 + 7
+   $$
+   Simplifying:
+   $$
+   x = 12
+   $$
+
+2. **Verify the solution**:
+   - Left side: $ 3(12) - 7 = 36 - 7 = 29 $
+   - Right side: $ 2(12) + 5 = 24 + 5 = 29 $
+   - Both sides are equal, so the solution is correct.
+
+---
+
+### Final Answer:
+
+$$
+\boxed{12}
+$$",447,2282,984,823,161,False,stop,29,100.77,888.6,0.033,9.868,0.83,0.83,100,40.1,88.9,4.39,0.12,0.03,2.6,8.8,0.0,7.61,,,,9.01,16.62,164.2,164.2,True,,,
+92337fc3-0-11,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,eq-02,medium,system of equations,0,Solve the system of equations: x + y = 10 and x - y = 4. What are x and y?,"x = 7, y = 3","To solve the system of equations:
+
+$$
+\begin{cases}
+x + y = 10 \\
+x - y = 4
+\end{cases}
+$$
+
+we can use either substitution or elimination. Let's solve it using the **elimination method**.
+
+---
+
+### Step-by-Step Solution:
+
+1. Add the two equations:
+
+$$
+(x + y) + (x - y) = 10 + 4
+$$
+
+$$
+x + y + x - y = 14
+$$
+
+$$
+2x = 14 \Rightarrow x = 7
+$$
+
+2. Substitute $ x = 7 $ into the first equation:
+
+$$
+7 + y = 10 \Rightarrow y = 3
+$$
+
+---
+
+### Final Answer:
+
+$$
+\boxed{x = \boxed{7}} \quad \text{and} \quad \boxed{y = \boxed{3}}
+$$",524,1590,739,556,183,False,stop,38,100.61,852.7,0.045,7.42,0.83,0.83,100,41.8,88.7,4.28,0.142,0.03,4.4,8.8,0.0,7.6,,,,8.97,16.57,123.1,123.1,False,,,
+92337fc3-0-12,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,eq-03,medium,quadratic equation,0,What are the solutions of x^2 - 5x + 6 = 0?,x = 2 and x = 3,"To solve the quadratic equation $ x^2 - 5x + 6 = 0 $, we can use factoring or the quadratic formula. Let's first attempt the factoring method.
+
+---
+
+### Step 1: Factor the Equation
+
+We want two numbers that:
+
+- Multiply to $ 6 $ (the constant term),
+- Add to $ -5 $ (the coefficient of $ x $).
+
+These numbers are $ -2 $ and $ -3 $, since:
+
+$$
+(-2) \times (-3) = 6 \quad \text{and} \quad (-2) + (-3) = -5
+$$
+
+Thus, the equation can be factored as:
+
+$$
+(x - 2)(x - 3) = 0
+$$
+
+---
+
+### Step 2: Solve for $ x $
+
+Set each factor equal to zero:
+
+$$
+x - 2 = 0 \quad \Rightarrow \quad x = 2
+$$
+$$
+x - 3 = 0 \quad \Rightarrow \quad x = 3
+$$
+
+---
+
+### Step 3: Confirm Using the Quadratic Formula
+
+The general quadratic formula is:
+
+$$
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+$$
+
+For the equation $ x^2 - 5x + 6 = 0 $, we have $ a = 1 $, $ b = -5 $, and $ c = 6 $.
+
+$$
+x = \frac{-(-5) \pm \sqrt{(-5)^2 - 4(1)(6)}}{2(1)} = \frac{5 \pm \sqrt{25 - 24}}{2} = \frac{5 \pm 1}{2}
+$$
+
+This gives:
+
+$$
+x = \frac{5 + 1}{2} = 3 \quad \text{and} \quad x = \frac{5 - 1}{2} = 2
+$$
+
+---
+
+### Final Answer
+
+$$
+\boxed{2} \quad \text{and} \quad \boxed{3}
+$$",1127,1780,1037,635,402,False,stop,29,99.3,957.8,0.031,10.496,0.83,0.83,100,42.8,89.0,4.31,0.16,0.03,3.0,8.8,0.0,7.62,,,,8.81,16.43,172.6,172.6,False,,,
+92337fc3-0-13,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,logic-01,medium,logic (syllogism),0,"All bloops are razzies, and all razzies are lazzies. Are all bloops definitely lazzies? Answer yes or no.",yes,"Yes, all bloops are definitely lazzies. Since all bloops are razzies and all razzies are lazzies, combining these two statements ensures that every bloop must also be a lazzie. 
+
+Answer: yes.",191,1413,450,396,54,False,stop,42,104.51,833.7,0.051,4.394,0.83,0.83,100,38.1,88.7,4.33,0.11,0.03,2.6,6.3,0.0,7.78,,,,8.25,16.03,70.5,70.5,True,,,
+92337fc3-0-14,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,logic-02,hard,"logic (letter counting, known LLM failure case)",0,How many times does the letter 'r' appear in the word 'strawberry'?,3,"The word ""strawberry"" contains the letter 'r' four times. 
+
+**Answer:** 4",73,1000,366,341,25,False,stop,28,105.91,915.2,0.031,3.497,0.83,0.83,100,37.5,88.9,4.3,0.051,0.04,2.6,8.8,0.0,7.84,,,,8.13,15.98,56.0,56.0,False,,,
+92337fc3-0-15,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,math-01,easy,arithmetic,1,What is 17 * 23? Reply with only the number.,391,391,3,4810,1749,1748,1,False,stop,26,92.75,902.2,0.029,18.895,0.83,0.83,100,48.3,89.1,4.31,0.128,0.04,2.6,8.8,0.0,7.46,,,,8.38,15.84,299.4,299.4,True,,,
+92337fc3-0-16,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,fact-01,easy,factual recall,1,What is the capital of Australia? Reply with one word.,Canberra,Canberra,8,349,87,85,2,False,stop,22,108.51,545.5,0.041,0.882,0.83,0.83,100,50.2,88.8,4.3,0.091,0.03,2.5,2.5,0.0,7.18,,,,7.81,14.99,13.3,13.3,True,,,
+92337fc3-0-17,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,reason-01,medium,time word problem,1,"If a train leaves at 3:15 PM and the trip takes 2 h 50 min, what time does it arrive? Reply like '6:05 PM'.",6:05 PM,,0,5515,2048,2048,0,True,length,48,89.73,1078.5,0.045,22.872,0.83,0.83,100,52.0,89.0,4.35,0.154,0.03,2.9,8.9,0.0,7.33,,,,8.29,15.63,357.5,357.5,False,,,
+92337fc3-0-18,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,cs-01,easy,number systems,1,What is the binary representation of 13? Reply with only the bits.,1101,1101,4,886,327,326,1,False,stop,26,104.91,842.5,0.032,3.199,0.83,0.83,100,43.9,89.2,4.38,0.24,0.03,2.6,8.8,0.0,7.66,,,,8.92,16.58,53.1,53.1,True,,,
+92337fc3-0-19,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,trap-01,medium,numeric comparison (known LLM failure case),1,"Which is larger, 9.11 or 9.9? Reply with only the number.",9.9,9.9,3,1076,352,351,1,False,stop,31,106.35,1054.9,0.03,3.347,0.83,0.83,100,38.6,88.9,4.37,0.057,0.03,2.6,8.1,0.0,7.86,,,,8.58,16.44,55.1,55.1,True,,,
+92337fc3-0-20,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,math-02,easy,order of operations,1,What is 144 / 12 + 7 * 3? Reply with only the number.,33,33,2,1136,384,383,1,False,stop,33,105.68,1073.8,0.034,3.673,0.83,0.83,100,40.0,88.9,4.38,0.0,0.03,2.6,8.8,0.0,7.82,,,,9.0,16.83,61.9,61.9,True,,,
+92337fc3-0-21,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,word-01,medium,word problem (rates),1,Pencils cost $0.75 for a pack of 3. How much do 14 pencils cost? Give the final answer in dollars.,$3.50,"To determine the cost of 14 pencils when each pack contains 3 pencils and costs $0.75, we can break the problem into two straightforward steps:
+
+1. **Determine the cost per pencil**:
+   Since 3 pencils cost $0.75, the cost per pencil is:
+   $$
+   \frac{0.75}{3",260,5779,2048,1960,88,True,length,42,89.48,908.3,0.047,22.946,0.83,0.83,100,38.9,89.1,4.41,0.212,0.04,3.1,8.8,0.0,7.22,,,,8.25,15.47,355.0,355.0,False,,,
+92337fc3-0-22,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,word-02,medium,word problem (algebra),1,Tom has twice as many apples as Sara. Together they have 27 apples. How many apples does Tom have?,18,"To determine how many apples Tom has, we start by analyzing the information provided:
+
+- Tom has **twice as many apples as Sara**.
+- Together, Tom and Sara have **27 apples**.
+
+Let us assign:
+- $ S $: the number of apples Sara has.
+- $ T $: the number of apples Tom has.
+
+From the problem, we know:
+- $ T = 2S $
+- $ S + T = 27 $
+
+Substituting $ T = 2S $ into the second equation:
+$$
+S + 2S = 27
+$$
+
+Simplify the left-hand side:
+$$
+3S = 27
+$$
+
+Now solve for $ S $:
+$$
+S = \frac{27}{3} = 9
+$$
+
+Since Tom has twice as many apples as Sara, we calculate:
+$$
+T = 2S = 2 \times 9 = 18
+$$
+
+Therefore, Tom has $\boxed{18}$ apples.",621,1768,728,539,189,False,stop,34,101.76,901.4,0.039,7.255,0.83,0.83,100,41.1,89.0,4.35,0.199,0.03,2.6,8.8,0.0,7.54,,,,9.16,16.7,121.3,121.3,True,,,
+92337fc3-0-23,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,word-03,hard,word problem (intuition trap),1,A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?,$0.05,"To solve the problem, let's define:
+
+- $ B $: the cost of the bat  
+- $ R $: the cost of the ball  
+
+From the problem, we are given:
+
+1. The total cost of the bat and the ball is $1.10.  
+2. The bat costs $1.00 more than the ball.  
+
+---
+
+### Step 1: Set up the equations
+
+From the information, we can write the equations:
+
+1. $ B + R = 1.10 $  
+2. $ B = R + 1.00 $
+
+---
+
+### Step 2: Substitute into one equation
+
+Using equation (2) into equation (1):
+
+$$
+(R + 1.00) + R = 1.10
+$$
+
+Simplify:
+
+$$
+2R + 1.00 = 1.10
+$$
+
+Subtract 1.00 from both sides:
+
+$$
+2R = 0.10
+$$
+
+Divide by 2:
+
+$$
+R = 0.05
+$$
+
+---
+
+### Final Answer
+
+The ball costs **$0.05**.",644,4351,1665,1450,215,False,stop,44,94.0,916.5,0.05,17.786,0.83,0.83,100,38.4,89.0,4.37,0.121,0.03,2.7,8.8,0.0,7.38,,,,8.53,15.91,283.1,283.1,True,,,
+92337fc3-0-24,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,word-04,hard,word problem (intuition trap),1,"If 5 machines take 5 minutes to make 5 widgets, how many minutes would 100 machines take to make 100 widgets?",5,,0,7186,2048,2048,0,True,length,42,91.64,788.1,0.054,22.455,0.83,0.83,100,36.6,89.1,4.36,0.218,0.03,2.6,9.1,0.0,7.31,,,,8.23,15.54,349.1,349.1,False,,,
+92337fc3-0-25,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,eq-01,easy,linear equation,1,Solve for x: 3x - 7 = 2x + 5.,x = 12,"To solve the equation $3x - 7 = 2x + 5$, follow these steps:
+
+1. **Eliminate the variable** by moving all terms involving $x$ to one side:
+   $$
+   3x - 2x = 5 + 7
+   $$
+   Simplifying both sides:
+   $$
+   x = 12
+   $$
+
+2. **Verify** the solution by substituting $x = 12$ back into the original equation:
+   $$
+   3(12) - 7 = 2(12) + 5 \implies 36 - 7 = 24 + 5 \implies 29 = 29
+   $$
+   
+   Both sides of the equation are equal, confirming the solution is correct.
+
+**Final Answer:** $x = 12$",492,1479,688,516,172,False,stop,29,102.04,803.4,0.038,6.835,0.83,0.83,100,42.5,89.2,4.34,0.24,0.03,2.6,8.8,0.0,7.56,,,,9.23,16.8,114.9,114.9,True,,,
+92337fc3-0-26,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,eq-02,medium,system of equations,1,Solve the system of equations: x + y = 10 and x - y = 4. What are x and y?,"x = 7, y = 3","To solve the system of equations:
+
+$$
+\begin{cases}
+x + y = 10 \\
+x - y = 4
+\end{cases}
+$$
+
+we can use **elimination** to solve for one variable. Here's the step-by-step process:
+
+---
+
+### Step 1: Add the two equations
+
+$$
+x + y + x - y = 10 + 4 \implies 2x = 14
+$$
+
+$$
+x = \frac{14}{2} = 7
+$$
+
+---
+
+### Step 2: Substitute back to find $ y $
+
+Using the first equation:
+
+$$
+x + y = 10 \implies 7 + y = 10 \implies y = 10 - 7 = 3
+$$
+
+---
+
+### Final Answer
+
+$$
+\boxed{x = \boxed{7}}, \quad \boxed{y = \boxed{3}}
+$$",511,2192,903,732,171,False,stop,38,99.11,835.6,0.046,9.177,0.83,0.83,100,44.3,89.0,4.35,0.125,0.03,2.7,8.8,0.0,7.55,,,,9.08,16.63,152.7,152.7,False,,,
+92337fc3-0-27,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,eq-03,medium,quadratic equation,1,What are the solutions of x^2 - 5x + 6 = 0?,x = 2 and x = 3,"To solve the quadratic equation $ x^2 - 5x + 6 = 0 $, we can use factoring, completing the square, or the quadratic formula. Here's a step-by-step breakdown:
+
+1. **Factoring the equation**:  
+   We look for two numbers that multiply to 6 (the constant term) and add to -5 (the coefficient of the $ x $ term). These numbers are 3 and -2.  
+   So, the equation can be factored as:  
+   $$
+   (x - 3)(x - 2) = 0
+   $$
+
+2. **Setting each factor equal to zero**:  
+   $$
+   x - 3 = 0 \quad \text{or} \quad x - 2 = 0
+   $$
+
+   Solving these, we find:  
+   $$
+   x = 3 \quad \text{or} \quad x = 2
+   $$
+
+3. **Verification using the quadratic formula**:  
+   The quadratic formula is:  
+   $$
+   x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+   $$  
+   Here, $ a = 1 $, $ b = -5 $, and $ c = 6 $. Substituting:  
+   $$
+   x = \frac{5 \pm \sqrt{25 - 24}}{2} = \frac{5 \pm 1}{2}
+   $$  
+   This gives:  
+   $$
+   x = \frac{5 + 1}{2} = 3 \quad \text{and} \quad x = \frac{5 - 1}{2} = 2
+   $$
+
+Both methods confirm that the solutions are $ x = 2 $ and $ x = 3 $.  
+
+**Final Answer**:  
+$$
+\boxed{2} \quad \text{and} \quad \boxed{3}
+$$",1114,2186,1121,743,378,False,stop,29,99.08,928.5,0.032,11.369,0.83,0.83,100,39.8,89.1,4.34,0.111,0.03,2.6,9.1,0.0,7.58,,,,8.96,16.55,188.2,188.2,True,,,
+92337fc3-0-28,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,logic-01,medium,logic (syllogism),1,"All bloops are razzies, and all razzies are lazzies. Are all bloops definitely lazzies? Answer yes or no.",yes,"Yes. All bloops are razzies (given), and all razzies are lazzies (given). By the syllogism, this means all bloops are definitely lazzies. 
+
+**Answer:** Yes.",156,1055,333,290,43,False,stop,42,106.91,896.4,0.048,3.206,0.83,0.83,100,39.9,88.8,4.32,0.089,0.03,2.5,11.6,0.0,7.69,,,,9.06,16.75,53.8,53.8,True,,,
+92337fc3-0-29,m1-macbook,92337fc3,lite,qwen3:0.6b,qwen3,751.63M,Q4_K_M,0.52,logic-02,hard,"logic (letter counting, known LLM failure case)",1,How many times does the letter 'r' appear in the word 'strawberry'?,3,"The word ""strawberry"" consists of the letters S, T, R, A, W, B, E, R, R, Y. When counting the occurrences of the letter 'r', we find two instances: once at the third position and another at the ninth position. 
+
+Therefore, the number of times the letter 'r' appears in the word ""strawberry"" is **2**. 
+
+Answer: $\boxed{2}$",322,659,298,200,98,False,stop,28,106.73,914.9,0.031,2.834,0.83,0.83,100,42.2,89.0,4.32,0.082,0.03,5.1,10.4,0.0,7.78,,,,9.25,17.03,48.3,48.3,False,,,
+92337fc3-1-0,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,math-01,easy,arithmetic,0,What is 17 * 23? Reply with only the number.,391,391,3,1863,750,749,1,False,stop,26,44.7,366.4,0.072,16.853,1.45,1.45,100,25.7,86.1,5.38,0.0,0.03,5.1,12.6,0.0,8.17,,,,3.42,11.59,195.4,195.4,True,,,
+92337fc3-1-1,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,fact-01,easy,factual recall,0,What is the capital of Australia? Reply with one word.,Canberra,Canberra,8,416,103,101,2,False,stop,22,46.47,302.4,0.073,2.302,1.45,1.45,100,21.7,85.6,5.4,0.0,0.03,5.1,12.6,0.0,8.3,,,,3.38,11.69,26.9,26.9,True,,,
+92337fc3-1-2,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,reason-01,medium,time word problem,0,"If a train leaves at 3:15 PM and the trip takes 2 h 50 min, what time does it arrive? Reply like '6:05 PM'.",6:05 PM,,0,4811,2048,2048,0,True,length,48,42.06,406.3,0.119,48.816,1.45,1.45,100,26.8,89.2,5.4,0.0,0.03,5.1,12.7,0.0,8.01,,,,3.28,11.29,551.3,551.3,False,,,
+92337fc3-1-3,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,cs-01,easy,number systems,0,What is the binary representation of 13? Reply with only the bits.,1101,1101,4,2551,926,925,1,False,stop,26,44.2,352.3,0.087,21.121,1.45,1.45,100,23.8,90.5,5.05,0.0,0.03,5.2,12.7,0.0,8.29,,,,3.5,11.79,249.3,249.3,True,,,
+92337fc3-1-4,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,trap-01,medium,numeric comparison (known LLM failure case),0,"Which is larger, 9.11 or 9.9? Reply with only the number.",9.9,9.9,3,1145,347,346,1,False,stop,31,44.74,442.4,0.072,7.854,1.45,1.45,100,28.5,90.7,4.94,0.045,0.03,5.1,12.6,0.0,8.4,,,,3.62,12.02,94.5,94.5,True,,,
+92337fc3-1-5,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,math-02,easy,order of operations,0,What is 144 / 12 + 7 * 3? Reply with only the number.,33,"To evaluate the expression:
+
+$$
+\frac{144}{12} + 7 \times 3
+$$
+
+we follow the **order of operations** (PEMDAS/BODMAS):
+
+1. **Division**: $\frac{144}{12} = 12$
+2. **Multiplication**: $7 \times 3 = 21$
+3. **Addition**: $12 + 21 = 33$
+
+Thus, the final result is:
+
+$$
+\boxed{33}
+$$",277,2042,767,675,92,False,stop,33,43.22,473.3,0.07,17.828,1.45,1.45,100,32.4,90.7,4.93,0.08,0.02,5.2,12.6,0.0,8.3,,,,3.77,12.07,215.4,215.4,True,,,
+92337fc3-1-6,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,word-01,medium,word problem (rates),0,Pencils cost $0.75 for a pack of 3. How much do 14 pencils cost? Give the final answer in dollars.,$3.50,"To determine how much 14 pencils cost when a pack of 3 pencils costs $0.75, we can break the problem into clear steps:
+
+---
+
+### Step 1: Find the Cost Per Pencil
+
+We are given:
+- A pack of 3 pencils costs $0.75.
+
+To find the cost of **one** pencil, divide the total cost by the number of pencils:
+
+$$
+\text{Cost per pencil} = \frac{0.75}{3} = 0.25 \text{ dollars}
+$$
+
+So, each pencil costs **$0.25**.
+
+---
+
+### Step 2: Calculate the Total Cost for 14 Pencils
+
+Now, multiply the cost per pencil by the number of pencils:
+
+$$
+\text{Total cost} = 14 \times 0.25 = 3.50 \text{ dollars}
+$$
+
+---
+
+### Final Answer
+
+$$
+\boxed{3.50}
+$$",627,4418,1874,1641,233,False,stop,42,40.47,299.2,0.163,46.512,1.45,1.45,100,41.8,90.9,5.04,0.339,0.03,5.4,12.6,0.0,7.97,,,,3.58,11.55,537.7,537.7,True,,,
+92337fc3-1-7,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,word-02,medium,word problem (algebra),0,Tom has twice as many apples as Sara. Together they have 27 apples. How many apples does Tom have?,18,"To solve the problem, we start by defining the variables:
+
+Let the number of apples Sara has be $ x $.  
+Since Tom has **twice** as many apples as Sara, Tom has $ 2x $ apples.
+
+Together, they have:
+$$
+x + 2x = 3x
+$$
+
+We are told that together they have 27 apples:
+$$
+3x = 27
+$$
+
+Solving for $ x $:
+$$
+x = \frac{27}{3} = 9
+$$
+
+So, Sara has 9 apples, and Tom has:
+$$
+2x = 2 \times 9 = 18
+$$
+
+---
+
+**Final Answer**  
+Tom has $\boxed{18}$ apples.",442,2590,912,779,133,False,stop,34,42.87,407.9,0.098,21.448,1.45,1.45,100,36.8,91.0,5.05,0.316,0.03,5.2,12.7,0.0,8.04,,,,3.88,11.92,256.2,256.2,True,,,
+92337fc3-1-8,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,word-03,hard,word problem (intuition trap),0,A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?,$0.05,"To solve the problem, let's carefully analyze the information given:
+
+- The **total cost** of the bat and the ball is **$1.10**.
+- The **bat costs $1.00 more** than the **ball**.
+
+Let’s define the cost of the ball as **$x$**. Then, the cost of the bat would be **$x + 1.00$**, since it's $1.00 more.
+
+We are told the total cost is:
+
+$$
+x + (x + 1.00) = 1.10
+$$
+
+Simplify the equation:
+
+$$
+2x + 1.00 = 1.10
+$$
+
+Subtract 1.00 from both sides:
+
+$$
+2x = 0.10
+$$
+
+Now divide both sides by 2:
+
+$$
+x = 0.05
+$$
+
+So, the **ball costs $0.05**.
+
+---
+
+### Verification:
+
+- If the ball costs **$0.05**, then the bat costs **$1.05**.
+- Total cost: $0.05 + $1.05 = $1.10 ✅
+
+Everything checks out.
+
+---
+
+### Final Answer:
+
+$$
+\boxed{0.05}
+$$",725,4730,1796,1557,239,False,stop,44,40.84,343.9,0.144,44.159,1.45,1.45,100,35.0,91.0,5.02,0.23,0.03,5.2,12.6,0.0,6.31,,,,3.27,9.58,423.2,423.2,True,,,
+92337fc3-1-9,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,word-04,hard,word problem (intuition trap),0,"If 5 machines take 5 minutes to make 5 widgets, how many minutes would 100 machines take to make 100 widgets?",5,,0,7701,2048,2048,0,True,length,42,36.39,267.2,0.171,56.499,1.45,1.45,100,50.4,91.0,5.1,0.466,0.02,6.7,15.9,0.0,4.49,,,,3.29,7.79,440.4,440.4,False,,,
+92337fc3-1-10,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,eq-01,easy,linear equation,0,Solve for x: 3x - 7 = 2x + 5.,x = 12,"To solve the equation:
+
+$$
+3x - 7 = 2x + 5
+$$
+
+---
+
+### Step 1: Eliminate the variable from the right side
+
+We want to isolate the variable $ x $, so we can subtract $ 2x $ from both sides to get all $ x $-terms on one side:
+
+$$
+3x - 2x - 7 = 2x - 2x + 5
+$$
+
+Simplify both sides:
+
+$$
+x - 7 = 5
+$$
+
+---
+
+### Step 2: Isolate $ x $
+
+Now, add 7 to both sides to eliminate the constant on the left:
+
+$$
+x - 7 + 7 = 5 + 7
+$$
+
+$$
+x = 12
+$$
+
+---
+
+### Step 3: Verify the Solution
+
+Substitute $ x = 12 $ back into the original equation to check:
+
+Left side:
+$$
+3(12) - 7 = 36 - 7 = 29
+$$
+
+Right side:
+$$
+2(12) + 5 = 24 + 5 = 29
+$$
+
+Since both sides are equal, the solution is verified.
+
+---
+
+### Final Answer
+
+$$
+\boxed{12}
+$$",716,3945,1498,1268,230,False,stop,29,40.36,308.5,0.107,37.308,1.45,1.45,100,32.4,90.9,5.0,0.186,0.03,5.1,44.0,0.0,5.48,,,,3.15,8.63,322.4,322.4,True,,,
+92337fc3-1-11,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,eq-02,medium,system of equations,0,Solve the system of equations: x + y = 10 and x - y = 4. What are x and y?,"x = 7, y = 3","To solve the system of equations:
+
+$$
+\begin{cases}
+x + y = 10 \\
+x - y = 4
+\end{cases}
+$$
+
+---
+
+### Step 1: Use Elimination
+
+We can eliminate one of the variables by adding the two equations together.
+
+Add the left-hand sides and the right-hand sides:
+
+$$
+(x + y) + (x - y) = 10 + 4
+$$
+
+Simplify:
+
+$$
+2x = 14
+$$
+
+Solve for $ x $:
+
+$$
+x = \frac{14}{2} = 7
+$$
+
+---
+
+### Step 2: Solve for $ y $
+
+Substitute $ x = 7 $ into the first equation:
+
+$$
+x + y = 10 \Rightarrow 7 + y = 10
+$$
+
+Solve for $ y $:
+
+$$
+y = 10 - 7 = 3
+$$
+
+---
+
+### Step 3: Verify the Solution
+
+Check both equations with $ x = 7 $ and $ y = 3 $:
+
+1. $ x + y = 7 + 3 = 10 $ ✅
+2. $ x - y = 7 - 3 = 4 $ ✅
+
+Both equations are satisfied.
+
+---
+
+### Final Answer
+
+$$
+\boxed{x = 7} \quad \text{and} \quad \boxed{y = 3}
+$$",778,3135,1361,1090,271,False,stop,38,42.5,284.6,0.145,32.251,1.45,1.45,100,24.5,90.9,5.01,0.253,0.02,3.5,8.8,0.0,7.23,,,,3.52,10.75,347.2,347.2,False,,,
+92337fc3-1-12,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,eq-03,medium,quadratic equation,0,What are the solutions of x^2 - 5x + 6 = 0?,x = 2 and x = 3,"To solve the quadratic equation:
+
+$$
+x^2 - 5x + 6 = 0
+$$
+
+---
+
+### Step 1: Factor the Quadratic
+
+We aim to factor the quadratic expression $x^2 - 5x + 6$.
+
+We look for two numbers that:
+
+- Multiply to $+6$ (the constant term)
+- Add up to $-5$ (the coefficient of the linear term)
+
+These numbers are $-2$ and $-3$:
+
+$$
+x^2 - 5x + 6 = (x - 2)(x - 3)
+$$
+
+---
+
+### Step 2: Solve the Factored Equation
+
+Set each factor equal to zero:
+
+$$
+x - 2 = 0 \quad \Rightarrow \quad x = 2
+$$
+$$
+x - 3 = 0 \quad \Rightarrow \quad x = 3
+$$
+
+---
+
+### Step 3: Verify Using the Quadratic Formula
+
+We can also use the quadratic formula to confirm the solutions:
+
+$$
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+$$
+
+Here, $a = 1$, $b = -5$, $c = 6$:
+
+$$
+x = \frac{-(-5) \pm \sqrt{(-5)^2 - 4(1)(6)}}{2(1)} = \frac{5 \pm \sqrt{25 - 24}}{2} = \frac{5 \pm \sqrt{1}}{2}
+$$
+
+$$
+x = \frac{5 \pm 1}{2}
+$$
+
+$$
+x = \frac{6}{2} = 3 \quad \text{or} \quad x = \frac{4}{2} = 2
+$$
+
+---
+
+### Step 4: Confirm with Completing the Square
+
+We can also complete the square:
+
+$$
+x^2 - 5x + 6 = 0 \quad \Rightarrow \quad x^2 - 5x = -6
+$$
+
+Take half of $-5$, square it: $\left(-\frac{5}{2}\right)^2 = \frac{25}{4}$
+
+Add to both sides:
+
+$$
+x^2 - 5x + \frac{25}{4} = -6 + \frac{25}{4}
+$$
+
+$$
+\left(x - \frac{5}{2}\right)^2 = \frac{1}{4}
+$$
+
+Take square roots:
+
+$$
+x - \frac{5}{2} = \pm \frac{1}{2} \quad \Rightarrow \quad x = \frac{5}{2} \pm \frac{1}{2}
+$$
+
+$$
+x = \frac{6}{2} = 3 \quad \text{or} \quad x = \frac{4}{2} = 2
+$$
+
+---
+
+### Final Answer
+
+The solutions to the equation are:
+
+$$
+\boxed{2} \quad \text{and} \quad \boxed{3}
+$$",1579,2747,1686,1071,615,False,stop,29,42.93,337.5,0.096,39.412,1.45,1.45,100,22.4,90.8,5.0,0.201,0.03,2.8,8.8,0.0,8.04,,,,3.4,11.43,450.8,450.8,False,,,
+92337fc3-1-13,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,logic-01,medium,logic (syllogism),0,"All bloops are razzies, and all razzies are lazzies. Are all bloops definitely lazzies? Answer yes or no.",yes,"Yes. 
+
+**Explanation:**  
+The statements ""All bloops are razzies"" and ""All razzies are lazzies"" imply a transitive relationship. Since every blop is a razzie (by the first statement) and every razzie is a lazie (by the second), it follows that every blop must also be a lazie. Thus, **all bloops are definitely lazzies**. 
+
+Answer: **Yes**.",340,1273,425,335,90,False,stop,42,45.07,344.3,0.126,9.613,1.45,1.45,100,23.2,90.7,4.93,0.153,0.02,2.6,8.8,0.0,8.23,,,,3.63,11.86,114.1,114.1,True,,,
+92337fc3-1-14,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,logic-02,hard,"logic (letter counting, known LLM failure case)",0,How many times does the letter 'r' appear in the word 'strawberry'?,3,"To determine how many times the letter **'r'** appears in the word **""strawberry""**, we can break it down step by step:
+
+---
+
+### Step 1: Write out the word
+The word **""strawberry""** is spelled as:
+
+**S - T - R - A - W - B - E - R - R - Y**
+
+---
+
+### Step 2: Identify the positions of the letter 'r'
+Looking at the letters:
+
+1. **S**  
+2. **T**  
+3. **R** → First 'r'  
+4. **A**  
+5. **W**  
+6. **B**  
+7. **E**  
+8. **R** → Second 'r'  
+9. **R** → Third 'r'  
+10. **Y**
+
+---
+
+### Step 3: Count the occurrences of 'r'
+From the above, the letter **'r'** appears at positions **3, 8, and 9**. That means there are **three** occurrences of the letter **'r'** in the word **""strawberry""**.
+
+---
+
+### Final Answer:
+$$
+\boxed{3}
+$$",725,1968,919,672,247,False,stop,28,43.89,401.8,0.07,21.032,1.45,1.45,100,25.0,90.7,4.92,0.043,0.03,2.8,8.8,0.0,8.15,,,,3.61,11.76,247.4,247.4,True,,,
+92337fc3-1-15,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,math-01,easy,arithmetic,1,What is 17 * 23? Reply with only the number.,391,391,3,1933,796,795,1,False,stop,26,44.47,377.6,0.07,17.999,1.45,1.45,100,22.6,90.7,4.9,0.13,0.03,3.2,13.3,0.0,8.22,,,,3.57,11.79,212.3,212.3,True,,,
+92337fc3-1-16,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,fact-01,easy,factual recall,1,What is the capital of Australia? Reply with one word.,Canberra,Canberra,8,443,108,106,2,False,stop,22,40.46,295.8,0.076,2.775,1.45,1.45,100,49.7,90.7,4.92,0.256,0.03,4.9,7.2,0.0,7.5,,,,5.97,13.47,37.5,37.5,True,,,
+92337fc3-1-17,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,reason-01,medium,time word problem,1,"If a train leaves at 3:15 PM and the trip takes 2 h 50 min, what time does it arrive? Reply like '6:05 PM'.",6:05 PM,"To determine the arrival time of the train, we start with the departure time of **3:15 PM** and add the duration of the trip, which is **2 hours and 50 minutes**.
+
+---
+
+### Step 1: Add 2 Hours
+- 3:15 PM + 2 hours = **5:15 PM**
+
+---
+
+### Step 2: Add 50 Minutes
+- 5:15 PM + 50 minutes = **6:05 PM**
+
+---
+
+### Final Answer:
+$$
+\boxed{6:05 \text{ PM}}
+$$",350,1327,628,497,131,False,stop,48,42.4,394.7,0.123,14.956,1.45,1.45,100,38.9,90.8,4.96,0.051,0.02,4.2,8.9,0.0,7.93,,,,4.54,12.47,186.8,186.8,True,,,
+92337fc3-1-18,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,cs-01,easy,number systems,1,What is the binary representation of 13? Reply with only the bits.,1101,"The binary representation of the decimal number 13 is obtained by converting it to base-2. This involves dividing the number by 2 and recording the remainders, which are then read from last to first. 
+
+Following the steps:
+
+1. Divide 13 by 2: quotient = 6, remainder = 1  
+2. Divide 6 by 2: quotient = 3, remainder = 0  
+3. Divide 3 by 2: quotient = 1, remainder = 1  
+4. Divide 1 by 2: quotient = 0, remainder = 1  
+
+Reading the remainders from last to first gives the binary digits: **1 1 0 1**.
+
+Thus, the binary representation of 13 is:
+
+$$
+\boxed{1101}
+$$",560,2789,1216,1013,203,False,stop,26,43.14,357.5,0.083,28.301,1.45,1.45,100,30.2,90.7,4.92,0.14,0.03,3.3,9.0,0.0,8.05,,,,3.67,11.72,332.2,332.2,True,,,
+92337fc3-1-19,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,trap-01,medium,numeric comparison (known LLM failure case),1,"Which is larger, 9.11 or 9.9? Reply with only the number.",9.9,9.9,3,1611,535,534,1,False,stop,31,45.26,424.9,0.089,11.965,1.45,1.45,100,22.2,91.0,4.93,0.144,0.02,2.6,8.8,0.0,8.25,,,,3.58,11.82,141.7,141.7,True,,,
+92337fc3-1-20,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,math-02,easy,order of operations,1,What is 144 / 12 + 7 * 3? Reply with only the number.,33,33,2,941,315,314,1,False,stop,33,44.02,470.6,0.074,7.241,1.45,1.45,100,27.1,90.7,4.92,0.04,0.03,3.2,9.1,0.0,8.08,,,,4.12,12.2,88.4,88.4,True,,,
+92337fc3-1-21,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,word-01,medium,word problem (rates),1,Pencils cost $0.75 for a pack of 3. How much do 14 pencils cost? Give the final answer in dollars.,$3.50,,0,7139,2048,2048,0,True,length,42,42.04,344.4,0.123,48.856,1.45,1.45,100,24.4,90.7,4.91,0.064,0.03,3.2,8.9,0.0,7.97,,,,3.26,11.23,548.6,548.6,False,,,
+92337fc3-1-22,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,word-02,medium,word problem (algebra),1,Tom has twice as many apples as Sara. Together they have 27 apples. How many apples does Tom have?,18,"To determine how many apples Tom has, we start by defining the variables based on the given information:
+
+Let $ S $ represent the number of apples Sara has.  
+Since Tom has **twice as many** apples as Sara, Tom has $ 2S $ apples.
+
+We are told that **together** they have 27 apples.  
+So, the total number of apples is:  
+$$
+S + 2S = 27
+$$
+
+Simplifying:
+$$
+3S = 27
+$$
+
+Solving for $ S $:
+$$
+S = \frac{27}{3} = 9
+$$
+
+Therefore, Sara has 9 apples, and since Tom has twice as many:
+$$
+2S = 2 \times 9 = 18
+$$
+
+---
+
+**Final Answer:**  
+Tom has $\boxed{18}$ apples.",559,1796,770,587,183,False,stop,34,44.43,437.3,0.078,17.48,1.45,1.45,100,23.8,90.6,4.91,0.258,0.03,3.0,8.9,0.0,8.14,,,,3.55,11.68,204.3,204.3,True,,,
+92337fc3-1-23,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,word-03,hard,word problem (intuition trap),1,A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?,$0.05,"To solve the problem:
+
+> ""A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?""
+
+---
+
+### Step 1: Define Variables
+
+Let the cost of the ball be $ B $ dollars.  
+Then, the cost of the bat is $ B + 1 $ dollars, since it is $1.00 more than the ball.
+
+---
+
+### Step 2: Set Up the Equation
+
+The total cost is given as $1.10:
+
+$$
+B + (B + 1) = 1.10
+$$
+
+Simplify:
+
+$$
+2B + 1 = 1.10
+$$
+
+---
+
+### Step 3: Solve for $ B $
+
+Subtract 1 from both sides:
+
+$$
+2B = 0.10
+$$
+
+Divide by 2:
+
+$$
+B = 0.05
+$$
+
+---
+
+### Step 4: Interpret the Result
+
+So, the ball costs **$0.05**.  
+Then, the bat costs:
+
+$$
+B + 1 = 0.05 + 1.00 = 1.05
+$$
+
+Checking the total:
+
+$$
+0.05 + 1.05 = 1.10
+$$
+
+This confirms the calculation is correct.
+
+---
+
+### Final Answer
+
+$$
+\boxed{0.05}
+$$",801,2786,1215,944,271,False,stop,44,43.42,368.7,0.12,28.129,1.45,1.45,100,24.3,90.6,4.91,0.112,0.03,2.9,9.0,0.0,8.07,,,,3.43,11.5,323.5,323.5,True,,,
+92337fc3-1-24,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,word-04,hard,word problem (intuition trap),1,"If 5 machines take 5 minutes to make 5 widgets, how many minutes would 100 machines take to make 100 widgets?",5,,0,7663,2048,2048,0,True,length,42,41.98,338.3,0.125,48.95,1.45,1.45,100,23.5,90.7,4.93,0.268,0.03,4.2,18.1,0.0,7.92,,,,3.37,11.29,553.0,553.0,False,,,
+92337fc3-1-25,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,eq-01,easy,linear equation,1,Solve for x: 3x - 7 = 2x + 5.,x = 12,"To solve the equation:
+
+$$
+3x - 7 = 2x + 5
+$$
+
+---
+
+### Step 1: Eliminate the variable from the right side
+
+Subtract $2x$ from both sides to move all $x$-terms to the left:
+
+$$
+3x - 2x - 7 = 2x - 2x + 5 \quad \Rightarrow \quad x - 7 = 5
+$$
+
+---
+
+### Step 2: Isolate the variable
+
+Add 7 to both sides to isolate $x$:
+
+$$
+x - 7 + 7 = 5 + 7 \quad \Rightarrow \quad x = 12
+$$
+
+---
+
+### Step 3: Verify the solution
+
+Substitute $x = 12$ back into the original equation to confirm:
+
+**Left Side:**
+$$
+3(12) - 7 = 36 - 7 = 29
+$$
+
+**Right Side:**
+$$
+2(12) + 5 = 24 + 5 = 29
+$$
+
+Both sides are equal, so the solution is valid.
+
+---
+
+### Final Answer
+
+$$
+\boxed{12}
+$$",657,2744,1150,928,222,False,stop,29,43.53,354.9,0.093,26.57,1.45,1.45,100,24.6,90.7,4.91,0.233,0.03,3.4,10.2,0.0,8.01,,,,3.45,11.46,304.7,304.7,True,,,
+92337fc3-1-26,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,eq-02,medium,system of equations,1,Solve the system of equations: x + y = 10 and x - y = 4. What are x and y?,"x = 7, y = 3","To solve the system of equations:
+
+$$
+\begin{cases}
+x + y = 10 \\
+x - y = 4
+\end{cases}
+$$
+
+---
+
+### Step 1: Use Elimination
+
+Add the two equations together to eliminate $ y $:
+
+$$
+(x + y) + (x - y) = 10 + 4
+$$
+
+Simplify:
+
+$$
+2x = 14
+$$
+
+Solve for $ x $:
+
+$$
+x = 7
+$$
+
+---
+
+### Step 2: Substitute Back to Find $ y $
+
+Substitute $ x = 7 $ into the first equation:
+
+$$
+x + y = 10 \Rightarrow 7 + y = 10
+$$
+
+Solve for $ y $:
+
+$$
+y = 3
+$$
+
+---
+
+### Step 3: Verify the Solution
+
+Check both equations with $ x = 7 $ and $ y = 3 $:
+
+1. $ x + y = 7 + 3 = 10 $ ✅  
+2. $ x - y = 7 - 3 = 4 $ ✅
+
+Both equations are satisfied.
+
+---
+
+### Final Answer
+
+$$
+\boxed{x = 7, \ y = 3}
+$$",666,2037,891,671,220,False,stop,38,44.26,310.5,0.123,20.302,1.45,1.45,100,23.5,90.6,4.93,0.202,0.03,2.8,9.4,0.0,8.11,,,,3.32,11.43,232.2,232.2,True,,,
+92337fc3-1-27,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,eq-03,medium,quadratic equation,1,What are the solutions of x^2 - 5x + 6 = 0?,x = 2 and x = 3,"To solve the quadratic equation:
+
+$$
+x^2 - 5x + 6 = 0
+$$
+
+---
+
+### Step 1: Factor the Equation
+
+We look for two numbers that:
+
+- Multiply to $ c = 6 $
+- Add to $ b = -5 $
+
+These numbers are $ -2 $ and $ -3 $, since:
+
+$$
+(-2) \times (-3) = 6 \quad \text{and} \quad (-2) + (-3) = -5
+$$
+
+Thus, the equation factors as:
+
+$$
+(x - 2)(x - 3) = 0
+$$
+
+---
+
+### Step 2: Solve for $ x $
+
+Set each factor equal to zero:
+
+$$
+x - 2 = 0 \quad \Rightarrow \quad x = 2
+$$
+$$
+x - 3 = 0 \quad \Rightarrow \quad x = 3
+$$
+
+---
+
+### Step 3: Verify the Solutions
+
+Substitute both values into the original equation:
+
+- For $ x = 2 $:  
+  $$
+  2^2 - 5(2) + 6 = 4 - 10 + 6 = 0
+  $$
+
+- For $ x = 3 $:  
+  $$
+  3^2 - 5(3) + 6 = 9 - 15 + 6 = 0
+  $$
+
+Both values satisfy the equation, confirming they are correct.
+
+---
+
+### Step 4: Alternative Methods (Optional)
+
+#### Quadratic Formula:
+$$
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+$$
+$$
+x = \frac{5 \pm \sqrt{25 - 24}}{2} = \frac{5 \pm 1}{2}
+$$
+$$
+x = \frac{6}{2} = 3 \quad \text{or} \quad x = \frac{4}{2} = 2
+$$
+
+#### Completing the Square:
+$$
+x^2 - 5x + 6 = 0 \quad \Rightarrow \quad x^2 - 5x = -6
+$$
+Complete the square:
+$$
+x^2 - 5x + \frac{25}{4} = -6 + \frac{25}{4}
+\Rightarrow \left(x - \frac{5}{2}\right)^2 = \frac{1}{4}
+$$
+$$
+x - \frac{5}{2} = \pm \frac{1}{2} \quad \Rightarrow \quad x = 3 \quad \text{or} \quad x = 2
+$$
+
+---
+
+### Final Answer
+
+$$
+\boxed{2} \quad \text{and} \quad \boxed{3}
+$$",1420,2932,1672,1126,546,False,stop,29,43.07,386.0,0.077,38.933,1.45,1.45,100,22.4,90.9,4.9,0.089,0.03,2.9,9.0,0.0,8.01,,,,3.19,11.2,436.1,436.1,False,,,
+92337fc3-1-28,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,logic-01,medium,logic (syllogism),1,"All bloops are razzies, and all razzies are lazzies. Are all bloops definitely lazzies? Answer yes or no.",yes,"Yes.
+
+**Explanation:**  
+The premises state:  
+1. All bloops are razzies.  
+2. All razzies are lazzies.  
+
+By transitive reasoning (if all A are B, and all B are C, then all A are C), it follows that all bloops are lazzies. There are no exceptions mentioned, so the conclusion is definitive.  
+
+**Answer:** Yes.",311,1073,383,297,86,False,stop,42,43.82,344.9,0.122,8.918,1.45,1.45,100,29.5,90.6,4.94,0.364,0.03,8.4,21.6,0.5,7.94,,,,3.78,11.72,104.7,104.7,True,,,
+92337fc3-1-29,m1-macbook,92337fc3,lite,qwen3:1.7b,qwen3,2.0B,Q4_K_M,1.36,logic-02,hard,"logic (letter counting, known LLM failure case)",1,How many times does the letter 'r' appear in the word 'strawberry'?,3,"To determine how many times the letter **'r'** appears in the word **'strawberry'**, we can follow a systematic approach:
+
+---
+
+### Step 1: Write out the word and identify each letter
+
+The word **'strawberry'** is spelled as:
+
+```
+S, T, R, A, W, B, E, R, R, Y
+```
+
+---
+
+### Step 2: Count the occurrences of the letter 'r'
+
+Now, we look at each character in the word and count how many times the letter **'r'** appears:
+
+- **Position 3**: 'R' → 1st 'r'
+- **Position 8**: 'R' → 2nd 'r'
+- **Position 9**: 'R' → 3rd 'r'
+
+---
+
+### Step 3: Conclusion
+
+The letter **'r'** appears **3 times** in the word **'strawberry'**.
+
+---
+
+### Final Answer:
+
+$$
+\boxed{3}
+$$",655,2249,963,746,217,False,stop,28,43.82,405.6,0.07,22.066,1.45,1.45,100,27.5,90.7,4.91,0.0,0.03,5.3,12.6,0.0,8.05,,,,3.4,11.44,252.7,252.7,True,,,
+92337fc3-2-0,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,math-01,easy,arithmetic,0,What is 17 * 23? Reply with only the number.,391,391,3,0,2,0,2,False,stop,39,47.84,265.0,0.15,0.196,2.56,2.56,100,19.2,90.9,5.58,0.0,0.02,5.7,5.7,0.0,2.85,,,,1.66,4.5,0.9,0.9,True,,,
+92337fc3-2-1,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,fact-01,easy,factual recall,0,What is the capital of Australia? Reply with one word.,Canberra,Canberra.,9,0,4,0,4,False,stop,37,35.32,325.3,0.116,0.232,2.56,2.56,100,19.3,92.1,5.68,0.0,0.02,5.0,5.0,0.0,7.93,,,,0.52,8.45,2.0,2.0,True,,,
+92337fc3-2-2,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,reason-01,medium,time word problem,0,"If a train leaves at 3:15 PM and the trip takes 2 h 50 min, what time does it arrive? Reply like '6:05 PM'.",6:05 PM,"To find the arrival time, we need to add the travel time to the departure time. 
+
+ Departure time: 3:15 PM
+ Travel time: 2 hours 50 minutes
+
+First, let's convert the travel time to just hours:
+2 hours 50 minutes = 2.83 hours (approximately)
+
+Now, let's add the travel time to the departure time:
+
+3:15 PM + 2 hours 50 minutes = 5:55 PM
+
+So, the train will arrive at approximately 5:55 PM.",388,0,111,0,111,False,stop,60,27.41,271.5,0.222,4.274,2.56,2.56,100,21.8,92.1,5.69,0.0,0.02,5.1,12.5,0.0,8.69,,,,1.72,10.41,44.5,44.5,False,,,
+92337fc3-2-3,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,cs-01,easy,number systems,0,What is the binary representation of 13? Reply with only the bits.,1101,1101,4,0,3,0,3,False,stop,40,40.07,338.5,0.122,0.203,2.56,2.56,100,18.8,91.1,5.69,0.0,0.03,10.4,10.4,2.5,8.66,,,,1.33,9.99,2.1,2.1,True,,,
+92337fc3-2-4,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,trap-01,medium,numeric comparison (known LLM failure case),0,"Which is larger, 9.11 or 9.9? Reply with only the number.",9.9,9.11,4,0,4,0,4,False,stop,45,36.03,368.6,0.123,0.238,2.56,2.56,100,18.8,91.1,5.69,0.0,0.03,5.0,5.0,0.0,8.59,,,,1.05,9.64,2.3,2.3,False,,,
+92337fc3-2-5,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,math-02,easy,order of operations,0,What is 144 / 12 + 7 * 3? Reply with only the number.,33,120,3,0,2,0,2,False,stop,45,51.43,376.3,0.12,0.163,2.56,2.56,100,18.8,91.1,5.69,0.0,0.03,5.0,5.0,0.0,8.59,,,,1.05,9.64,1.6,1.6,False,,,
+92337fc3-2-6,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,word-01,medium,word problem (rates),0,Pencils cost $0.75 for a pack of 3. How much do 14 pencils cost? Give the final answer in dollars.,$3.50,"To find the cost of 14 pencils, first, we need to find the cost of one pencil.
+
+Cost of a pack of 3 pencils = $0.75
+Cost of one pencil = $0.75 / 3 = $0.25
+
+Now, we can multiply the cost of one pencil by 14 to find the cost of 14 pencils:
+
+Cost of 14 pencils = $0.25 x 14 = $3.50
+
+Therefore, 14 pencils cost $3.50.",313,0,106,0,106,False,stop,55,28.22,249.6,0.221,3.981,2.56,2.56,100,19.0,91.5,5.73,0.0,0.03,5.1,12.6,0.0,8.95,,,,1.25,10.2,40.6,40.6,True,,,
+92337fc3-2-7,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,word-02,medium,word problem (algebra),0,Tom has twice as many apples as Sara. Together they have 27 apples. How many apples does Tom have?,18,"Let's say Sara has x apples. Since Tom has twice as many apples as Sara, Tom has 2x apples.
+
+We know that together they have 27 apples, so we can set up the equation:
+
+x + 2x = 27
+
+Combine like terms:
+
+3x = 27
+
+Divide by 3:
+
+x = 9
+
+Since x represents the number of apples Sara has, and Tom has twice as many, Tom has 2x = 2(9) = 18 apples.
+
+So, Tom has 18 apples.",363,0,115,0,115,False,stop,48,27.68,393.9,0.123,4.282,2.56,2.56,100,31.3,91.4,5.74,0.0,0.03,5.1,12.6,0.0,8.72,,,,1.67,10.39,44.5,44.5,True,,,
+92337fc3-2-8,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,word-03,hard,word problem (intuition trap),0,A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?,$0.05,"Let's call the cost of the ball ""x"".
+
+Since the bat costs $1.00 more than the ball, the cost of the bat is x + $1.00.
+
+The total cost of the bat and the ball is $1.10, so we can set up the equation:
+
+x + (x + $1.00) = $1.10
+
+Combine like terms:
+
+2x + $1.00 = $1.10
+
+Subtract $1.00 from both sides:
+
+2x = $0.10
+
+Divide both sides by 2:
+
+x = $0.05
+
+So, the ball costs $0.05 or 5 cents.",383,0,141,0,141,False,stop,57,27.85,259.7,0.22,5.287,2.56,2.56,100,32.1,92.1,5.67,0.0,0.03,5.1,11.9,0.0,8.84,,,,1.74,10.58,56.0,56.0,True,,,
+92337fc3-2-9,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,word-04,hard,word problem (intuition trap),0,"If 5 machines take 5 minutes to make 5 widgets, how many minutes would 100 machines take to make 100 widgets?",5,"To solve this problem, we can set up a ratio. If 5 machines take 5 minutes to make 5 widgets, we can say that 1 machine takes 1 minute to make 1 widget.
+
+If we have 100 machines, it would take each machine 1 minute to make 1 widget. Therefore, it would take 100 machines 100 minutes to make 100 widgets.",303,0,82,0,82,False,stop,53,28.01,242.1,0.22,3.152,2.56,2.56,100,32.0,92.1,5.67,0.0,0.03,5.5,12.6,0.0,8.89,,,,1.7,10.58,33.4,33.4,True,,,
+92337fc3-2-10,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,eq-01,easy,linear equation,0,Solve for x: 3x - 7 = 2x + 5.,x = 12,"To solve for x, we need to isolate x on one side of the equation.
+
+First, let's move all the x terms to one side of the equation by subtracting 2x from both sides:
+
+3x - 2x - 7 = 2x - 2x + 5
+x - 7 = 5
+
+Next, let's move the constant term to the other side of the equation by adding 7 to both sides:
+
+x - 7 + 7 = 5 + 7
+x = 12
+
+Therefore, the value of x is 12.",357,0,124,0,124,False,stop,44,25.68,370.5,0.119,4.952,2.56,2.56,100,43.1,92.2,5.68,0.0,0.03,12.6,28.4,4.7,8.26,,,,2.38,10.64,52.8,52.8,True,,,
+92337fc3-2-11,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,eq-02,medium,system of equations,0,Solve the system of equations: x + y = 10 and x - y = 4. What are x and y?,"x = 7, y = 3","To solve the system of equations, we can use the method of addition or substitution. Here, we'll use the addition method.
+
+Given equations:
+
+1. x + y = 10
+2. x - y = 4
+
+We can add both equations to eliminate y:
+
+(x + y) + (x - y) = 10 + 4
+2x = 14
+
+Now, divide both sides by 2:
+
+x = 14/2
+x = 7
+
+Now that we have the value of x, we can substitute it into one of the original equations to find y. Let's use the first equation:
+
+x + y = 10
+7 + y = 10
+
+Subtract 7 from both sides:
+
+y = 3
+
+Therefore, the solution to the system of equations is:
+
+x = 7
+y = 3",551,0,178,0,178,False,stop,52,26.54,421.0,0.125,6.837,2.56,2.56,100,52.7,92.7,5.62,0.055,0.02,5.1,19.4,0.0,8.47,,,,2.16,10.63,72.8,72.8,False,,,
+92337fc3-2-12,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,eq-03,medium,quadratic equation,0,What are the solutions of x^2 - 5x + 6 = 0?,x = 2 and x = 3,"To find the solutions of the quadratic equation x^2 - 5x + 6 = 0, we can use the quadratic formula:
+
+x = (-b ± √(b^2 - 4ac)) / 2a
+
+In this case, a = 1, b = -5, and c = 6.
+
+Plugging these values into the formula, we get:
+
+x = (-(-5) ± √((-5)^2 - 4(1)(6))) / 2(1)
+x = (5 ± √(25 - 24)) / 2
+x = (5 ± √1) / 2
+x = (5 ± 1) / 2
+
+So, we have two possible solutions:
+
+x = (5 + 1) / 2 = 6/2 = 3
+x = (5 - 1) / 2 = 4/2 = 2
+
+Therefore, the solutions of the equation x^2 - 5x + 6 = 0 are x = 3 and x = 2.",489,0,226,0,226,False,stop,44,26.86,362.6,0.123,8.545,2.56,2.56,100,49.1,92.7,5.61,0.03,0.02,5.3,12.5,0.0,8.6,,,,2.09,10.69,91.4,91.4,False,,,
+92337fc3-2-13,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,logic-01,medium,logic (syllogism),0,"All bloops are razzies, and all razzies are lazzies. Are all bloops definitely lazzies? Answer yes or no.",yes,Yes.,4,0,3,0,3,False,stop,57,38.67,259.1,0.221,0.308,2.56,2.56,100,58.0,92.2,5.52,0.0,0.02,5.0,5.0,0.0,8.38,,,,2.13,10.51,3.3,3.3,True,,,
+92337fc3-2-14,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,logic-02,hard,"logic (letter counting, known LLM failure case)",0,How many times does the letter 'r' appear in the word 'strawberry'?,3,The letter 'r' appears 3 times in the word 'strawberry'.,56,0,18,0,18,False,stop,43,28.5,353.7,0.123,0.759,2.56,2.56,100,48.4,92.8,5.62,0.071,0.02,5.0,5.0,0.0,8.91,,,,1.8,10.72,8.2,8.2,True,,,
+92337fc3-2-15,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,math-01,easy,arithmetic,1,What is 17 * 23? Reply with only the number.,391,391,3,0,2,0,2,False,stop,39,48.81,271.6,0.145,0.19,2.56,2.56,100,50.6,92.7,5.62,0.0,0.02,5.0,5.0,0.0,8.78,,,,1.96,10.74,2.1,2.1,True,,,
+92337fc3-2-16,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,fact-01,easy,factual recall,1,What is the capital of Australia? Reply with one word.,Canberra,Canberra.,9,0,4,0,4,False,stop,37,34.66,364.0,0.103,0.221,2.56,2.56,100,47.9,92.7,5.61,0.016,0.02,12.1,12.1,4.2,8.28,,,,1.47,9.75,2.2,2.2,True,,,
+92337fc3-2-17,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,reason-01,medium,time word problem,1,"If a train leaves at 3:15 PM and the trip takes 2 h 50 min, what time does it arrive? Reply like '6:05 PM'.",6:05 PM,"To find the arrival time, we need to add the travel time to the departure time.
+
+Departure time: 3:15 PM
+Travel time: 2 hours 50 minutes
+
+Adding the travel time to the departure time, we get:
+3:15 PM + 2 hours = 5:15 PM
+5:15 PM + 50 minutes = 6:05 PM
+
+So, the train arrives at 6:05 PM.",285,0,93,0,93,False,stop,60,26.92,272.7,0.221,3.678,2.56,2.56,100,55.1,92.7,5.61,0.0,0.02,5.1,12.5,0.0,8.68,,,,2.25,10.92,40.2,40.2,True,,,
+92337fc3-2-18,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,cs-01,easy,number systems,1,What is the binary representation of 13? Reply with only the bits.,1101,1101,4,0,3,0,3,False,stop,40,39.11,337.5,0.119,0.201,2.56,2.56,100,51.4,92.0,5.54,0.0,0.02,5.2,5.2,0.0,8.49,,,,2.19,10.68,2.2,2.2,True,,,
+92337fc3-2-19,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,trap-01,medium,numeric comparison (known LLM failure case),1,"Which is larger, 9.11 or 9.9? Reply with only the number.",9.9,9.11,4,0,4,0,4,False,stop,45,32.18,1060.6,0.046,0.179,2.56,2.56,100,53.1,92.7,5.62,0.029,0.02,12.6,12.6,4.7,8.31,,,,1.87,10.18,1.9,1.9,False,,,
+92337fc3-2-20,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,math-02,easy,order of operations,1,What is 144 / 12 + 7 * 3? Reply with only the number.,33,120,3,0,2,0,2,False,stop,45,48.13,370.7,0.122,0.167,2.56,2.56,100,53.1,92.7,5.62,0.0,0.02,5.0,5.0,0.0,8.31,,,,1.87,10.18,1.7,1.7,False,,,
+92337fc3-2-21,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,word-01,medium,word problem (rates),1,Pencils cost $0.75 for a pack of 3. How much do 14 pencils cost? Give the final answer in dollars.,$3.50,"To find the cost of 14 pencils, we need to first find the cost of one pencil and then multiply it by 14.
+
+The cost of a pack of 3 pencils is $0.75, so the cost of one pencil is:
+
+$0.75 ÷ 3 = $0.25 per pencil
+
+Now, we can multiply the cost of one pencil by 14 to find the total cost of 14 pencils:
+
+$0.25 per pencil × 14 = $3.50
+
+So, 14 pencils cost $3.50.",355,0,116,0,116,False,stop,55,26.48,248.8,0.222,4.606,2.56,2.56,100,35.4,92.7,5.62,0.0,0.02,5.4,11.1,0.0,8.64,,,,1.94,10.58,48.8,48.8,True,,,
+92337fc3-2-22,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,word-02,medium,word problem (algebra),1,Tom has twice as many apples as Sara. Together they have 27 apples. How many apples does Tom have?,18,"Let's say Sara has x apples. Since Tom has twice as many apples as Sara, Tom has 2x apples.
+
+We know that together, Tom and Sara have 27 apples. So, we can set up the equation:
+
+x + 2x = 27
+
+Combine like terms:
+
+3x = 27
+
+Divide both sides by 3:
+
+x = 9
+
+Since Tom has twice as many apples as Sara, Tom has 2x = 2(9) = 18 apples.
+
+Tom has 18 apples.",347,0,112,0,112,False,stop,48,27.35,1129.3,0.043,4.148,2.56,2.56,100,28.3,92.7,5.62,0.015,0.02,6.9,12.6,0.0,8.52,,,,1.98,10.51,43.6,43.6,True,,,
+92337fc3-2-23,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,word-03,hard,word problem (intuition trap),1,A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?,$0.05,"Let's call the cost of the ball ""x"".
+
+Since the bat costs $1.00 more than the ball, the cost of the bat is x + $1.00.
+
+The total cost of the bat and the ball is $1.10, so we can set up the equation:
+
+x + (x + $1.00) = $1.10
+
+Combine like terms:
+
+2x + $1.00 = $1.10
+
+Subtract $1.00 from both sides:
+
+2x = $0.10
+
+Divide both sides by 2:
+
+x = $0.05
+
+So, the ball costs $0.05.",372,0,137,0,137,False,stop,57,28.0,1346.2,0.043,4.954,2.56,2.56,100,21.4,92.7,5.62,0.011,0.02,5.1,12.6,0.0,8.81,,,,1.42,10.24,50.8,50.8,True,,,
+92337fc3-2-24,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,word-04,hard,word problem (intuition trap),1,"If 5 machines take 5 minutes to make 5 widgets, how many minutes would 100 machines take to make 100 widgets?",5,"If 5 machines take 5 minutes to make 5 widgets, that means each machine takes 5 minutes to make 1 widget. 
+
+So, if 100 machines work together, it will take each machine 5 minutes to make 1 widget. Since there are 100 machines, the total time it takes to make 100 widgets will still be 5 minutes.",295,0,77,0,77,False,stop,53,26.78,1353.7,0.04,2.931,2.56,2.56,100,37.9,92.7,5.61,0.065,0.02,10.4,12.2,2.5,8.36,,,,1.87,10.23,30.1,30.1,True,,,
+92337fc3-2-25,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,eq-01,easy,linear equation,1,Solve for x: 3x - 7 = 2x + 5.,x = 12,"To solve for x, we need to isolate x on one side of the equation.
+
+First, we can add 7 to both sides of the equation to get:
+
+3x - 7 + 7 = 2x + 5 + 7
+3x = 2x + 12
+
+Next, we can subtract 2x from both sides of the equation to get:
+
+3x - 2x = 2x + 12 - 2x
+x = 12
+
+So, the value of x is 12.",286,0,113,0,113,False,stop,44,27.81,1041.3,0.044,4.124,2.56,2.56,100,43.8,92.4,5.6,0.0,0.02,5.1,12.0,0.0,8.75,,,,1.99,10.74,44.4,44.4,True,,,
+92337fc3-2-26,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,eq-02,medium,system of equations,1,Solve the system of equations: x + y = 10 and x - y = 4. What are x and y?,"x = 7, y = 3","To solve the system of equations, we can use the method of substitution or elimination.
+
+Let's use the elimination method.
+
+First, notice that if we add the two equations together, the y terms will cancel out:
+
+(x + y) + (x - y) = 10 + 4
+2x = 14
+
+Now, divide both sides by 2:
+
+x = 7
+
+Now that we have found x, we can substitute it into one of the original equations to find y. Let's use the first equation:
+
+x + y = 10
+7 + y = 10
+
+Subtract 7 from both sides:
+
+y = 3
+
+Therefore, the solution to the system of equations is x = 7 and y = 3.",537,0,156,0,156,False,stop,52,27.86,414.2,0.127,5.734,2.56,2.56,100,33.3,92.7,5.62,0.016,0.02,5.1,12.5,0.0,8.87,,,,1.57,10.44,59.9,59.9,False,,,
+92337fc3-2-27,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,eq-03,medium,quadratic equation,1,What are the solutions of x^2 - 5x + 6 = 0?,x = 2 and x = 3,"To solve the quadratic equation x^2 - 5x + 6 = 0, we can use the factoring method or the quadratic formula. Let's use the factoring method.
+
+x^2 - 5x + 6 = 0
+
+We need to find two numbers whose product is 6 and whose sum is -5. These numbers are -2 and -3, because (-2) × (-3) = 6 and (-2) + (-3) = -5.
+
+So, we can factor the quadratic expression as:
+
+x^2 - 5x + 6 = (x - 2)(x - 3) = 0
+
+Now, we can set each factor equal to zero and solve for x:
+
+x - 2 = 0 --> x = 2
+
+x - 3 = 0 --> x = 3
+
+Therefore, the solutions of the equation x^2 - 5x + 6 = 0 are x = 2 and x = 3.",566,0,212,0,212,False,stop,44,27.12,366.4,0.121,7.947,2.56,2.56,100,38.5,92.9,5.67,0.062,0.02,5.3,10.9,0.0,8.71,,,,1.99,10.71,85.1,85.1,True,,,
+92337fc3-2-28,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,logic-01,medium,logic (syllogism),1,"All bloops are razzies, and all razzies are lazzies. Are all bloops definitely lazzies? Answer yes or no.",yes,No.,3,0,3,0,3,False,stop,57,37.64,1301.0,0.045,0.139,2.56,2.56,100,31.6,91.5,5.57,0.0,0.02,5.1,5.1,0.0,7.75,,,,2.04,9.79,1.4,1.4,False,,,
+92337fc3-2-29,m1-macbook,92337fc3,lite,llama3.2:3b,llama,3.2B,Q4_K_M,2.02,logic-02,hard,"logic (letter counting, known LLM failure case)",1,How many times does the letter 'r' appear in the word 'strawberry'?,3,"The letter ""r"" appears 3 times in the word ""strawberry"".",56,0,18,0,18,False,stop,43,29.56,1155.3,0.04,0.656,2.56,2.56,100,26.9,92.2,5.67,0.0,0.02,12.6,12.6,4.7,8.48,,,,1.57,10.05,6.6,6.6,True,,,
+92337fc3-3-0,m1-macbook,92337fc3,lite,qwen3:4b,qwen3,4.0B,Q4_K_M,2.5,math-01,easy,arithmetic,0,What is 17 * 23? Reply with only the number.,391,391,3,2987,1219,1218,1,False,stop,26,17.76,155.3,0.17,68.801,3.18,3.18,100,48.8,98.0,7.41,1.347,0.02,12.6,124.9,4.7,7.73,,,,3.06,11.38,784.0,784.0,True,,,
+92337fc3-3-1,m1-macbook,92337fc3,lite,qwen3:4b,qwen3,4.0B,Q4_K_M,2.5,fact-01,easy,factual recall,0,What is the capital of Australia? Reply with one word.,Canberra,Canberra,8,846,183,181,2,False,stop,22,16.14,51.7,0.694,12.636,3.18,3.18,100,69.6,98.0,7.42,0.361,0.01,22.1,250.0,14.2,6.34,,,,5.42,12.37,162.4,162.4,True,,,
+92337fc3-3-2,m1-macbook,92337fc3,lite,qwen3:4b,qwen3,4.0B,Q4_K_M,2.5,reason-01,medium,time word problem,0,"If a train leaves at 3:15 PM and the trip takes 2 h 50 min, what time does it arrive? Reply like '6:05 PM'.",6:05 PM,6:05 PM,7,1394,582,579,3,False,stop,48,16.39,129.6,0.53,36.473,3.18,3.18,100,63.5,98.0,7.44,0.145,0.01,23.2,130.7,15.3,7.04,,,,4.95,12.56,465.6,465.6,True,,,

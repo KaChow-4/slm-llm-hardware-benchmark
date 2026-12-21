@@ -1,0 +1,192 @@
+{
+  "dataset": "ELE548 LLM/SLM local inference benchmark",
+  "run_id": "d406ced3",
+  "collected_at_utc": "2026-10-27T18:38:43+00:00",
+  "collector": {
+    "script": "ollama_bench.py",
+    "project": "ELE548, University of Rhode Island"
+  },
+  "hardware": {
+    "computer": "rtx3050ti-laptop",
+    "collected_at": "2026-10-27T13:47:13",
+    "os": "Microsoft Windows 11 Pro",
+    "cpu": "AMD Ryzen 7 5800H with Radeon Graphics",
+    "cpu_cores": 8,
+    "cpu_threads": 16,
+    "ram_gb": 15.4,
+    "gpus": [
+      "AMD Radeon(TM) Graphics",
+      "NVIDIA GeForce RTX 3050 Ti Laptop GPU"
+    ],
+    "nvidia_smi": "NVIDIA GeForce RTX 3050 Ti Laptop GPU, 4096 MiB, 581.57, 8.6",
+    "ollama": "Warning: could not connect to a running Ollama instance\r\nWarning: client version is 0.40.11",
+    "source_file": "hardware_rtx3050ti-laptop.json"
+  },
+  "software": {
+    "ollama_server_version": "0.40.11",
+    "python": "3.12.10",
+    "os": "Windows-11-10.0.26200-SP0"
+  },
+  "models": [
+    {
+      "model": "qwen3:0.6b",
+      "digest": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+      "download_size_gb": 0.52,
+      "family": "qwen3",
+      "parameter_size": "751.63M",
+      "quantization": "Q4_K_M",
+      "format": "gguf",
+      "context_length": 40960,
+      "license_first_line": "Apache License",
+      "origin": {
+        "developer": "Qwen Team, Alibaba Cloud",
+        "release": "2025-04 (Qwen3 release)",
+        "license": "Apache-2.0",
+        "weights_type": "open-weight",
+        "upstream_source": "https://huggingface.co/Qwen",
+        "ollama_library_page": "https://ollama.com/library/qwen3",
+        "notes": "Dense decoder-only transformer; hybrid thinking/non-thinking modes. Ollama distributes GGUF builds quantized by default (see quantization field)."
+      }
+    },
+    {
+      "model": "qwen3:1.7b",
+      "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+      "download_size_gb": 1.36,
+      "family": "qwen3",
+      "parameter_size": "2.0B",
+      "quantization": "Q4_K_M",
+      "format": "gguf",
+      "context_length": 40960,
+      "license_first_line": "Apache License",
+      "origin": {
+        "developer": "Qwen Team, Alibaba Cloud",
+        "release": "2025-04 (Qwen3 release)",
+        "license": "Apache-2.0",
+        "weights_type": "open-weight",
+        "upstream_source": "https://huggingface.co/Qwen",
+        "ollama_library_page": "https://ollama.com/library/qwen3",
+        "notes": "Dense decoder-only transformer; hybrid thinking/non-thinking modes. Ollama distributes GGUF builds quantized by default (see quantization field)."
+      }
+    },
+    {
+      "model": "qwen3:4b",
+      "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+      "download_size_gb": 2.5,
+      "family": "qwen3",
+      "parameter_size": "4.0B",
+      "quantization": "Q4_K_M",
+      "format": "gguf",
+      "context_length": 262144,
+      "license_first_line": "Apache License",
+      "origin": {
+        "developer": "Qwen Team, Alibaba Cloud",
+        "release": "2025-04 (Qwen3 release)",
+        "license": "Apache-2.0",
+        "weights_type": "open-weight",
+        "upstream_source": "https://huggingface.co/Qwen",
+        "ollama_library_page": "https://ollama.com/library/qwen3",
+        "notes": "Dense decoder-only transformer; hybrid thinking/non-thinking modes. Ollama distributes GGUF builds quantized by default (see quantization field)."
+      }
+    },
+    {
+      "model": "qwen3:8b",
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "download_size_gb": 5.23,
+      "family": "qwen3",
+      "parameter_size": "8.2B",
+      "quantization": "Q4_K_M",
+      "format": "gguf",
+      "context_length": 40960,
+      "license_first_line": "Apache License",
+      "origin": {
+        "developer": "Qwen Team, Alibaba Cloud",
+        "release": "2025-04 (Qwen3 release)",
+        "license": "Apache-2.0",
+        "weights_type": "open-weight",
+        "upstream_source": "https://huggingface.co/Qwen",
+        "ollama_library_page": "https://ollama.com/library/qwen3",
+        "notes": "Dense decoder-only transformer; hybrid thinking/non-thinking modes. Ollama distributes GGUF builds quantized by default (see quantization field)."
+      }
+    }
+  ],
+  "prompts": {
+    "source": "Hand-written by the ELE548 project team (custom smoke-test set, v1).",
+    "runs_per_task": 3,
+    "scoring": "case-insensitive substring match vs. expected, first run only",
+    "items": [
+      {
+        "id": "math-01",
+        "category": "arithmetic",
+        "prompt": "What is 17 * 23? Reply with only the number.",
+        "expected": "391"
+      },
+      {
+        "id": "fact-01",
+        "category": "factual recall",
+        "prompt": "What is the capital of Australia? Reply with one word.",
+        "expected": "Canberra"
+      },
+      {
+        "id": "reason-01",
+        "category": "multi-step reasoning",
+        "prompt": "If a train leaves at 3:15 PM and the trip takes 2 h 50 min, what time does it arrive? Reply like '6:05 PM'.",
+        "expected": "6:05"
+      },
+      {
+        "id": "cs-01",
+        "category": "computer engineering",
+        "prompt": "What is the binary representation of 13? Reply with only the bits.",
+        "expected": "1101"
+      },
+      {
+        "id": "trap-01",
+        "category": "numeric comparison (known LLM failure case)",
+        "prompt": "Which is larger, 9.11 or 9.9? Reply with only the number.",
+        "expected": "9.9"
+      }
+    ]
+  },
+  "generation_settings": {
+    "options": {
+      "temperature": 0,
+      "num_predict": 256,
+      "seed": 42
+    },
+    "think": false,
+    "warmup": true
+  },
+  "summary": [
+    {
+      "model": "qwen3:0.6b",
+      "avg_tok_s": 48.15129738324185,
+      "median_ttft_s": 0.0399688,
+      "correct": 5,
+      "total": 5,
+      "gpu_pct": 100
+    },
+    {
+      "model": "qwen3:1.7b",
+      "avg_tok_s": 37.409387751049145,
+      "median_ttft_s": 0.0721032,
+      "correct": 5,
+      "total": 5,
+      "gpu_pct": 100
+    },
+    {
+      "model": "qwen3:4b",
+      "avg_tok_s": 24.84660586877588,
+      "median_ttft_s": 0.0974794,
+      "correct": 4,
+      "total": 5,
+      "gpu_pct": 66
+    },
+    {
+      "model": "qwen3:8b",
+      "avg_tok_s": 10.443790893624259,
+      "median_ttft_s": 0.3181674,
+      "correct": 5,
+      "total": 5,
+      "gpu_pct": 39
+    }
+  ]
+}

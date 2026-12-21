@@ -1,0 +1,3 @@
+{"row_id": "d429afe4-0-0", "model": "gpt-oss:120b", "task_id": "math-01", "run": 0, "thinking": "We just need compute 17*23 = 391? Let's calculate: 20*17=340, plus 3*17=51 => 391. So answer \"391\"."}
+{"row_id": "d429afe4-0-1", "model": "gpt-oss:120b", "task_id": "fact-01", "run": 0, "thinking": "The user asks: \"What is the capital of Australia? Reply with one word.\"\n\nWe should answer with \"Canberra\". That's one word."}
+{"row_id": "d429afe4-0-2", "model": "gpt-oss:120b", "task_id": "reason-01", "run": 0, "thinking": "We just add 2h50m to 3:15 PM. 3:15 + 2:00 = 5:15 PM, +50 min = 6:05 PM. So answer: '6:05 PM'."}

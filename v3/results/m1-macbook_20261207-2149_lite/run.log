@@ -1,0 +1,159 @@
+Output folder: v3/results/m1-macbook_20261207-2149_lite
+
+Not installed: gemma3:4b (~3.3 GB download, 72 GB free on disk)
+Download them now? [y/N] 
+macOS power needs sudo for powermetrics (you'll be asked for your password once).
+
+Measuring idle baseline (10 s, don't use the computer)...
+  idle: CPU 8.3%, RAM 82.9%, stutter p99 7.9 ms, GPU 0.03 W
+
+Calibrating time estimate...
+  probe qwen3:0.6b: 109.27 tok/s (runs [108.92, 109.27]), 100% on GPU
+  probe qwen3:1.7b: 45.77 tok/s (runs [45.51, 45.77]), 100% on GPU
+
+Estimated time, preset 'lite' (15 prompts x 2 runs, budget 75 min):
+  model             weights  on GPU   tok/s  minutes  note
+  qwen3:0.6b          0.5GB    100%   109.3      4.1  
+  qwen3:1.7b          1.4GB    100%    45.8      9.2  
+  llama3.2:3b         2.0GB    100%    31.7      2.9  
+  qwen3:4b            2.5GB    100%    25.6     16.2  
+  gemma3:4b           3.3GB    100%    19.5      4.5  
+  qwen3:8b            5.2GB    100%    12.4     32.9  
+  sweeps                                         6.0
+  TOTAL ~ 76 min. Rough: real runs usually land within ~0.5-2x.
+
+=== qwen3:0.6b === 751.63M params, Q4_K_M, 0.52 GB, est. 4 min
+  loaded in 0.83 s: 0.83 GB in memory, 100% on GPU
+  r0 math-01   ok   506 tok  100.87 tok/s | '391'
+  r0 fact-01   ok    74 tok  111.01 tok/s | 'Canberra'
+  r0 reason-01 ok   466 tok  104.89 tok/s | '6:05 PM.'
+  r0 cs-01     ok   477 tok  105.82 tok/s | '1101'
+  r0 trap-01   ok   357 tok  106.94 tok/s | '9.9'
+  r0 math-02   ok   405 tok  106.51 tok/s | '33'
+  r0 word-01   ??  1044 tok   98.68 tok/s | 'To determine the total cost of 14 pencils, we star'
+  r0 word-02   ok   732 tok  100.09 tok/s | "To determine how many apples Tom has, let's break "
+  r0 word-03   ok   980 tok   99.74 tok/s | "To solve the problem, let's first define the cost "
+  r0 word-04   ??  2048 tok   91.02 tok/s | ''
+  r0 eq-01     ok   984 tok  100.77 tok/s | 'To solve the equation:\n\n$$\n3x - 7 = 2x + 5\n$$\n\nwe '
+  r0 eq-02     ??   739 tok  100.61 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r0 eq-03     ??  1037 tok    99.3 tok/s | 'To solve the quadratic equation $ x^2 - 5x + 6 = 0'
+  r0 logic-01  ok   450 tok  104.51 tok/s | 'Yes, all bloops are definitely lazzies. Since all '
+  r0 logic-02  ??   366 tok  105.91 tok/s | 'The word "strawberry" contains the letter \'r\' four'
+  r1 math-01   ok  1749 tok   92.75 tok/s | '391'
+  r1 fact-01   ok    87 tok  108.51 tok/s | 'Canberra'
+  r1 reason-01 ??  2048 tok   89.73 tok/s | ''
+  r1 cs-01     ok   327 tok  104.91 tok/s | '1101'
+  r1 trap-01   ok   352 tok  106.35 tok/s | '9.9'
+  r1 math-02   ok   384 tok  105.68 tok/s | '33'
+  r1 word-01   ??  2048 tok   89.48 tok/s | 'To determine the cost of 14 pencils when each pack'
+  r1 word-02   ok   728 tok  101.76 tok/s | 'To determine how many apples Tom has, we start by '
+  r1 word-03   ok  1665 tok    94.0 tok/s | "To solve the problem, let's define:\n\n- $ B $: the "
+  r1 word-04   ??  2048 tok   91.64 tok/s | ''
+  r1 eq-01     ok   688 tok  102.04 tok/s | 'To solve the equation $3x - 7 = 2x + 5$, follow th'
+  r1 eq-02     ??   903 tok   99.11 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r1 eq-03     ok  1121 tok   99.08 tok/s | 'To solve the quadratic equation $ x^2 - 5x + 6 = 0'
+  r1 logic-01  ok   333 tok  106.91 tok/s | 'Yes. All bloops are razzies (given), and all razzi'
+  r1 logic-02  ??   298 tok  106.73 tok/s | 'The word "strawberry" consists of the letters S, T'
+  verdict: SLUGGISH (RAM 89%)
+  ~512-token prompt: prefill 1451.1 tok/s, TTFT 0.379 s
+  ~2048-token prompt: prefill 1272.6 tok/s, TTFT 1.643 s
+
+=== qwen3:1.7b === 2.0B params, Q4_K_M, 1.36 GB, est. 10 min
+  loaded in 1.35 s: 1.45 GB in memory, 100% on GPU
+  r0 math-01   ok   750 tok    44.7 tok/s | '391'
+  r0 fact-01   ok   103 tok   46.47 tok/s | 'Canberra'
+  r0 reason-01 ??  2048 tok   42.06 tok/s | ''
+  r0 cs-01     ok   926 tok    44.2 tok/s | '1101'
+  r0 trap-01   ok   347 tok   44.74 tok/s | '9.9'
+  r0 math-02   ok   767 tok   43.22 tok/s | 'To evaluate the expression:\n\n$$\n\\frac{144}{12} + 7'
+  r0 word-01   ok  1874 tok   40.47 tok/s | 'To determine how much 14 pencils cost when a pack '
+  r0 word-02   ok   912 tok   42.87 tok/s | 'To solve the problem, we start by defining the var'
+  r0 word-03   ok  1796 tok   40.84 tok/s | "To solve the problem, let's carefully analyze the "
+  r0 word-04   ??  2048 tok   36.39 tok/s | ''
+  r0 eq-01     ok  1498 tok   40.36 tok/s | 'To solve the equation:\n\n$$\n3x - 7 = 2x + 5\n$$\n\n---'
+  r0 eq-02     ??  1361 tok    42.5 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r0 eq-03     ??  1686 tok   42.93 tok/s | 'To solve the quadratic equation:\n\n$$\nx^2 - 5x + 6 '
+  r0 logic-01  ok   425 tok   45.07 tok/s | 'Yes. \n\n**Explanation:**  \nThe statements "All bloo'
+  r0 logic-02  ok   919 tok   43.89 tok/s | "To determine how many times the letter **'r'** app"
+  r1 math-01   ok   796 tok   44.47 tok/s | '391'
+  r1 fact-01   ok   108 tok   40.46 tok/s | 'Canberra'
+  r1 reason-01 ok   628 tok    42.4 tok/s | 'To determine the arrival time of the train, we sta'
+  r1 cs-01     ok  1216 tok   43.14 tok/s | 'The binary representation of the decimal number 13'
+  r1 trap-01   ok   535 tok   45.26 tok/s | '9.9'
+  r1 math-02   ok   315 tok   44.02 tok/s | '33'
+  r1 word-01   ??  2048 tok   42.04 tok/s | ''
+  r1 word-02   ok   770 tok   44.43 tok/s | 'To determine how many apples Tom has, we start by '
+  r1 word-03   ok  1215 tok   43.42 tok/s | 'To solve the problem:\n\n> "A bat and a ball cost $1'
+  r1 word-04   ??  2048 tok   41.98 tok/s | ''
+  r1 eq-01     ok  1150 tok   43.53 tok/s | 'To solve the equation:\n\n$$\n3x - 7 = 2x + 5\n$$\n\n---'
+  r1 eq-02     ok   891 tok   44.26 tok/s | 'To solve the system of equations:\n\n$$\n\\begin{cases'
+  r1 eq-03     ??  1672 tok   43.07 tok/s | 'To solve the quadratic equation:\n\n$$\nx^2 - 5x + 6 '
+  r1 logic-01  ok   383 tok   43.82 tok/s | 'Yes.\n\n**Explanation:**  \nThe premises state:  \n1. '
+  r1 logic-02  ok   963 tok   43.82 tok/s | "To determine how many times the letter **'r'** app"
+  verdict: SLUGGISH (RAM 91%; swap +0.47 GB)
+  ~512-token prompt: prefill 511.5 tok/s, TTFT 1.074 s
+  ~2048-token prompt: prefill 527.0 tok/s, TTFT 3.968 s
+
+=== llama3.2:3b === 3.2B params, Q4_K_M, 2.02 GB, est. 4 min
+  loaded in 2.37 s: 2.56 GB in memory, 100% on GPU
+  r0 math-01   ok     2 tok   47.84 tok/s | '391'
+  r0 fact-01   ok     4 tok   35.32 tok/s | 'Canberra.'
+  r0 reason-01 ??   111 tok   27.41 tok/s | 'To find the arrival time, we need to add the trave'
+  r0 cs-01     ok     3 tok   40.07 tok/s | '1101'
+  r0 trap-01   ??     4 tok   36.03 tok/s | '9.11'
+  r0 math-02   ??     2 tok   51.43 tok/s | '120'
+  r0 word-01   ok   106 tok   28.22 tok/s | 'To find the cost of 14 pencils, first, we need to '
+  r0 word-02   ok   115 tok   27.68 tok/s | "Let's say Sara has x apples. Since Tom has twice a"
+  r0 word-03   ok   141 tok   27.85 tok/s | 'Let\'s call the cost of the ball "x".\n\nSince the ba'
+  r0 word-04   ok    82 tok   28.01 tok/s | 'To solve this problem, we can set up a ratio. If 5'
+  r0 eq-01     ok   124 tok   25.68 tok/s | 'To solve for x, we need to isolate x on one side o'
+  r0 eq-02     ??   178 tok   26.54 tok/s | 'To solve the system of equations, we can use the m'
+  r0 eq-03     ??   226 tok   26.86 tok/s | 'To find the solutions of the quadratic equation x^'
+  r0 logic-01  ok     3 tok   38.67 tok/s | 'Yes.'
+  r0 logic-02  ok    18 tok    28.5 tok/s | "The letter 'r' appears 3 times in the word 'strawb"
+  r1 math-01   ok     2 tok   48.81 tok/s | '391'
+  r1 fact-01   ok     4 tok   34.66 tok/s | 'Canberra.'
+  r1 reason-01 ok    93 tok   26.92 tok/s | 'To find the arrival time, we need to add the trave'
+  r1 cs-01     ok     3 tok   39.11 tok/s | '1101'
+  r1 trap-01   ??     4 tok   32.18 tok/s | '9.11'
+  r1 math-02   ??     2 tok   48.13 tok/s | '120'
+  r1 word-01   ok   116 tok   26.48 tok/s | 'To find the cost of 14 pencils, we need to first f'
+  r1 word-02   ok   112 tok   27.35 tok/s | "Let's say Sara has x apples. Since Tom has twice a"
+  r1 word-03   ok   137 tok    28.0 tok/s | 'Let\'s call the cost of the ball "x".\n\nSince the ba'
+  r1 word-04   ok    77 tok   26.78 tok/s | 'If 5 machines take 5 minutes to make 5 widgets, th'
+  r1 eq-01     ok   113 tok   27.81 tok/s | 'To solve for x, we need to isolate x on one side o'
+  r1 eq-02     ??   156 tok   27.86 tok/s | 'To solve the system of equations, we can use the m'
+  r1 eq-03     ok   212 tok   27.12 tok/s | 'To solve the quadratic equation x^2 - 5x + 6 = 0, '
+  r1 logic-01  ??     3 tok   37.64 tok/s | 'No.'
+  r1 logic-02  ok    18 tok   29.56 tok/s | 'The letter "r" appears 3 times in the word "strawb'
+  verdict: SLUGGISH (RAM 93%)
+  ~512-token prompt: prefill 288.9 tok/s, TTFT 1.895 s
+  ~2048-token prompt: prefill 273.5 tok/s, TTFT 7.631 s
+
+=== qwen3:4b === 4.0B params, Q4_K_M, 2.5 GB, est. 18 min
+  loaded in 2.35 s: 3.18 GB in memory, 100% on GPU
+  r0 math-01   ok  1219 tok   17.76 tok/s | '391'
+  r0 fact-01   ok   183 tok   16.14 tok/s | 'Canberra'
+  r0 reason-01 ok   582 tok   16.39 tok/s | '6:05 PM'
+  clearly unusable after 3 answers (RAM 98%; swap +1.35 GB) - stopping this model
+  verdict: UNUSABLE (RAM 98%; swap +1.35 GB)
+
+=== gemma3:4b: skipped - at/above this machine's limit (2.5 GB model failed or was unusable)
+
+=== qwen3:8b: skipped - at/above this machine's limit (2.5 GB model failed or was unusable)
+
+=== GPU offload sweep on qwen3:4b (36 layers) ===
+  num_gpu=  0:   0% on GPU, 3.26 tok/s, stutter p99 11.1 ms
+  num_gpu= 18:  48% on GPU, 17.67 tok/s, stutter p99 8.1 ms
+  num_gpu= 36:  86% on GPU, 21.73 tok/s, stutter p99 7.4 ms
+
+================ SUMMARY ================
+  qwen3:0.6b       sluggish  RAM 89%
+  qwen3:1.7b       sluggish  RAM 91%; swap +0.47 GB
+  llama3.2:3b      sluggish  RAM 93%
+  qwen3:4b         unusable  RAM 98%; swap +1.35 GB
+  gemma3:4b        skipped   at/above this machine's limit (2.5 GB model failed or was unusable)
+  qwen3:8b         skipped   at/above this machine's limit (2.5 GB model failed or was unusable)
+  Biggest usable model on m1-macbook: None
+  Total time 23.0 min. Results in v3/results/m1-macbook_20261207-2149_lite
+  Next: commit and push that folder to the repo (v3/README.md step 5); Claude grades responses.csv.

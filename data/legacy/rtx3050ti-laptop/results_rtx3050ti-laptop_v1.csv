@@ -1,0 +1,100 @@
+computer,run_id,model,digest,parameter_size,quantization,model_size_gb,gpu_pct,task_id,category,run,tokens_out,gen_tokens_per_s,ttft_s,total_s,correct,response
+rtx3050ti-laptop,d406ced3,qwen3:0.6b,7df6b6e09427,751.63M,Q4_K_M,0.93,100,math-01,arithmetic,0,12,39.21,0.103,0.417,TRUE,17 * 23 = 391
+rtx3050ti-laptop,d406ced3,qwen3:0.6b,7df6b6e09427,751.63M,Q4_K_M,0.93,100,math-01,arithmetic,1,12,49.56,0.03,0.275,TRUE,17 * 23 = 391
+rtx3050ti-laptop,d406ced3,qwen3:0.6b,7df6b6e09427,751.63M,Q4_K_M,0.93,100,math-01,arithmetic,2,12,59.67,0.039,0.243,TRUE,17 * 23 = 391
+rtx3050ti-laptop,d406ced3,qwen3:0.6b,7df6b6e09427,751.63M,Q4_K_M,0.93,100,fact-01,factual recall,0,10,49.58,0.046,0.256,TRUE,Australia's capital is **Canberra**.
+rtx3050ti-laptop,d406ced3,qwen3:0.6b,7df6b6e09427,751.63M,Q4_K_M,0.93,100,fact-01,factual recall,1,10,57.72,0.04,0.216,TRUE,Australia's capital is **Canberra**.
+rtx3050ti-laptop,d406ced3,qwen3:0.6b,7df6b6e09427,751.63M,Q4_K_M,0.93,100,fact-01,factual recall,2,10,37.53,0.039,0.308,TRUE,Australia's capital is **Canberra**.
+rtx3050ti-laptop,d406ced3,qwen3:0.6b,7df6b6e09427,751.63M,Q4_K_M,0.93,100,reason-01,multi-step reasoning,0,7,39.71,0.088,0.27,TRUE,6:05 PM
+rtx3050ti-laptop,d406ced3,qwen3:0.6b,7df6b6e09427,751.63M,Q4_K_M,0.93,100,reason-01,multi-step reasoning,1,7,47.24,0.064,0.215,TRUE,6:05 PM
+rtx3050ti-laptop,d406ced3,qwen3:0.6b,7df6b6e09427,751.63M,Q4_K_M,0.93,100,reason-01,multi-step reasoning,2,7,37.44,0.039,0.229,TRUE,6:05 PM
+rtx3050ti-laptop,d406ced3,qwen3:0.6b,7df6b6e09427,751.63M,Q4_K_M,0.93,100,cs-01,computer engineering,0,12,84.72,0.103,0.255,TRUE,13 in binary is 1101.
+rtx3050ti-laptop,d406ced3,qwen3:0.6b,7df6b6e09427,751.63M,Q4_K_M,0.93,100,cs-01,computer engineering,1,15,57.17,0.03,0.295,TRUE,The binary representation of 13 is `1101`.
+rtx3050ti-laptop,d406ced3,qwen3:0.6b,7df6b6e09427,751.63M,Q4_K_M,0.93,100,cs-01,computer engineering,2,15,49.24,0.04,0.347,TRUE,The binary representation of 13 is `1101`.
+rtx3050ti-laptop,d406ced3,qwen3:0.6b,7df6b6e09427,751.63M,Q4_K_M,0.93,100,trap-01,numeric comparison (known LLM failure case),0,7,51.14,0.061,0.204,TRUE,9.9 is larger.
+rtx3050ti-laptop,d406ced3,qwen3:0.6b,7df6b6e09427,751.63M,Q4_K_M,0.93,100,trap-01,numeric comparison (known LLM failure case),1,7,37.02,0.039,0.231,TRUE,9.9 is larger.
+rtx3050ti-laptop,d406ced3,qwen3:0.6b,7df6b6e09427,751.63M,Q4_K_M,0.93,100,trap-01,numeric comparison (known LLM failure case),2,7,25.31,0.063,0.342,TRUE,9.9 is larger.
+rtx3050ti-laptop,d406ced3,qwen3:1.7b,8f68893c685c,2.0B,Q4_K_M,1.71,100,math-01,arithmetic,0,4,22,0.122,0.309,TRUE,391
+rtx3050ti-laptop,d406ced3,qwen3:1.7b,8f68893c685c,2.0B,Q4_K_M,1.71,100,math-01,arithmetic,1,4,34.36,0.051,0.17,TRUE,391
+rtx3050ti-laptop,d406ced3,qwen3:1.7b,8f68893c685c,2.0B,Q4_K_M,1.71,100,math-01,arithmetic,2,4,20.89,0.072,0.266,TRUE,391
+rtx3050ti-laptop,d406ced3,qwen3:1.7b,8f68893c685c,2.0B,Q4_K_M,1.71,100,fact-01,factual recall,0,3,22.71,0.113,0.251,TRUE,Canberra
+rtx3050ti-laptop,d406ced3,qwen3:1.7b,8f68893c685c,2.0B,Q4_K_M,1.71,100,fact-01,factual recall,1,3,40.39,0.138,0.215,TRUE,Canberra
+rtx3050ti-laptop,d406ced3,qwen3:1.7b,8f68893c685c,2.0B,Q4_K_M,1.71,100,fact-01,factual recall,2,3,23.69,0.074,0.203,TRUE,Canberra
+rtx3050ti-laptop,d406ced3,qwen3:1.7b,8f68893c685c,2.0B,Q4_K_M,1.71,100,reason-01,multi-step reasoning,0,81,77.83,0.229,1.277,TRUE,"The train leaves at 3:15 PM and takes 2 hours and 50 minutes.  
+
+Adding 2 hours:  
+3:15 PM + 2 hours = 5:15 PM  
+
+Adding"
+rtx3050ti-laptop,d406ced3,qwen3:1.7b,8f68893c685c,2.0B,Q4_K_M,1.71,100,reason-01,multi-step reasoning,1,81,72.17,0.05,1.182,TRUE,"The train leaves at 3:15 PM and takes 2 hours and 50 minutes.  
+
+Adding 2 hours:  
+3:15 PM + 2 hours = 5:15 PM  
+
+Adding"
+rtx3050ti-laptop,d406ced3,qwen3:1.7b,8f68893c685c,2.0B,Q4_K_M,1.71,100,reason-01,multi-step reasoning,2,81,70.16,0.05,1.208,TRUE,"The train leaves at 3:15 PM and takes 2 hours and 50 minutes.  
+
+Adding 2 hours:  
+3:15 PM + 2 hours = 5:15 PM  
+
+Adding"
+rtx3050ti-laptop,d406ced3,qwen3:1.7b,8f68893c685c,2.0B,Q4_K_M,1.71,100,cs-01,computer engineering,0,5,43.96,0.09,0.206,TRUE,1101
+rtx3050ti-laptop,d406ced3,qwen3:1.7b,8f68893c685c,2.0B,Q4_K_M,1.71,100,cs-01,computer engineering,1,5,20.48,0.071,0.317,TRUE,1101
+rtx3050ti-laptop,d406ced3,qwen3:1.7b,8f68893c685c,2.0B,Q4_K_M,1.71,100,cs-01,computer engineering,2,5,34.9,0.052,0.198,TRUE,1101
+rtx3050ti-laptop,d406ced3,qwen3:1.7b,8f68893c685c,2.0B,Q4_K_M,1.71,100,trap-01,numeric comparison (known LLM failure case),0,4,21.33,0.148,0.341,TRUE,9.9
+rtx3050ti-laptop,d406ced3,qwen3:1.7b,8f68893c685c,2.0B,Q4_K_M,1.71,100,trap-01,numeric comparison (known LLM failure case),1,4,34.97,0.051,0.168,TRUE,9.9
+rtx3050ti-laptop,d406ced3,qwen3:1.7b,8f68893c685c,2.0B,Q4_K_M,1.71,100,trap-01,numeric comparison (known LLM failure case),2,4,21.32,0.072,0.262,TRUE,9.9
+rtx3050ti-laptop,d406ced3,qwen3:4b,359d7dd4bcda,4.0B,Q4_K_M,3.53,66,math-01,arithmetic,0,256,25.12,0.272,10.482,TRUE,"First, the user asked: ""What is 17 * 23? Reply with only the number.""
+
+I need to calculate 17 multiplied by 23. Then, I "
+rtx3050ti-laptop,d406ced3,qwen3:4b,359d7dd4bcda,4.0B,Q4_K_M,3.53,66,math-01,arithmetic,1,256,24.69,0.161,10.546,TRUE,"First, the user asked: ""What is 17 * 23? Reply with only the number.""
+
+I need to calculate 17 multiplied by 23. Then, I "
+rtx3050ti-laptop,d406ced3,qwen3:4b,359d7dd4bcda,4.0B,Q4_K_M,3.53,66,math-01,arithmetic,2,256,24.87,0.093,10.39,TRUE,"First, the user asked: ""What is 17 * 23? Reply with only the number.""
+
+I need to calculate 17 multiplied by 23. Then, I "
+rtx3050ti-laptop,d406ced3,qwen3:4b,359d7dd4bcda,4.0B,Q4_K_M,3.53,66,fact-01,factual recall,0,159,24.86,0.219,6.618,TRUE,"Hmm, the user is asking for the capital of Australia and wants a one-word reply. 
+
+This seems straightforward - I know t"
+rtx3050ti-laptop,d406ced3,qwen3:4b,359d7dd4bcda,4.0B,Q4_K_M,3.53,66,fact-01,factual recall,1,134,25.07,0.096,5.454,TRUE,"Hmm, the user is asking for the capital of Australia and wants a one-word reply. 
+
+This seems straightforward - I know t"
+rtx3050ti-laptop,d406ced3,qwen3:4b,359d7dd4bcda,4.0B,Q4_K_M,3.53,66,fact-01,factual recall,2,134,24.87,0.088,5.486,TRUE,"Hmm, the user is asking for the capital of Australia and wants a one-word reply. 
+
+This seems straightforward - I know t"
+rtx3050ti-laptop,d406ced3,qwen3:4b,359d7dd4bcda,4.0B,Q4_K_M,3.53,66,reason-01,multi-step reasoning,0,256,25.13,0.278,10.466,FALSE,"Okay, let's see. The problem is: A train leaves at 3:15 PM and the trip takes 2 hours and 50 minutes. What time does it "
+rtx3050ti-laptop,d406ced3,qwen3:4b,359d7dd4bcda,4.0B,Q4_K_M,3.53,66,reason-01,multi-step reasoning,1,256,24.62,0.097,10.515,TRUE,"Okay, let's see. The problem is: A train leaves at 3:15 PM and the trip takes 2 hours and 50 minutes. What time does it "
+rtx3050ti-laptop,d406ced3,qwen3:4b,359d7dd4bcda,4.0B,Q4_K_M,3.53,66,reason-01,multi-step reasoning,2,256,24.88,0.097,10.408,TRUE,"Okay, let's see. The problem is: A train leaves at 3:15 PM and the trip takes 2 hours and 50 minutes. What time does it "
+rtx3050ti-laptop,d406ced3,qwen3:4b,359d7dd4bcda,4.0B,Q4_K_M,3.53,66,cs-01,computer engineering,0,256,24.86,0.235,10.534,TRUE,"We are to find the binary representation of 13.
+ Steps:
+ 1. We know that 13 in decimal can be converted to binary by rep"
+rtx3050ti-laptop,d406ced3,qwen3:4b,359d7dd4bcda,4.0B,Q4_K_M,3.53,66,cs-01,computer engineering,1,256,24.74,0.092,10.458,TRUE,"We are to find the binary representation of the decimal number 13.
+ Steps:
+ 1. We divide the number by 2 and record the "
+rtx3050ti-laptop,d406ced3,qwen3:4b,359d7dd4bcda,4.0B,Q4_K_M,3.53,66,cs-01,computer engineering,2,256,24.76,0.097,10.458,TRUE,"We are to find the binary representation of the decimal number 13.
+ Steps:
+ 1. We divide the number by 2 and record the "
+rtx3050ti-laptop,d406ced3,qwen3:4b,359d7dd4bcda,4.0B,Q4_K_M,3.53,66,trap-01,numeric comparison (known LLM failure case),0,256,24.81,0.252,10.574,TRUE,"First, the question is: ""Which is larger, 9.11 or 9.9? Reply with only the number.""
+
+I need to compare 9.11 and 9.9. Bot"
+rtx3050ti-laptop,d406ced3,qwen3:4b,359d7dd4bcda,4.0B,Q4_K_M,3.53,66,trap-01,numeric comparison (known LLM failure case),1,256,24.7,0.092,10.477,TRUE,"First, the question is: ""Which is larger, 9.11 or 9.9? Reply with only the number.""
+
+I need to compare 9.11 and 9.9. Bot"
+rtx3050ti-laptop,d406ced3,qwen3:4b,359d7dd4bcda,4.0B,Q4_K_M,3.53,66,trap-01,numeric comparison (known LLM failure case),2,256,24.72,0.1,10.461,TRUE,"First, the question is: ""Which is larger, 9.11 or 9.9? Reply with only the number.""
+
+I need to compare 9.11 and 9.9. Bot"
+rtx3050ti-laptop,d406ced3,qwen3:8b,500a1f067a9f,8.2B,Q4_K_M,5.99,39,math-01,arithmetic,0,4,13.7,0.664,0.962,TRUE,391
+rtx3050ti-laptop,d406ced3,qwen3:8b,500a1f067a9f,8.2B,Q4_K_M,5.99,39,math-01,arithmetic,1,4,9.64,0.156,0.574,TRUE,391
+rtx3050ti-laptop,d406ced3,qwen3:8b,500a1f067a9f,8.2B,Q4_K_M,5.99,39,math-01,arithmetic,2,4,6.82,0.211,0.8,TRUE,391
+rtx3050ti-laptop,d406ced3,qwen3:8b,500a1f067a9f,8.2B,Q4_K_M,5.99,39,fact-01,factual recall,0,3,15.28,0.722,0.924,TRUE,Canberra
+rtx3050ti-laptop,d406ced3,qwen3:8b,500a1f067a9f,8.2B,Q4_K_M,5.99,39,fact-01,factual recall,1,3,8.5,0.192,0.548,TRUE,Canberra
+rtx3050ti-laptop,d406ced3,qwen3:8b,500a1f067a9f,8.2B,Q4_K_M,5.99,39,fact-01,factual recall,2,3,15.56,0.318,0.514,TRUE,Canberra
+rtx3050ti-laptop,d406ced3,qwen3:8b,500a1f067a9f,8.2B,Q4_K_M,5.99,39,reason-01,multi-step reasoning,0,6,12.54,0.665,1.149,TRUE,6:05 PM
+rtx3050ti-laptop,d406ced3,qwen3:8b,500a1f067a9f,8.2B,Q4_K_M,5.99,39,reason-01,multi-step reasoning,1,6,6.65,0.144,1.049,TRUE,6:05 PM
+rtx3050ti-laptop,d406ced3,qwen3:8b,500a1f067a9f,8.2B,Q4_K_M,5.99,39,reason-01,multi-step reasoning,2,6,8.91,0.319,0.995,TRUE,6:05 PM
+rtx3050ti-laptop,d406ced3,qwen3:8b,500a1f067a9f,8.2B,Q4_K_M,5.99,39,cs-01,computer engineering,0,5,6.41,0.592,1.378,TRUE,1101
+rtx3050ti-laptop,d406ced3,qwen3:8b,500a1f067a9f,8.2B,Q4_K_M,5.99,39,cs-01,computer engineering,1,5,12.99,0.31,0.698,TRUE,1101
+rtx3050ti-laptop,d406ced3,qwen3:8b,500a1f067a9f,8.2B,Q4_K_M,5.99,39,cs-01,computer engineering,2,5,6.5,0.19,0.962,TRUE,1101
+rtx3050ti-laptop,d406ced3,qwen3:8b,500a1f067a9f,8.2B,Q4_K_M,5.99,39,trap-01,numeric comparison (known LLM failure case),0,4,13.87,0.807,1.102,TRUE,9.9
+rtx3050ti-laptop,d406ced3,qwen3:8b,500a1f067a9f,8.2B,Q4_K_M,5.99,39,trap-01,numeric comparison (known LLM failure case),1,4,7.38,0.19,0.735,TRUE,9.9
+rtx3050ti-laptop,d406ced3,qwen3:8b,500a1f067a9f,8.2B,Q4_K_M,5.99,39,trap-01,numeric comparison (known LLM failure case),2,4,11.9,0.332,0.672,TRUE,9.9
