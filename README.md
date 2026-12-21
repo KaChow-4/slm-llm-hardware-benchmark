@@ -222,6 +222,7 @@ disagreements to `v3/combined/grade_check.csv` for you to read. It does not know
 | `v3/unity/` | Slurm job script and guide for the Unity cluster |
 | `legacy/` | v1 (`ollama_bench.py`) and v2 (`ollama_bench_updated.py`) scripts, kept for reference |
 | `data/legacy/` | Baseline v1/v2 results for the four qwen3 models (rtx3050ti-laptop, RTX 3050 Ti) |
+| `LICENSE` | MIT: free to use, change and share, with the copyright notice kept |
 
 ## Notes on the legacy data
 - v1 and v2 score accuracy by substring match on responses **cut to 120 characters**, so some
@@ -229,3 +230,7 @@ disagreements to `v3/combined/grade_check.csv` for you to read. It does not know
   full answers and grades them properly.
 - v2 sampled `nvidia-smi` by launching it 10× per second during generation, which slowed the
   models it measured (qwen3:0.6b: 65 tok/s in v2 vs ~120 tok/s in v3 on rtx3050ti-laptop).
+
+## License
+[MIT](LICENSE). The code, prompts and results may be reused freely; please keep the
+copyright notice. The models themselves keep their own licenses (Qwen3, Gemma, Llama, gpt-oss).
